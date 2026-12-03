@@ -8,6 +8,7 @@ Variant ids are the `character` ids used in scene plans.
 """
 import math
 import os
+import inspect
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -348,6 +349,66 @@ def actor(vid, x, ground=890, scale=1.32, poses=None, emotion="neutral", lean=0,
     content = re.sub(r'id="([^"]+)"', lambda m: 'id="' + ns + "-" + m.group(1) + '"', content)
     content = re.sub(r"url\(#([^\)]+)\)", lambda m: "url(#" + ns + "-" + m.group(1) + ")", content)
     return f'<g transform="translate({x - 220 * scale} {ground - 569 * scale - rootlift}) scale({scale})">{content}</g>'
+
+
+# The library's seated legs are its standing legs with a higher knee (dialogue_runtime does the same patch).
+_seat_src = inspect.getsource(A.legs_svg).replace("def legs_svg(", "def seated_legs_svg(").replace("489+bodydy*.45", "444+bodydy*.45")
+exec(_seat_src, A.__dict__)
+
+
+SEAT_DROP = 34      # a seated body is lowered by this much, so the hip rests 121 units above the sole
+SEAT_UNITS = 121    # seat-top height above the floor for a seated figure at scale 1 (hip 443 + 5)
+
+
+# The anwar costume's lungi reaches the ankles. Seated, it is cut at the knee so the shins show and the figure reads
+# as sitting. The path data are the template's; the fill colours are recoloured afterwards as usual.
+_SEATED_LUNGI = (
+    ('d="M167 378 Q220 367 276 380 L282 539 Q220 549 158 539Z"', 'd="M167 378 Q220 367 276 380 L281 452 Q220 462 159 452Z"'),
+    ('d="M159 530 Q220 537 281 530 L282 539 Q220 549 158 539Z"', 'd="M160 443 Q220 450 280 443 L281 452 Q220 462 159 452Z"'),
+    ('d="M229 390 Q220 451 232 524"', 'd="M229 390 Q220 418 232 442"'),
+)
+
+
+def seated_lungi(torso):
+    for old, new in _SEATED_LUNGI:
+        assert torso.count(old) == 1, old
+        torso = torso.replace(old, new)
+    return torso
+
+
+def seated(vid, x, ground=890, scale=1.32, poses=None, emotion="neutral", lean=0, nod=0, view="front", look=0, ident="",
+           drop=SEAT_DROP, kneebend=6):
+    """An actor sitting on a chair, bench, stool or cot edge, seen from the front.
+
+    The library's own seated variant (dialogue_runtime) puts the feet far to one side and leaves the hip at standing
+    height, which reads as sitting sideways. Here the feet stay under the hips and the body is lowered by ``drop``
+    units, so the thigh is foreshortened and the seat top is ``SEAT_UNITS * scale`` above ``ground``.
+    """
+    e = CAST[vid]
+    tpl = e["tpl"]
+    c = dict(e, expression=emotion, blink=False, look=look)
+    poses = poses or deepcopy(A.POSES["rest"])
+    feet = [(199, 553), (241, 553)]
+    torso = TORSOS[vid]
+    if tpl == "anwar":
+        torso = seated_lungi(torso)
+    if tpl == "amena":
+        torso = torso.replace("M171 320 Q222 306 271 320 L284 538 Q220 550 156 538Z",
+                              "M171 320 Q222 306 271 320 Q277 365 315 415 Q324 443 310 462 L302 526 Q242 536 192 528 L176 456 Q142 417 157 381Z")
+        torso = torso.replace("M158 526 Q220 536 282 526 L284 538 Q220 550 156 538Z", "M192 516 Q247 525 303 514 L302 526 Q242 536 192 528Z")
+    with _remap(tpl, e):
+        leg = A.seated_legs_svg(tpl, feet, drop, kneebend)
+        arms = "".join(A.arm_svg(c, j, p, False) for j, p in enumerate(poses))
+    sx, sy, tx, ty = _scale(e)
+    body = _wrap(_recolour(torso + arms, e), e)
+    leg = _wrap(_recolour(leg, e), e)
+    neck = ty + sy * 254
+    hd = f'<g transform="rotate({nod} 220 {neck:.2f})"><g transform="{_head_xform(e)}">{head_v(c, 0, view)}</g></g>'
+    content = leg + f'<g transform="translate(0 {drop}) rotate({lean} 220 409)">{body}{hd}</g>'
+    ns = vid + "seated" + ident
+    content = re.sub(r'id="([^"]+)"', lambda m: 'id="' + ns + "-" + m.group(1) + '"', content)
+    content = re.sub(r"url\(#([^\)]+)\)", lambda m: "url(#" + ns + "-" + m.group(1) + ")", content)
+    return f'<g transform="translate({x - 220 * scale} {ground - 569 * scale}) scale({scale})">{content}</g>'
 
 
 def inv_hand(vid, wx, wy, x, ground=890, scale=1.32, lean=0, bodydy=0):

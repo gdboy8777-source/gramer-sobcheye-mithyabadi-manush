@@ -1,0 +1,301 @@
+{
+ "cemetery": {
+  "bn": "কবরস্থান",
+  "en": "Village cemetery",
+  "base": "new",
+  "research": "assumption",
+  "shots": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   61
+  ],
+  "notes": [
+   "Open ground, low earthen mounds with a plain bamboo marker, a fresh grave with its heap of dug soil, a bamboo fence, far trees and two tin roofs. No masonry, marble, dome or Arabic ornament.",
+   "The composition keeps a large empty area: open sky above, open ground on both sides of the grave.",
+   "Design assumption: no rural Bangladeshi earthen-grave reference was found (research/visual_research.md)."
+  ]
+ },
+ "bazaar": {
+  "bn": "বাজার ও চায়ের দোকান",
+  "en": "Bazaar and Jalil's tea stall",
+  "base": "E21 (neutralised)",
+  "research": "usable",
+  "shots": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   35,
+   45,
+   54,
+   58,
+   62,
+   63,
+   64,
+   65
+  ],
+  "notes": [
+   "Both of the old film's shopfronts are removed. The left becomes an ordinary cloth shop (shot 13); the right becomes the tea stall: bamboo posts, weathered tin awning, woven back wall, a low wooden counter, a kettle on a clay stove, tumblers in a tray, cups, a paan-and-cigarette shelf, hanging snack packets, a signboard and two benches in front.",
+   "In the tea-stall framings the camera sits on the right two thirds, so the lane fills the left of the frame and the stall the right, as the storyboard asks.",
+   "The sign reads 'জলিল টি স্টল'. Change the wording if you prefer a plain 'চা' board."
+  ]
+ },
+ "tailor": {
+  "bn": "দর্জির দোকান",
+  "en": "Tailor's workspace",
+  "base": "E16 + cutting table",
+  "research": "assumption",
+  "shots": [
+   55,
+   56
+  ],
+  "notes": [
+   "The library's sewing room with a cutting table added in the foreground; the sewing machine stays behind it. The table is a midground layer, so the tailor stands behind it and customers in front.",
+   "Not researched: the base is the library's film-used E16."
+  ]
+ },
+ "rahima_yard": {
+  "bn": "রহিমার উঠান",
+  "en": "Rahima's yard",
+  "base": "E03 (unchanged)",
+  "research": "library",
+  "shots": [
+   15
+  ],
+  "notes": [
+   "The library homestead, unchanged: tin roof, veranda, bamboo fence, tube well, clothesline."
+  ]
+ },
+ "rahima_room": {
+  "bn": "রহিমার ঘর",
+  "en": "Rahima's room",
+  "base": "E05 (toy cart removed)",
+  "research": "library",
+  "shots": [
+   16,
+   17,
+   19,
+   21,
+   22
+  ],
+  "notes": [
+   "The library room with the toy cart removed: the room belongs to a seventeen-year-old son, and the cart belonged to the old film's child. The low quilted cot, trunk, shelf and mat stay.",
+   "A night version is produced with the night palette (shot 21)."
+  ]
+ },
+ "school_office": {
+  "bn": "স্কুল অফিস",
+  "en": "School office",
+  "base": "new",
+  "research": "usable",
+  "shots": [
+   20,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   52
+  ],
+  "notes": [
+   "Old wooden table with a two-drawer iron unit, a blackboard on the wall, two wooden benches, notebooks on the window sill and a plain open door with daylight outside, in the middle of the wall so shot 30 can centre it. The table is a midground layer: the Head Sir sits behind it, students stand in front of it.",
+   "The school name on the exterior sign is a placeholder."
+  ]
+ },
+ "school_exterior": {
+  "bn": "স্কুলের বাইরে",
+  "en": "School exterior",
+  "base": "new",
+  "research": "usable",
+  "shots": [
+   23,
+   24
+  ],
+  "notes": [
+   "Single-storey building, red roof band and pillars, veranda, yellow shutters, a Bengali signboard on the roof, a flagpole, a tube well and a field.",
+   "The sign reads 'আদর্শ উচ্চ বিদ্যালয়' as a placeholder name."
+  ]
+ },
+ "school_window": {
+  "bn": "পেছনের গলি (জানালা)",
+  "en": "Window on the back lane",
+  "base": "new (E15 inside)",
+  "research": "usable",
+  "shots": [
+   24
+  ],
+  "notes": [
+   "The office window in the foreground; the library lane at dusk inside the frame, where Kuddus sits on a low slab by the road (floor sitting is not a runtime pose)."
+  ]
+ },
+ "hospital": {
+  "bn": "হাসপাতাল",
+  "en": "District hospital",
+  "base": "E09 + bed, curtain, counter",
+  "research": "library",
+  "shots": [
+   25,
+   26
+  ],
+  "notes": [
+   "The library corridor with a hospital bed, a half-drawn privacy curtain on a rail, a stool and a counter with a prescription pad, pen and medicine box.",
+   "The bed stands in the corridor, which is how overcrowded district hospitals work; say if you want a separate ward view instead."
+  ]
+ },
+ "doctor_desk": {
+  "bn": "ডাক্তারের টেবিল",
+  "en": "Village doctor's desk (insert)",
+  "base": "new",
+  "research": "assumption",
+  "shots": [
+   18
+  ],
+  "notes": [
+   "A plain wooden surface seen from above for the prescription hand-off; the prescription, pen and medicine slip are props added at the key-scene stage."
+  ]
+ },
+ "kuddus_veranda": {
+  "bn": "কুদ্দুসের বারান্দা",
+  "en": "Kuddus's veranda",
+  "base": "E04 (neutralised)",
+  "research": "library",
+  "shots": [
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   46,
+   47,
+   49,
+   50,
+   57,
+   60,
+   66,
+   67,
+   68,
+   70
+  ],
+  "notes": [
+   "The old film's portrait and cracked cup are removed. Chair, door, alna, lantern, shelf and mat stay. Added: a wooden cot with pillow and quilt (shots 46-47), an iron hook beside the door (shot 70) and an old wooden box on the shelf (shot 50). The chair is redrawn at the size of a 160 cm adult drawn at scale 1.0.",
+   "The door is on the right, as shot 70 asks."
+  ]
+ },
+ "kuddus_yard": {
+  "bn": "কুদ্দুসের উঠান",
+  "en": "Kuddus's yard",
+  "base": "new",
+  "research": "assumption",
+  "shots": [
+   36,
+   39,
+   53,
+   59,
+   66,
+   69
+  ],
+  "notes": [
+   "A smaller, older house than Rahima's: a rust-brown tin roof, mud-coloured walls, a haystack and a mango tree, no tube well. It must not be confused with E03."
+  ]
+ },
+ "kuddus_doorway": {
+  "bn": "দরজা দিয়ে বাইরের উঠান",
+  "en": "Doorway to the yard",
+  "base": "new",
+  "research": "assumption",
+  "shots": [
+   44
+  ],
+  "notes": [
+   "Seen from inside the room: the open door, the yard and the haystack beyond. Babu stands in the doorway with his back to the camera."
+  ]
+ },
+ "relative_yard": {
+  "bn": "আত্মীয়ের উঠান",
+  "en": "A relative's yard",
+  "base": "new",
+  "research": "assumption",
+  "shots": [
+   45
+  ],
+  "notes": [
+   "The same house type as Kuddus's with a blue-grey roof, a palm instead of a mango tree and no haystack."
+  ]
+ },
+ "lane": {
+  "bn": "গ্রামের গলি",
+  "en": "Village lane",
+  "base": "E15 (unchanged)",
+  "research": "library",
+  "shots": [
+   51
+  ],
+  "notes": [
+   "The library lane, unchanged (Rashed leaving for the city)."
+  ]
+ },
+ "lane_night": {
+  "bn": "গলি (রাত)",
+  "en": "Village lane at night",
+  "base": "E15 + night palette",
+  "research": "library",
+  "shots": [
+   23
+  ],
+  "notes": [
+   "The same lane in the night palette (shot 23). The library's night map does not cover the lane's colours, so film/places.py adds one fixed darkening for every unmapped colour."
+  ]
+ },
+ "bus_stand": {
+  "bn": "বাসস্ট্যান্ড",
+  "en": "Bus stand",
+  "base": "new",
+  "research": "partial",
+  "shots": [
+   45,
+   48
+  ],
+  "notes": [
+   "Open ground, a tin-roofed waiting shed with a bench and a sign, a plain district bus on the right, shops across the road and a street lamp.",
+   "Research was partial (one Bangladesh roadside photo, one rural West Bengal stand)."
+  ]
+ },
+ "workshop": {
+  "bn": "ওয়ার্কশপ",
+  "en": "City workshop",
+  "base": "new",
+  "research": "assumption",
+  "shots": [
+   51
+  ],
+  "notes": [
+   "A small modular corner: a workbench with a vise, a tool board, parts boxes, two tyres and a stool. No heavy machinery, as the storyboard asks. Not researched."
+  ]
+ },
+ "city_room": {
+  "bn": "শহরের ঘর (রাত)",
+  "en": "Rented room in the city at night",
+  "base": "new",
+  "research": "assumption",
+  "shots": [
+   51
+  ],
+  "notes": [
+   "A small room with a cot, a table and a hurricane lantern, in the night palette."
+  ]
+ }
+}
