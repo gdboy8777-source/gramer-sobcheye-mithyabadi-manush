@@ -1,0 +1,41 @@
+{
+ "film": "gramer-sobcheye-mithyabadi-manush",
+ "gates": [
+  {
+   "gate": "Stage 4 - character design",
+   "status": "approved",
+   "date": "2026-12-03",
+   "approved_commit": "63a276c4c07be99907f78fc802ca5fbcea1be4e1",
+   "approved_files": [
+    "approvals/character_designs/00_cast_overview.png",
+    "approvals/character_designs/01_kuddus.png",
+    "approvals/character_designs/02_rashed.png",
+    "approvals/character_designs/03_rahima.png",
+    "approvals/character_designs/04_babu.png",
+    "approvals/character_designs/05_halima.png",
+    "approvals/character_designs/06_jalil.png",
+    "approvals/character_designs/07_head_sir.png",
+    "approvals/character_designs/08_crowd_janaza.png",
+    "approvals/character_designs/09_supporting.png",
+    "approvals/character_designs/10_height_chart.png",
+    "approvals/character_designs/README.md",
+    "approvals/character_designs/cast.json"
+   ],
+   "decision": "The owner approved the whole pack as proposed.",
+   "answers": {
+    "pack": "approve_all",
+    "kuddus_flashback": "separate - same face, glasses and hairline; darker hair; olive shirt and lungi",
+    "halima": "variant - new elderly variant on the Amena costume; Shiuli is not used",
+    "head_sir": "mahbub - white shirt, dark trousers, glasses; grey-haired present-day version"
+   },
+   "scope": "All 25 figures in film/cast.py: 7 principal, 12 supporting, 5 crowd, and the eleven at the janaza.",
+   "limits_carried_forward": [
+    "Lying in bed is not a runtime pose (Rahima, shots 21, 22, 25, 26).",
+    "A back-view walk is not solved (shots 23, 44, 70); the static back view exists.",
+    "The lungi does not follow the legs when a figure walks (Jalil, Kuddus in the flashback).",
+    "Sari and pallu adjustment is not solved (Rahima, Halima).",
+    "Only the 23 closed-mouth expressions are used in scenes."
+   ]
+  }
+ ]
+}
