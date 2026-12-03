@@ -218,7 +218,9 @@ def cmd_assemble(args):
     wav = Path(args.narration)
     assert wav.is_file(), wav
     lst = seg_dir / "concat.txt"
-    lst.write_text("".join(f"file '{(seg_dir / s['file']).as_posix()}'\n" for s in segs))
+    # The concat demuxer resolves a relative path against the list file's own
+    # directory, so the list carries absolute paths.
+    lst.write_text("".join(f"file '{(seg_dir / s['file']).resolve().as_posix()}'\n" for s in segs))
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     total = segs[-1]["end"]
