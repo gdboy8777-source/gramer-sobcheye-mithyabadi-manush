@@ -1,0 +1,52 @@
+{
+ "audio_sha256": "b18392f4e1335ce019c6a7e3437b6a751e0a92b34ef8742820bdc76eb020c0ac",
+ "bytes": 46395404,
+ "sample_rate": 24000,
+ "channels": 1,
+ "duration": 966.57,
+ "fps": 24,
+ "frames": 23198,
+ "requested_shards": 4,
+ "shards": [
+  [
+   0.0,
+   231.385
+  ],
+  [
+   231.385,
+   485.13
+  ],
+  [
+   485.13,
+   726.87
+  ],
+  [
+   726.87,
+   966.57
+  ]
+ ],
+ "cuts": [
+  {
+   "t": 231.385,
+   "gap": 0.99,
+   "speech_before": 157.2
+  },
+  {
+   "t": 485.13,
+   "gap": 1.12,
+   "speech_before": 314.91
+  },
+  {
+   "t": 726.87,
+   "gap": 0.7,
+   "speech_before": 472.65
+  }
+ ],
+ "vad": {
+  "floor_db": -78.06,
+  "peak_db": -11.96,
+  "threshold_db": -47.96
+ },
+ "speech_spans": 417,
+ "pauses": 417
+}
