@@ -24,7 +24,7 @@ the remote upload has been verified.
 |---|---|---|
 | `scripts/analyze_audio.py`, `scripts/audit_cues.py`, `scripts/build_shot_timing.py`, `.github/workflows/analyze-audio.yml` | Git history | yes |
 | `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `script_sentences.json`, `asr_words.json`, `gap_pass.json`, `silence.json`, `plan.json`, `shards/` | Git history (written by the `analyze-audio` workflow, commit `7feb2b023b81f3bcfe4c74676c81ddc5f89f8ff8`, run 47109201941; earlier runs `415793ba…`, `4c642f78…` remain in history) | yes — sizes re-read from the remote tree |
-| `production/cue_audit.md`, `production/cue_audit.json` | Git history (commit `01ae4f6370163a24f2804122a902fc2e095a3887`) | yes |
+| `production/cue_audit.md`, `production/cue_audit.json` | Git history (commit `342f9f20a79c676f215ced6e1659cb65306918ac`, re-run against the `7feb2b02…` sentence times; first run `01ae4f63…`) | yes |
 | `production/shot_timing.json`, `production/shot_timing.md`, `production/dialogue_map.json` | Git history (commit `480805be7cf4e5474c6c49f9aa35052df2139d39`, built from the `7feb2b02…` sentence times) | yes |
 | `production/camera_plan.md` | Git history | pending |
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
