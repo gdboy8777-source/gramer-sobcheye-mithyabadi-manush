@@ -22,8 +22,8 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: কুদ্দুস মিয়া শুধু মিথ্যাবাদী না, চোরও।
 - Spoken (script): টাকা ফেরত দেওয়ার পরও গ্রামের মানুষ তাঁরে ছাড়ে নাই। জলিলের দোকানে একজন কইল, "বুইড়া বয়সে আইসা গরিব পোলাপানের টাকা মারে, লজ্জাও করে না!" কুদ্দুস চাচা সেদিনও দোকানে বইসা চা খাইতেছিলেন। কিছু কইলেন না। শুধু চায়ের কাপটা নামাইয়া রাখলেন।
-- Sentences: S131, S132, S133, S134, S135; audio window 439.73-458.74 s
-- ASR in that window: সম্বল। তাকা ফেরদ দেওয়ার পরো গ্র গ্রামের মারোষতা র 'এ ছা� জলিলের দোকানে এক জন কোইলো, বুইরা বয়শে আইশা, গুরিপ পোলাপানের টাকা মারে। লজ্যা ও করেনা। কুদ্দুস চাচা, সে দিনো দোকান� আনে বুষা চা খাইতি সিলেন কিছ্ছু কোয়লেন না, শুদু চায়ের কাপটা নামায়া রাখলেন।
+- Sentences: S131, S132, S133, S134, S135; audio window 440.49-458.74 s
+- ASR in that window: তাকা ফেরদ দেওয়ার পরো গ্র গ্রামের মারোষতা র ছা� 'এ জলিলের দোকানে এক জন কোইলো, বুইরা বয়শে আইশা, গুরিপ পোলাপানের টাকা মারে। লজ্যা ও করেনা। কুদ্দুস চাচা, সে দিনো দোকান� আনে বুষা চা খাইতি সিলেন কিছ্ছু কোয়লেন না, শুদু চায়ের কাপটা নামায়া রাখলেন।
 - Note: The cue line is not in the script and is not heard. The picture (tea shop, Kuddus sitting apart) matches the spoken passage.
 
 ### Shot 60 — খালি ঘর
@@ -40,7 +40,7 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: আমি ওরে দুইটা থাপ্পড় মারছিলাম।
 - Spoken (script): চাচা রাগ কইরা দুইটা থাপ্পড় মারছিলেন।
-- Sentences: S164; audio window 544.90-548.03 s
+- Sentences: S164; audio window 545.54-548.03 s
 - ASR in that window: চাচার রাগ কৈইরা দুইটা থাপ্পর মারসিলেন।
 - Note: Cue is first person (আমি ... মারছিলাম); the narration says চাচা রাগ কইরা ... মারছিলেন. The slap is spoken inside shot 41's passage, before the confession, but the storyboard places this shot after shot 42.
 
@@ -51,7 +51,7 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 - Storyboard cue: আমি বিশ্বাস করি নাই। আমার মনে হইছিল, ধরা পড়ার পর মায়ের নাম দিয়া নিজেরে বাঁচাইতেছে।
 - Spoken (script): চাচা তখন বিশ্বাস করেন নাই। তাঁর মনে হইছিল, ধরা পড়ার পর মায়ের নাম দিয়া নিজেরে বাঁচাইতেছে।
 - Sentences: S166, S167; audio window 554.48-561.36 s
-- ASR in that window: চাচা তখন বিশ্যাশ করেন নাই। তার মনে হিসিলো ধরা পডার পর মায়ের নাম দিয়া নিজেরে বাচাইতে প্রস্তে প্রস্তে প্রস্তে
+- ASR in that window: চাচা তখন বিশ্যাশ করেন নাই। তার মনে হিসিলো ধরা পডার পর মায়ের নাম দিয়া নিজেরে বাচাইতে
 - Note: Cue is first person (আমি বিশ্বাস করি নাই); the narration is third person about Kuddus Chacha.
 
 ## Wording differs
@@ -60,7 +60,7 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: কয়দিন পরে মা মারা গেল।
 - Spoken (script): কয়দিন পর মা মারা গেল।
-- Sentences: S091; audio window 312.04-313.92 s
+- Sentences: S091; audio window 312.47-313.92 s
 - ASR in that window: কাই দিন পর মা মারা গেলো
 - Note: Cue adds পরে; the narration says কয়দিন পর.
 
@@ -68,15 +68,15 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: চাচা জিগাইলেন, টাকাডা তুই নিছস, না?
 - Spoken (script): কিছুক্ষণ পর কইলেন, "টাকাডা তুই নিছস, না?"
-- Sentences: S144; audio window 479.96-484.57 s
-- ASR in that window: জিগাইলেন না, কেছু কোন পার কোইলেন, তাকাটা তুই নিসোস, না?
+- Sentences: S144; audio window 480.98-484.57 s
+- ASR in that window: কেছু কোন পার কোইলেন, তাকাটা তুই নিসোস, না?
 - Note: Cue drops কিছুক্ষণ পর and changes কইলেন to জিগাইলেন.
 
 ### Shot 39 — কুদ্দুসের নিজের পোলা
 
 - Storyboard cue: আমারও একটা পোলা আছিল। নাম বাবু।
 - Spoken (script): তারপর উঠানের দিকে চাইয়া কইলেন, "আমারও একটা পোলা আছিল।" আমি আগে জানতাম না। নাম বাবু।
-- Sentences: S155, S156, S157; audio window 514.04-523.23 s
+- Sentences: S155, S156, S157; audio window 514.99-523.23 s
 - ASR in that window: তারপোর উঠানে দিখে চাইয়া কোইলেন, আমার একটা পোলা আসিলো, আমি আগে জান্তাম না, নাম বাবু, তখন
 - Note: Cue joins S155 and S157 and leaves out S156, which is spoken between them.
 
@@ -84,7 +84,7 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: বাবু প্রথমে অস্বীকার করছিল। পরে বাবু কান্দতে কান্দতে কইছিল, মায়ের ওষুধ কিনতে টাকা নিছে।
 - Spoken (script): বাবু প্রথমে অস্বীকার করছিল। চাচা রাগ কইরা দুইটা থাপ্পড় মারছিলেন। পরে বাবু কান্দতে কান্দতে কইছিল, মায়ের ওষুধ কিনতে টাকা নিছে।
-- Sentences: S163, S164, S165; audio window 541.92-553.35 s
+- Sentences: S163, S164, S165; audio window 542.85-553.35 s
 - ASR in that window: বাবু প্রুথমে অশ্যিকার করসিলো। চাচার রাগ কৈইরা দুইটা থাপ্পর মারসিলেন। পরে বাবু কান্তে কান্তে মায়ের অসুদ কিন্তে টাকা নিসে।
 - Note: Cue joins S163 and S165, adds পরে, and leaves out S164, which is spoken between them.
 
@@ -92,15 +92,15 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: সেই রাইতে বাবু বাড়ি থেইকা চইলা গেল।
 - Spoken (script): সেই রাইতে বাবু বাড়ি থেইকা চইলা যায়।
-- Sentences: S170; audio window 569.74-573.33 s
-- ASR in that window: কস। সেই রাইতে বাবু বাডি থেকা চোইলা জায� ক্যান্তে ক্যান্তে ক্যান্তে
+- Sentences: S170; audio window 570.92-573.33 s
+- ASR in that window: সেই রাইতে বাবু বাডি থেকা চোইলা জায�
 - Note: Cue says চইলা গেল; the narration says চইলা যায়.
 
 ### Shot 47 — স্ত্রীর শেষ প্রশ্ন
 
 - Storyboard cue: বউ মারা যাওনের আগের রাতেও জিগাইছিল, পোলাডা কি আইল?
 - Spoken (script): মারা যাওনের আগের রাতেও কুদ্দুস চাচারে জিগাইছিল, "পোলাডা কি আইল?"
-- Sentences: S181; audio window 603.02-607.05 s
+- Sentences: S181; audio window 603.02-607.07 s
 - ASR in that window: মারা জা঵নের আগের রাতে ও ক� দুশাচারে জিখাই সিলো পোলাটা কি আইল, চাচা
 - Note: Cue leaves out কুদ্দুস চাচারে.
 
@@ -108,24 +108,24 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: একবার মনে হইছিল শহরের বাসস্ট্যান্ডে ওরে দেখছি মনে হয়। ডাকতে গিয়া ডাকলাম না।
 - Spoken (script): তারপর কইলেন, "একবার মনে হইছিল শহরের বাসস্ট্যান্ডে দেখছি। দূর থেইকা। ডাকতে গিয়া থাইমা গেছিলাম।"
-- Sentences: S188, S189, S190; audio window 620.89-628.63 s
-- ASR in that window: নারলেন, তারপর কোইলেন, এক বার মুনে হোয় সিলো সহারের বাস্টান্ডে দেক দুর থেইকা, ডাক্তো গিয়া ধারি মা
+- Sentences: S188, S189, S190; audio window 621.43-628.69 s
+- ASR in that window: তারপর কোইলেন, এক বার মুনে হোয় সিলো সহারের বাস্টান্ডে দেক দুর থেইকা, ডাক্তো গিয়া ধারি মা
 - Note: Cue says ওরে দেখছি মনে হয় / ডাকলাম না; the narration says দেখছি। দূর থেইকা। / ডাকতে গিয়া থাইমা গেছিলাম।
 
 ### Shot 56 — এইটা বাবুর শার্ট
 
 - Storyboard cue: চাচা কইলেন, এইটা বাবুর শার্ট।
 - Spoken (script): তিনি কইলেন, "এইটা বাবুর শার্ট।"
-- Sentences: S228; audio window 735.16-737.79 s
-- ASR in that window: পারেন. তিনি কোইলেন, এটা বাবুর শ হার্ট
+- Sentences: S228; audio window 735.59-737.79 s
+- ASR in that window: কোইলেন, এটা বাবুর শ হার্ট
 - Note: Cue says চাচা কইলেন; the narration says তিনি কইলেন.
 
 ### Shot 61 — জানাজায় ফিরে আসা
 
 - Storyboard cue: কুদ্দুস চাচার জানাজায় এগারো জন মানুষ হইছিল।
 - Spoken (script): জানাজায় এগারো জন মানুষ হইছিল।
-- Sentences: S246; audio window 782.49-785.02 s
-- ASR in that window: জানা জায় একারো জন মানুষ হোই সিলো। কবোর দিয়া
+- Sentences: S246; audio window 782.49-784.51 s
+- ASR in that window: জানা জায় একারো জন মানুষ হোই সিলো।
 - Note: Cue adds কুদ্দুস চাচার.
 
 ### Shot 66 — পুরোনো বাড়িতে ফিরে যাওয়া
@@ -140,7 +140,7 @@ Every storyboard `NARRATION CUE` was compared with the supplied script and with 
 
 - Storyboard cue: ভিতরে একটা পুরান খাতা। বাবুর স্কুলের বেতন। বাবুর পরীক্ষার ফি। বাবুর জামার টাকা।
 - Spoken (script): ভিতরে একটা পুরান খাতা। কয়েকটা হিসাব লেখা। বাবুর স্কুলের বেতন। বাবুর পরীক্ষার ফি। বাবুর জামার টাকা।
-- Sentences: S283, S284, S285, S286, S287; audio window 900.03-910.32 s
-- ASR in that window: খুলল৉ম। হূযা, এক পুর -ক 'হা -তা। কোয়ক্টা হিশাব লেখা। বাবুর স্কুলের বেতন, বাবুর পোইক্খার ফি, বাবুর জামার টাকা, শেশপাতায়
+- Sentences: S283, S284, S285, S286, S287; audio window 900.99-910.23 s
+- ASR in that window: হূযা, এক পুর -ক 'হা -তা। কোয়ক্টা হিশাব লেখা। বাবুর স্কুলের বেতন, বাবুর পোইক্খার ফি, বাবুর জামার টাকা, শেশপাতায়
 - Note: Cue leaves out S284, which is spoken between S283 and S285.
 
