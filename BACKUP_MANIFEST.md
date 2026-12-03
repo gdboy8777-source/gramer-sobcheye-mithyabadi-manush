@@ -22,11 +22,12 @@ the remote upload has been verified.
 
 | Path | Storage | Verified |
 |---|---|---|
-| `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `asr_words.json`, `silence.json` | Git history (written by the `analyze-audio` workflow) | pending |
+| `scripts/analyze_audio.py`, `.github/workflows/analyze-audio.yml` | Git history | yes |
+| `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `asr_words.json`, `silence.json`, `plan.json`, `shards/` | Git history (written by the `analyze-audio` workflow) | pending |
 | `production/shot_timing.json`, `camera_plan.md`, `dialogue_map.json` | Git history | pending |
-| `research/visual_research.md`, `research/reference_sources.md` | Git history | pending |
+| `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
 | `approvals/**` | Git history | pending |
-| `film/**`, `scripts/**`, `.github/workflows/**` | Git history | pending |
+| `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | pending |
 
 ## Deliverables
 
@@ -34,5 +35,10 @@ the remote upload has been verified.
 |---|---|---|
 | Final MP4 (1920×1080, 24 fps) | GitHub Release asset | pending |
 | Contact sheets / review clips | Actions artifacts (temporary) | pending |
+
+## Owner decisions recorded
+
+- Engine: Python SVG runtime (not Remotion). Frame rate: 24 fps (not 30 fps). Backup home: this repository.
+  Visual research gaps: proceed with labelled design assumptions.
 
 No credential, token, `.env` or `.git/config` is stored in this repository.
