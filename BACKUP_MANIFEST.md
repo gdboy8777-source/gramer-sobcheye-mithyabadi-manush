@@ -16,7 +16,7 @@ the remote upload has been verified.
 
 | Path | Storage | Verified |
 |---|---|---|
-| `vendor/library/` (13 files: 7 library modules, 2 fonts with their licence texts, the cast manifest, the resvg shim; plus `SHA256SUMS` and `SOURCE.md`) | Git history (subset of `assets-library-and-reference-style` @ `f18932276c54f8bb309ad5c3da8f4ca8572ce236`; upstream blob ids recorded in `SOURCE.md`) | yes — pushed in commit `3323f5427d81a45803cce325dcb1ad0d8b7410d3`; `scripts/check_vendor.py` passed in the `validate` run 47169645725 |
+| `vendor/library/` (13 files: 7 library modules, 2 fonts with their licence texts, the cast manifest, the resvg shim; plus `SHA256SUMS` and `SOURCE.md`) | Git history (subset of `assets-library-and-reference-style` @ `f18932276c54f8bb309ad5c3da8f4ca8572ce236`; upstream blob ids recorded in `SOURCE.md`) | yes — pushed in commit `3323f5427d81a45803cce325dcb1ad0d8b7410d3`; `scripts/check_vendor.py` passed in every `validate` run. The library's `backgrounds_manifest.json` is not vendored: no module of the subset and no film module reads it |
 
 ## Project documents
 
@@ -42,9 +42,9 @@ the remote upload has been verified.
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
 | `approvals/character_designs/` (11 PNG sheets, `README.md`, `cast.json`, `APPROVAL.md`), `approvals/approvals.json` | Git history | yes — rendered by `scripts/make_character_pack.py`; **approved by the owner on 2026-12-03** (pack commit `63a276c4…`) |
 | `film/__init__.py`, `film/stage.py`, `film/panels.py` (the 28 approved compositions), `film/plan.py`, `film/timeline.py`, `film/shots.py`, `film/render.py` — the Stage 7 runtime | Git history (commit `3323f5427d81a45803cce325dcb1ad0d8b7410d3`) | yes — `scripts/check_shot_list.py` and `scripts/check_panels.py` passed on the runner (`validate` run 47169645725: 23,198 frames, 126 sub-shots, 0 problems; 28 approved panels and 41 sub-shots pixel-identical) |
-| `scripts/render_film.py`, `scripts/verify_render.py`, `scripts/check_shot_list.py`, `scripts/check_panels.py`, `scripts/check_vendor.py` | Git history (commit `3323f542…`) | yes |
+| `scripts/render_film.py`, `scripts/verify_render.py`, `scripts/check_shot_list.py`, `scripts/check_panels.py`, `scripts/check_vendor.py` | Git history (first pushed in commit `3323f542…`) | yes — every command the workflows call has run on a runner |
 | `requirements.txt`, `requirements.lock` (sha256-pinned, Python 3.13) | Git history (commit `3323f542…`) | yes — installed with `--require-hashes` on the runner |
-| `.github/actions/setup/action.yml`, `.github/workflows/validate.yml`, `preview.yml`, `render-segments.yml`, `final-render.yml` | Git history (commit `3323f542…`) | yes — `validate` run 47169645725 and `preview` run 47170113838 both succeeded |
+| `.github/actions/setup/action.yml`, `.github/workflows/validate.yml`, `preview.yml`, `render-segments.yml`, `final-render.yml` | Git history (first pushed in commit `3323f542…`; the setup action now installs the pinned FFmpeg 8.1.4 static build, sha256 `e832b456…`, after `apt-get update` stalled for 19 minutes on 3 of 24 runners) | yes — all four workflows succeeded on the runners: `validate` 47180236093, `preview` 47177626636, `render-segments` 47178013353, `final-render` 47180231992 |
 | `scripts/make_keyscene_board.py` (builders now imported from `film/panels.py`; its output is unchanged) | Git history (commit `3323f542…`) | yes — all 28 panels re-rendered pixel-identical to the approved sheets on the runner |
 | other `approvals/**`, other `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | yes |
 
@@ -53,7 +53,8 @@ the remote upload has been verified.
 | Path | Storage | Verified |
 |---|---|---|
 | Final MP4 (1920×1080, 24 fps) | GitHub Release asset | pending |
-| Contact sheets / review clips | Actions artifacts (temporary) | yes for the layout pass — `subshot-sheet` (126 sub-shots) from `validate` run 47169645725; `preview` (frames 0–239 with narration, verified: 240 frames, 0 black) and `stills` (12 full-size stills) from `preview` run 47170113838 |
+| Layout-pass film (pipeline proof, **not** the final film): 1920×1080, 24 fps, 23,198 frames, H.264 + AAC, 93,837,998 bytes, sha256 `0bdbf6d00c969ec68eec632ecc874105de938e48152dfa7f593e00a17a4e6a89` | Actions artifact `final-film` of `final-render` run 47180231992 (kept 30 days) | yes — assembled from the 24 verified segments of `render-segments` run 47178013353 and verified in the same run |
+| Contact sheets / review clips | Actions artifacts (temporary) | yes for the layout pass — `subshot-sheet` (126 sub-shots) from every `validate` run; `preview` and `stills` from `preview` run 47170113838 |
 
 ## Owner decisions recorded
 
@@ -75,17 +76,24 @@ the remote upload has been verified.
 ## Open gate
 
 - Stage 6 (key-scene board) was approved on 2026-12-03 and `production/camera_plan.md` is written and pushed.
-  Stage 7 (remote production setup) is pushed in commit `3323f542…` and ran green on GitHub Actions: `validate`
-  (run 47169645725) and `preview` (run 47170113838). What the renderer shows today is the layout pass — the approved
-  panel picture for 41 sub-shots, the plan's blocking in a neutral pose for the other 85. The animation build
-  (Stage 8) is next; floor sitting and the back-view walk remain unsolved, lying in bed uses the fixed `bed_form`.
+  Stage 7 (remote production setup) is complete: the pinned library subset, the timeline, the renderer, the checks
+  and the four workflows are pushed, and the whole pipeline has run on GitHub Actions — `validate` (run 47180236093),
+  `preview` (run 47177626636), `render-segments` (run 47178013353: 24 segments, 23,198 frames, every segment
+  verified, no gap and no overlap) and `final-render` (run 47180231992: 23,198 frames decoded, 0 black frames,
+  narration level within 0.01 dB of the source, correlation 0.9999). What that file shows is the layout pass — the
+  approved panel picture for 41 sub-shots, the plan's blocking in a neutral pose for the other 85; 41.1% of frame
+  pairs differ, and the 80% motion threshold of the final render was not applied to it. It is a pipeline proof, not
+  the film. The animation build (Stage 8) is next; floor sitting and the back-view walk remain unsolved, lying in
+  bed uses the fixed `bed_form`.
 - Camera plan (2026-12-03): three items wait for the owner's confirmation before Stage 8 — the 66b frame raised 50 px so
   Rashed's head is inside, the notebook amounts in 67 (placeholders), and the exit in 70b (back-view walk or a mirrored
   walk).
 - Two inconsistencies in the plan text were found while building the renderer; the renderer follows the approved
   panels, the plan text needs the owner's confirmation:
-  1. "Cast by time" says shots 01–47 use `rashed_teen`. The approved panels 01 and 05 (the janaza, present day) draw
-     the present-day `rashed`, so shots 01–05 and 61 are rendered with `rashed`; the line should read 06–47.
+  1. "Cast by time" says shots 01–47 use `rashed_teen`. The janaza is present-day: the approved panels 01 and 05
+     draw the present-day `rashed`, so sub-shots 01, 02b, 05a, 05b and 61 are rendered with `rashed` (02a, 03 and 04
+     have no Rashed in frame); the line should read 06–47. `film/plan.py` still lists `rashed_teen` for the
+     back-view figure of 05a, where the approved panel is what the film uses.
   2. Block 22a gives the mother's hand on the quilt at (499, 674). That is the hand position of the lying form on the
      veranda cot (46a). On the bed of `rahima_room` the form's hand is at (440, 656); the plan's point needs a
      `bed_form` hand position for the room's bed.

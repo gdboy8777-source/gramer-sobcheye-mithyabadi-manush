@@ -81,10 +81,11 @@ The narration is a Release asset (`inputs-v1`, sha256 `b18392f4…`); the workfl
 
 ## Status
 
-Stage 7 (remote production setup) is in place: the pinned library subset, the timeline, the renderer, the checks
-and the four workflows are pushed. What the renderer shows today is the **layout pass**: the approved panel picture
-for 41 sub-shots and the plan's blocking in a neutral pose for the other 85. Acting (poses, expressions, hands,
-props in motion) is Stage 8.
+Stage 7 (remote production setup) is in place and has run end to end on GitHub Actions: `validate`, `preview`,
+`render-segments` (24 segments) and `final-render` (join, narration muxed once, verification). The run ids and the
+verification figures are in `BACKUP_MANIFEST.md`. What the renderer shows today is the **layout pass**: the approved
+panel picture for 41 sub-shots and the plan's blocking in a neutral pose for the other 85. Acting (poses,
+expressions, hands, props in motion) is Stage 8.
 
 Open items for the owner are listed in `BACKUP_MANIFEST.md` (Open gate). Technical checks never stand in for an
 artistic or listening review; those flags stay false until the review actually happens. See
