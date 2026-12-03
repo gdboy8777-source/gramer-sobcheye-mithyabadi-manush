@@ -4,13 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       reuse_asr:
-        description: "Reuse production/asr_words.json instead of re-transcribing"
+        description: "Skip the 4 ASR shards and reuse production/shards from the repo"
         type: boolean
         default: false
-  push:
-    paths:
-      - "scripts/analyze_audio.py"
-      - ".github/workflows/analyze-audio.yml"
 
 permissions:
   contents: write
@@ -57,6 +53,7 @@ jobs:
 
   asr:
     needs: plan
+    if: ${{ !inputs.reuse_asr }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -101,6 +98,7 @@ jobs:
 
   merge:
     needs: [plan, asr]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.asr.result == 'success' || needs.asr.result == 'skipped') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -114,7 +112,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
           python -m pip install --upgrade pip
-          pip install "numpy==2.2.6"
+          pip install "numpy==2.2.6" "faster-whisper==1.1.1" "requests>=2.31"
 
       - name: Download the original narration (Release asset, checksum verified)
         run: |
@@ -128,14 +126,16 @@ jobs:
           name: audio-plan
           path: production
 
+      # Skipped when the asr job was skipped; the shards committed in the repo are then used.
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           pattern: asr-shard-*
           merge-multiple: true
           path: production/shards
 
       - name: Align script to audio
-        run: python scripts/analyze_audio.py --merge ${{ inputs.reuse_asr && '--reuse-asr' || '' }}
+        run: python scripts/analyze_audio.py --merge
 
       - name: Upload results
         if: always()
