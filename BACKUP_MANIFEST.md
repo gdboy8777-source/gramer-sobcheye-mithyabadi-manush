@@ -36,6 +36,7 @@ the remote upload has been verified.
 | `production/camera_plan.md` | Git history | pending |
 | `film/cast.py` (cast and the seated pose), `scripts/make_character_pack.py` | Git history | yes |
 | `film/places.py`, `scripts/make_environment_pack.py`, `approvals/environment_designs/` (9 PNG sheets, `README.md`, `places.json`) | Git history | yes — rendered by `scripts/make_environment_pack.py`; **approved by the owner on 2026-12-03** (pack commit `34ccbde6…`) |
+| `film/props.py`, `scripts/make_keyscene_board.py`, `approvals/key_scenes/` (15 PNG sheets, `README.md`, `key_scenes.json`) | Git history | proposal — rendered by `scripts/make_keyscene_board.py`; **Stage 6 gate, not approved yet** (28 panels for shots 1–70) |
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
 | `approvals/character_designs/` (11 PNG sheets, `README.md`, `cast.json`, `APPROVAL.md`), `approvals/approvals.json` | Git history | yes — rendered by `scripts/make_character_pack.py`; **approved by the owner on 2026-12-03** (pack commit `63a276c4…`) |
 | other `approvals/**`, other `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | pending |
@@ -62,6 +63,7 @@ the remote upload has been verified.
 
 ## Open gate
 
-- Stage 6 (key-scene board): next. Nothing in it is approved yet.
+- Stage 6 (key-scene board): the proposal is rendered and backed up (28 panels, 14 sheets and an overview in
+  `approvals/key_scenes/`). Nothing in it is approved yet.
 
 No credential, token, `.env` or `.git/config` is stored in this repository.

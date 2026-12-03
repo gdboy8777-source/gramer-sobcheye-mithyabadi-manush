@@ -411,6 +411,70 @@ def seated(vid, x, ground=890, scale=1.32, poses=None, emotion="neutral", lean=0
     return f'<g transform="translate({x - 220 * scale} {ground - 569 * scale}) scale({scale})">{content}</g>'
 
 
+def _seated_torso(vid):
+    """The torso as seated() draws it: the anwar lungi cut at the knee, the amena sari folded over the lap."""
+    tpl = CAST[vid]["tpl"]
+    torso = TORSOS[vid]
+    if tpl == "anwar":
+        torso = seated_lungi(torso)
+    if tpl == "amena":
+        torso = torso.replace("M171 320 Q222 306 271 320 L284 538 Q220 550 156 538Z",
+                              "M171 320 Q222 306 271 320 Q277 365 315 415 Q324 443 310 462 L302 526 Q242 536 192 528 L176 456 Q142 417 157 381Z")
+        torso = torso.replace("M158 526 Q220 536 282 526 L284 538 Q220 550 156 538Z", "M192 516 Q247 525 303 514 L302 526 Q242 536 192 528Z")
+    return torso
+
+
+def actor_parts(vid, x, ground=890, scale=1.32, poses=None, emotion="neutral", lean=0, nod=0, bodydy=0, feet=None,
+                view="front", isblink=False, look=0, kneebend=0, rootlift=0, ident="", seated=False, drop=SEAT_DROP):
+    """The same figure as actor() or seated(), returned as ``(body, arms)``.
+
+    ``body`` is the figure without its arms; ``arms`` is its two arms and hands in the same transform. Draw ``body``,
+    then whatever the hands hold, then ``arms``: the hand then lies over the prop instead of behind it, and a prop
+    held against the chest is not covered by the torso. Nothing else about the figure changes.
+    """
+    e = CAST[vid]
+    tpl = e["tpl"]
+    c = dict(e, expression=emotion, blink=isblink, look=look)
+    sx, sy, tx, ty = _scale(e)
+    if poses is None:
+        poses = deepcopy(A.REST)
+    torso = _seated_torso(vid) if seated else TORSOS[vid]
+    with _remap(tpl, e):
+        arms = "".join(A.arm_svg(c, j, p, False) for j, p in enumerate(poses))
+        if seated:
+            leg = A.seated_legs_svg(tpl, feet or [(199, 553), (241, 553)], drop, kneebend)
+        else:
+            leg = A.legs_svg(tpl, feet or [(199, 561), (241, 561)], bodydy, kneebend)
+    body = _wrap(_recolour(torso, e), e)
+    arms = _wrap(_recolour(arms, e), e)
+    leg = _wrap(_recolour(leg, e), e)
+    neck = ty + sy * 254
+    hd = f'<g transform="rotate({nod} 220 {neck:.2f})"><g transform="{_head_xform(e)}">{head_v(c, 0, view)}</g></g>'
+    if seated:
+        upper = f'<g transform="translate(0 {drop}) rotate({lean} 220 409)">'
+        outer = f'<g transform="translate({x - 220 * scale} {ground - 569 * scale}) scale({scale})">'
+    else:
+        upper = f'<g transform="translate(0 {bodydy}) rotate({lean} 220 430)">'
+        outer = f'<g transform="translate({x - 220 * scale} {ground - 569 * scale - rootlift}) scale({scale})">'
+
+    def isolate(frag, tag):
+        ns = vid + tag + ident
+        frag = re.sub(r'id="([^"]+)"', lambda m: 'id="' + ns + "-" + m.group(1) + '"', frag)
+        return re.sub(r"url\(#([^\)]+)\)", lambda m: "url(#" + ns + "-" + m.group(1) + ")", frag)
+
+    return (isolate(outer + leg + upper + body + hd + "</g></g>", "body"),
+            isolate(outer + upper + arms + "</g></g>", "arms"))
+
+
+def inv_hand_seated(vid, wx, wy, x, ground=890, scale=1.32, lean=0, drop=SEAT_DROP):
+    """World point -> the body space of a seated() figure (the inverse of its transforms)."""
+    e = CAST[vid]
+    sx, sy, tx, ty = _scale(e)
+    p = ((wx - x) / scale + 220, (wy - ground) / scale + 569 - drop)
+    p = A.rot(p, -lean, (220, 409))
+    return ((p[0] - tx) / sx, (p[1] - ty) / sy)
+
+
 def inv_hand(vid, wx, wy, x, ground=890, scale=1.32, lean=0, bodydy=0):
     """World point -> this actor's body space (the inverse of actor()'s transforms)."""
     e = CAST[vid]

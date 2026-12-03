@@ -205,8 +205,12 @@ def _tea_counter(w=597, h=581):
     return named("tea-counter", s)
 
 
-def bazaar():
-    """E21 with both of the old film's shopfronts removed: a cloth shop on the left, Jalil's tea stall on the right."""
+def bazaar(avoid_blue=False):
+    """E21 with both of the old film's shopfronts removed: a cloth shop on the left, Jalil's tea stall on the right.
+
+    ``avoid_blue`` recolours the one blue shirt hanging in the cloth shop to purple, so that it cannot be mistaken for
+    Babu's blue shirt in the shots that show the panjabi (the storyboard's continuity rule). The default is the
+    approved Stage 5 place, unchanged."""
     L = V.BUILD["E21"]()
     bg = L["background"]
     for old in (V.shopfront(0, 264, 636, 581, "stationery"), V.shopfront(1323, 264, 597, 581, "frame"),
@@ -214,7 +218,11 @@ def bazaar():
         bg = _cut(bg, old)
     for xx in range(1520, 1680, 42):
         bg = _cut(bg, e(xx, 918, 23, 23, "#749043"))
-    bg += g(_cloth_shop(), 0, 264) + g(_tea_stall(), 1323, 264)
+    shop = _cloth_shop()
+    if avoid_blue:
+        assert shop.count('fill="#4f7f9a"') == 1
+        shop = shop.replace('fill="#4f7f9a"', 'fill="#8a6f9a"')
+    bg += g(shop, 0, 264) + g(_tea_stall(), 1323, 264)
     mid = g(_tea_counter(), 1323, 264) + _bench(1284, 1012, 290, 139) + _bench(1604, 1012, 280, 139)
     return layers(bg, mid, L["foreground"])
 
@@ -246,7 +254,7 @@ def rahima_room(dark=False):
 
 
 # ------------------------------------------------------------------ 5. school (new): office, exterior, window on the back lane
-def school_office():
+def school_office(dark=False):
     bg = room("#dcd6b4", "#9c7f5c", True)
     bg += r(155, 566, 1630, 246, "#9db5a0", 0, "none") + l(155, 566, 1785, 566, "#6f8f7c", 5)
     bg += vent(420, 178, 230, 62) + vent(1240, 178, 230, 62)
@@ -265,6 +273,8 @@ def school_office():
     mid = E.table(1330, 960, 560, 200, "#8a5a36")
     mid += r(1390, 797, 150, 120, "#7f8f8a", 4) + r(1400, 807, 130, 44, "#93a39d", 3) + r(1400, 861, 130, 44, "#93a39d", 3)
     mid += l(1445, 829, 1485, 829, "#5d6b67", 5) + l(1445, 883, 1485, 883, "#5d6b67", 5)
+    if dark:
+        bg, mid = night(bg), night(mid)
     return layers(bg, mid)
 
 
@@ -403,8 +413,20 @@ def relative_yard():
     return _yard(roof="#7f979c", roof2="#8fa6a8", wall="#d6c59a", hay=False, mango=False)
 
 
-def kuddus_doorway():
-    """From inside Kuddus's room through the open door: the yard, the haystack and the way out (shot 44)."""
+def _almirah(x, y, w=330, h=540):
+    """An old wooden almirah. Anchor: the top-left corner."""
+    s = r(x - 12, y - 22, w + 24, 26, "#6f4a2c", 4) + r(x, y, w, h, "#8a5f3a", 4) + l(x + w / 2, y + 8, x + w / 2, y + h - 8, "#6f4a2c", 3)
+    for xx in (x + w * .27, x + w * .73):
+        s += r(xx - w * .16, y + 40, w * .32, h * .38, "none", 3, "#6f4a2c", 2)
+        s += r(xx - w * .16, y + h * .52, w * .32, h * .36, "none", 3, "#6f4a2c", 2)
+    s += e(x + w / 2 - 14, y + h * .47, 5, 9, "#c1b78a", "none") + e(x + w / 2 + 14, y + h * .47, 5, 9, "#c1b78a", "none")
+    s += r(x + 8, y + h - 22, w - 16, 22, "#6f4a2c", 0, "none")
+    return named("almirah", s)
+
+
+def kuddus_doorway(furnished=False):
+    """From inside Kuddus's room through the open door: the yard, the haystack and the way out (shot 44).
+    ``furnished`` adds the wooden bed and the old almirah that the narration names in shot 36."""
     out = _yard()["background"]
     ox, oy, ow, oh = 690, 150, 540, 700
     bg = r(0, 0, 1920, 1080, "#5b4630", 0, "none") + p("M0 850H1920V1080H0Z", "#7a5a3c", "none")
@@ -415,7 +437,40 @@ def kuddus_doorway():
     for yy in (oy + 70, oy + oh * .54):
         bg += poly([(ox + 16, yy), (ox + 128, yy + 18), (ox + 128, yy + 150), (ox + 16, yy + 138)], "#895030")
     bg += r(ox - 60, oy + oh, ow + 120, 24, "#bc9a68", 3)
+    if furnished:
+        bg += dusk(_cot(110, 1010, 520) + _almirah(1440, 310))
     return layers(bg)
+
+
+def kuddus_front():
+    """The room's front seen from the yard: the open door on the right, the old hook beside it, a corner of the
+    empty bed inside, the empty courtyard on the left and the village beyond (shot 70)."""
+    bg = r(0, 0, 1920, 1080, "#bcd8dc", 0, "none")
+    bg += p("M0 330Q300 250 620 320Q900 262 1180 318V660H0Z", "#8cae73", "none")
+    for xx in (120, 520, 860):
+        bg += bush(xx, 600, 1.2, "#7fa06c")
+    bg += tree(230, 640, .95, "#4f7d47") + banana(520, 630, .75) + palm(820, 610, .7)
+    bg += r(0, 640, 1920, 440, "#c3a069", 0, "none") + p("M0 790Q480 740 960 800Q1400 850 1920 780V1080H0Z", "#d2b47e", "none")
+    bg += fence(0, 700, 1060, 120)
+    bg += poly([(1040, 200), (1920, 200), (1920, 70), (1110, 70)], "#8d8478")
+    for xx in range(1100, 1920, 52):
+        bg += l(xx, 78, xx - 40, 192, "#b0a797", 3)
+    bg += r(1060, 200, 860, 600, "#cdb384", 0)
+    for xx in range(1076, 1920, 26):
+        bg += l(xx, 208, xx, 796, "#b79c6c", 2)
+    bg += r(1030, 800, 890, 40, "#b29569", 3) + r(1000, 840, 920, 26, "#c8af82", 3)
+    bg += r(1100, 420, 130, 150, "#6f4930", 4) + r(1110, 430, 110, 130, "#3f6b55", 2) + l(1165, 430, 1165, 560, "#276f6b", 3)
+    for yy in range(446, 560, 22):
+        bg += l(1116, yy, 1214, yy, "#276f6b", 2)
+    ox, oy, ow, oh = 1420, 270, 240, 530
+    bg += r(ox - 18, oy - 18, ow + 36, oh + 18, "#6f4930", 4) + r(ox, oy, ow, oh, "#4a3a2a", 0, "none")
+    bg += (r(ox + 40, oy + oh - 90, 200, 24, "#8a6238", 3) + r(ox + 44, oy + oh - 114, 196, 26, "#d9cdb0", 6)
+           + l(ox + 52, oy + oh - 66, ox + 52, oy + oh, "#7d5632", 9) + l(ox + 228, oy + oh - 66, ox + 228, oy + oh, "#7d5632", 9))
+    bg += poly([(ox, oy), (ox - 150, oy + 26), (ox - 150, oy + oh - 8), (ox, oy + oh)], "#9e6339")
+    for yy in (oy + 50, oy + oh * .54):
+        bg += poly([(ox - 12, yy), (ox - 130, yy + 18), (ox - 130, yy + 150), (ox - 12, yy + 138)], "#895030")
+    bg += e(1760, 400, 8, 8, "#6f6a5c", "none") + p("M1760 400q0 28 20 28q13 0 13-13", "none", "#6f6a5c", 5)
+    return layers(bg, "", leaf_fg())
 
 
 # ------------------------------------------------------------------ 8. lane, bus stand, workshop, city room
@@ -565,7 +620,14 @@ PLACES = {
     "kuddus_doorway": dict(bn="দরজা দিয়ে বাইরের উঠান", en="Doorway to the yard", base="new", research="assumption",
                            build=kuddus_doorway, shots=_shots(44), ground=850,
                            notes=["Seen from inside the room: the open door, the yard and the haystack beyond. Babu stands in "
-                                  "the doorway with his back to the camera."]),
+                                  "the doorway with his back to the camera.",
+                                  "A furnished variant adds the wooden bed and the old almirah (proposed with the Stage 6 board)."]),
+    "kuddus_front": dict(bn="ঘরের সামনে (উঠান থেকে)", en="The room's front from the yard", base="new", research="assumption",
+                         build=kuddus_front, shots=_shots(70), ground=880,
+                         notes=["The open door on the right, the old hook beside it, a corner of the empty bed inside, the "
+                                "empty courtyard on the left, the bamboo fence and the village beyond. The storyboard asks for "
+                                "this composition in the final shot; the Stage 5 pack showed shot 70 on the veranda instead.",
+                                "Proposed with the Stage 6 board; not part of the approved Stage 5 pack."]),
     "relative_yard": dict(bn="আত্মীয়ের উঠান", en="A relative's yard", base="new", research="assumption", build=relative_yard,
                           shots=_shots(45), ground=960,
                           notes=["The same house type as Kuddus's with a blue-grey roof, a palm instead of a mango tree and no "
