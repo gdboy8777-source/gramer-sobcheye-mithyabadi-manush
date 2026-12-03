@@ -62,8 +62,17 @@ def decode_audio(path, rate):
     return np.frombuffer(p.stdout, "<f4")
 
 
+def film_frames():
+    """The film's frame count (production/shot_timing.json)."""
+    import json
+    root = Path(__file__).resolve().parents[1]
+    return json.loads((root / "production" / "shot_timing.json").read_text(encoding="utf-8"))["total_frames"]
+
+
 def verify(path, start=0, end=None, narration=None, min_motion=None):
     path = Path(path)
+    if end is None:
+        end = film_frames()
     info = probe(path)
     v = next(s for s in info["streams"] if s["codec_type"] == "video")
     a = next((s for s in info["streams"] if s["codec_type"] == "audio"), None)
@@ -144,7 +153,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("video")
     ap.add_argument("--start", type=int, default=0, help="first frame of the range the file covers")
-    ap.add_argument("--end", type=int, help="one past the last frame (default: the whole film)")
+    ap.add_argument("--end", type=int, help="one past the last frame (default: the film's last frame, 23198)")
     ap.add_argument("--narration", help="the supplied narration WAV, to compare the audio with")
     ap.add_argument("--min-motion", type=float, help="require this share of frame pairs to differ (0.80 in the reference)")
     ap.add_argument("--report", help="write the JSON receipt here")
