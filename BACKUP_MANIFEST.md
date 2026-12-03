@@ -33,7 +33,9 @@ the remote upload has been verified.
 | `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `script_sentences.json`, `asr_words.json`, `gap_pass.json`, `silence.json`, `plan.json`, `shards/` | Git history (written by the `analyze-audio` workflow, commit `7feb2b023b81f3bcfe4c74676c81ddc5f89f8ff8`, run 47109201941; earlier runs `415793ba…`, `4c642f78…` remain in history) | yes — sizes re-read from the remote tree |
 | `production/cue_audit.md`, `production/cue_audit.json` | Git history (commit `342f9f20a79c676f215ced6e1659cb65306918ac`, re-run against the `7feb2b02…` sentence times; first run `01ae4f63…`) | yes |
 | `production/shot_timing.json`, `production/shot_timing.md`, `production/dialogue_map.json` | Git history (commit `480805be7cf4e5474c6c49f9aa35052df2139d39`, built from the `7feb2b02…` sentence times) | yes |
-| `production/camera_plan.md` | Git history | pending |
+| `production/camera_plan.md` (71 blocks, Appendices A–E) | Git history (commit `e6fc7cc159910244023bc4aaa7a19236ca9a456e`) | yes — blob `f325eb90…` re-read from the remote tree; Appendix A rebuilt and the framing check run by `scripts/check_camera_plan.py` (126 sub-shots, 0 failures) |
+| `production/storyboard_blocks.json` (the storyboard's 70 blocks as data, the source of the camera plan's directives) | Git history (commit `e6fc7cc159910244023bc4aaa7a19236ca9a456e`) | yes — blob `bbfd8183…` re-read from the remote tree |
+| `scripts/check_camera_plan.py` (reads the plan's cameras, checks the framing rule and the time lines against `shot_timing.json`, rebuilds Appendix A) | Git history (commit `e6fc7cc159910244023bc4aaa7a19236ca9a456e`) | yes — blob `c30fb313…` re-read from the remote tree |
 | `film/cast.py` (cast and the seated pose; `actor_parts()` and the seated torso added for Stage 6), `scripts/make_character_pack.py` | Git history | yes |
 | `film/places.py`, `scripts/make_environment_pack.py`, `approvals/environment_designs/` (9 PNG sheets, `README.md`, `places.json`) | Git history | yes — rendered by `scripts/make_environment_pack.py`; **approved by the owner on 2026-12-03** (pack commit `34ccbde6…`) |
 | `film/props.py`, `scripts/make_keyscene_board.py`, `approvals/key_scenes/` (15 PNG sheets, `README.md`, `APPROVAL.md`, `key_scenes.json`) | Git history | yes — rendered by `scripts/make_keyscene_board.py`; **approved by the owner on 2026-12-03** (board commit `020e5e47…`; 28 panels for shots 1–70) |
@@ -67,7 +69,11 @@ the remote upload has been verified.
 
 ## Open gate
 
-- Stage 6 (key-scene board) was approved on 2026-12-03. Open: `production/camera_plan.md`, the render workflows and
-  the animation build (Stages 7–11). Floor sitting, lying in bed and the back-view walk remain unsolved.
+- Stage 6 (key-scene board) was approved on 2026-12-03 and `production/camera_plan.md` is written and pushed.
+  Open: the render workflows and the animation build (Stages 7–11). Floor sitting and the back-view walk remain
+  unsolved; lying in bed uses the fixed `bed_form`.
+- Camera plan (2026-12-03): three items wait for the owner's confirmation before Stage 8 — the 66b frame raised 50 px so
+  Rashed's head is inside, the notebook amounts in 67 (placeholders), and the exit in 70b (back-view walk or a mirrored
+  walk).
 
 No credential, token, `.env` or `.git/config` is stored in this repository.
