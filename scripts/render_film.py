@@ -202,7 +202,9 @@ def cmd_segment(args):
 def cmd_assemble(args):
     """Join the segments without re-encoding and mux the narration once."""
     seg_dir = Path(args.segments)
-    sides = sorted(seg_dir.glob("seg_*.json"))
+    # seg_0000_f00000-01000.json is a sidecar; seg_0000_f00000-01000.verify.json is
+    # that segment's verification report and is not a segment.
+    sides = sorted(f for f in seg_dir.glob("seg_*.json") if not f.name.endswith(".verify.json"))
     assert sides, f"no segment sidecars in {seg_dir}"
     segs = [json.loads(s.read_text()) for s in sides]
     segs.sort(key=lambda s: s["start"])

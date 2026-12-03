@@ -111,11 +111,20 @@ jobs:
         run: |
           python - <<'PY'
           import json, glob
-          segs = sorted((json.loads(open(f).read()) for f in glob.glob("segments/seg_*.json")), key=lambda s: s["start"])
+          # seg_*.json are the sidecars; seg_*.verify.json are the verification reports
+          sides = sorted(f for f in glob.glob("segments/seg_*.json") if not f.endswith(".verify.json"))
+          segs = sorted((json.loads(open(f).read()) for f in sides), key=lambda s: s["start"])
           total = json.loads(open("production/shot_timing.json").read())["total_frames"]
           gaps = [(a["end"], b["start"]) for a, b in zip(segs, segs[1:]) if a["end"] != b["start"]]
           covered = sum(s["frames"] for s in segs)
           print(f"{len(segs)} segments, {covered} frames, film has {total}")
+          bad = []
+          for s in segs:
+              r = json.loads(open("segments/" + s["file"][:-4] + ".verify.json").read())
+              if not r["technicalPassed"] or r["framesDecoded"] != s["frames"]:
+                  bad.append((s["file"], r["problems"]))
+          assert not bad, bad
+          print("every segment's verification report passed")
           if "${{ inputs.only }}" == "":
               assert not gaps and segs[0]["start"] == 0 and segs[-1]["end"] == total, (gaps, segs[0]["start"], segs[-1]["end"])
               print("the segments tile the film with no gap and no overlap")
