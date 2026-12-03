@@ -1,9 +1,9 @@
 name: "Film render environment"
-description: "Python 3.13, the hash-pinned dependencies (requirements.lock) and, when asked, ffmpeg and the narration"
+description: "Python 3.13, the hash-pinned dependencies (requirements.lock) and, when asked, the pinned FFmpeg build and the narration"
 
 inputs:
   ffmpeg:
-    description: "Install ffmpeg (segments, preview and final assembly need it)"
+    description: "Install FFmpeg (segments, preview and final assembly need it)"
     required: false
     default: "true"
   narration:
@@ -20,8 +20,8 @@ runs:
         cache: pip
         cache-dependency-path: requirements.lock
 
-    # Every download here is retried with a time limit: a runner whose package
-    # mirror stalls must fail and be re-run, never sit in the step for hours.
+    # Every download here is retried with a time limit: a runner whose network
+    # stalls must fail and be re-run, never sit in the step for hours.
     - shell: bash
       run: |
         for attempt in 1 2 3; do
@@ -33,34 +33,37 @@ runs:
         done
         python -c "import PIL, numpy, resvg_py, uharfbuzz, fontTools; print('Pillow', PIL.__version__, '| numpy', numpy.__version__)"
 
+    # FFmpeg is the pinned static build of FFmpeg 8.1.4 (GPL: libx264 and the
+    # native AAC encoder) published by the FFmpeg-Builds project. The distro
+    # package is not used: `apt-get update` stalled for 19 minutes on 3 of 24
+    # runners in one run, and that package's version changes with the runner
+    # image, so segments would not all be encoded by one known build.
     - shell: bash
       if: inputs.ffmpeg == 'true'
+      env:
+        FFMPEG_URL: "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-03-12-48/ffmpeg-n8.1.4-linux64-gpl-8.1.tar.xz"
+        FFMPEG_SHA256: "e832b4561680cc0980dbeac8f02c6dcdb5a1a5f97ae8f9ea689df280603bc826"
       run: |
-        if command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null; then
-          ffmpeg -version | head -1
-          exit 0
-        fi
-        export DEBIAN_FRONTEND=noninteractive
-        apt_opts=(-o Acquire::ForceIPv4=true -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=2)
-        # The image's own package lists are tried first. `apt-get update` is the
-        # step that stalls on a slow mirror (seen on 3 of 24 runners in one run)
-        # and it is not needed while the lists are fresh.
-        if timeout 600 sudo apt-get "${apt_opts[@]}" install -y -qq ffmpeg; then
-          ffmpeg -version | head -1
-          exit 0
-        fi
-        echo "install with the image's package lists failed; refreshing them"
+        set -euo pipefail
+        dest="$RUNNER_TEMP/ffmpeg"
+        archive="$RUNNER_TEMP/ffmpeg.tar.xz"
+        ok=0
         for attempt in 1 2 3; do
-          if timeout 300 sudo apt-get "${apt_opts[@]}" update -qq \
-             && timeout 600 sudo apt-get "${apt_opts[@]}" install -y -qq ffmpeg; then
-            ffmpeg -version | head -1
-            exit 0
+          if curl -fsSL --retry 3 --retry-delay 5 --connect-timeout 30 -o "$archive" "$FFMPEG_URL" \
+             && echo "$FFMPEG_SHA256  $archive" | sha256sum -c -; then
+            ok=1
+            break
           fi
-          echo "ffmpeg install attempt $attempt failed; retrying in 15 s"
-          sleep 15
+          echo "ffmpeg download attempt $attempt failed; retrying in 10 s"
+          sleep 10
         done
-        echo "ffmpeg could not be installed" >&2
-        exit 1
+        [ "$ok" = 1 ]
+        mkdir -p "$dest"
+        tar -xJf "$archive" -C "$dest" --strip-components=1
+        rm -f "$archive" "$dest/bin/ffplay"
+        echo "$dest/bin" >> "$GITHUB_PATH"
+        "$dest/bin/ffmpeg" -version | head -1
+        "$dest/bin/ffmpeg" -hide_banner -encoders 2>/dev/null | grep -E " libx264 | aac "
 
     - shell: bash
       if: inputs.narration == 'true'

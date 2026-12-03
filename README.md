@@ -7,8 +7,8 @@ Audio-first 2D film in the owner's original flat-SVG Bangladesh cartoon style.
 | Story | গ্রামের সবচেয়ে মিথ্যাবাদী মানুষ (supplied script + storyboard, single narrator) |
 | Picture | 1920×1080, 16:9, 24 fps, H.264 + AAC, 23,198 frames (16:06.58) |
 | Style source | [assets-library-and-reference-style](https://github.com/gdboy8777-source/assets-library-and-reference-style) pinned at `f18932276c54f8bb309ad5c3da8f4ca8572ce236` (`v1.1.0-production-pack`) |
-| Engine | The library's Python/SVG runtime. SVG is rasterised with **resvg** (`vendor/library/shim/cairosvg.py` routes the library's `cairosvg` calls to the `resvg-py` wheel, the rasteriser the approved sheets were made with) and encoded with FFmpeg |
-| Where it renders | GitHub Actions runners (`ubuntu-24.04`, Python 3.13, hash-pinned `requirements.lock`) |
+| Engine | The library's Python/SVG runtime. SVG is rasterised with **resvg** (`vendor/library/shim/cairosvg.py` routes the library's `cairosvg` calls to the `resvg-py` wheel, the rasteriser the approved sheets were made with) and encoded with **FFmpeg 8.1.4** (pinned static build, sha256-checked, `libx264` + AAC) |
+| Where it renders | GitHub Actions runners (`ubuntu-24.04`, Python 3.13, hash-pinned `requirements.lock`, pinned FFmpeg build; all set up by `.github/actions/setup`) |
 | Narration | Supplied `NARRATION.wav`, unchanged, muxed once across the final film |
 | Backup home | This repository (public) |
 
@@ -63,7 +63,7 @@ the film. MP4s, frames and caches are never committed.
 ```bash
 # remote (preferred): Actions tab -> validate / preview / render-segments / final-render
 
-# local equivalent (Python 3.13 and ffmpeg on PATH; no system Cairo library is needed)
+# local equivalent (Python 3.13 and any ffmpeg/ffprobe on PATH; no system Cairo library is needed)
 python -m venv .venv && source .venv/bin/activate
 pip install --require-hashes -r requirements.lock
 python scripts/check_vendor.py
