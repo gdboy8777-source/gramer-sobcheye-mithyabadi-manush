@@ -22,8 +22,9 @@ the remote upload has been verified.
 
 | Path | Storage | Verified |
 |---|---|---|
-| `scripts/analyze_audio.py`, `.github/workflows/analyze-audio.yml` | Git history | yes |
-| `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `asr_words.json`, `silence.json`, `plan.json`, `shards/` | Git history (written by the `analyze-audio` workflow) | pending |
+| `scripts/analyze_audio.py`, `scripts/audit_cues.py`, `.github/workflows/analyze-audio.yml` | Git history | yes |
+| `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `script_sentences.json`, `asr_words.json`, `gap_pass.json`, `silence.json`, `plan.json`, `shards/` | Git history (written by the `analyze-audio` workflow, commit `4c642f7800c67a9bde1608c84f208f5ed88487be`) | yes — sizes re-read from the remote tree |
+| `production/cue_audit.md`, `production/cue_audit.json` | Git history (commit `01ae4f6370163a24f2804122a902fc2e095a3887`) | yes |
 | `production/shot_timing.json`, `camera_plan.md`, `dialogue_map.json` | Git history | pending |
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
 | `approvals/**` | Git history | pending |
