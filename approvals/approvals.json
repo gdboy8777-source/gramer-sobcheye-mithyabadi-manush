@@ -36,6 +36,72 @@
     "Sari and pallu adjustment is not solved (Rahima, Halima).",
     "Only the 23 closed-mouth expressions are used in scenes."
    ]
+  },
+  {
+   "gate": "Stage 5 - environment design",
+   "status": "approved",
+   "date": "2026-12-03",
+   "approved_commit": "34ccbde6beb7447964389f51c968085907a4303f",
+   "approved_files": [
+    "approvals/environment_designs/00_places_overview.png",
+    "approvals/environment_designs/01_cemetery.png",
+    "approvals/environment_designs/02_bazaar_tea_stall.png",
+    "approvals/environment_designs/03_tailor.png",
+    "approvals/environment_designs/04_rahima_home.png",
+    "approvals/environment_designs/05_school.png",
+    "approvals/environment_designs/06_hospital.png",
+    "approvals/environment_designs/07_kuddus_home.png",
+    "approvals/environment_designs/08_lane_bus_workshop.png",
+    "approvals/environment_designs/APPROVAL.md",
+    "approvals/environment_designs/README.md",
+    "approvals/environment_designs/places.json"
+   ],
+   "decision": "The owner approved all 19 places as proposed.",
+   "answers": {
+    "pack": "approve_all",
+    "signs": "keep_both - tea stall 'জলিল টি স্টল', school 'আদর্শ উচ্চ বিদ্যালয়'",
+    "hospital": "corridor - the bed stays in the library corridor",
+    "rig": "both - front-seated pose and night/dusk palette approved"
+   },
+   "scope": "All 19 places in film/places.py, covering shots 1-70: 11 new sets, 3 neutralised library stages, 4 library stages used as they are or extended; plus the seated pose in film/cast.py and the night and dusk palettes in film/places.py.",
+   "research_status": {
+    "assumption": [
+     "cemetery",
+     "tailor",
+     "doctor_desk",
+     "kuddus_yard",
+     "kuddus_doorway",
+     "relative_yard",
+     "workshop",
+     "city_room"
+    ],
+    "partial": [
+     "bus_stand"
+    ],
+    "usable": [
+     "bazaar",
+     "school_office",
+     "school_exterior",
+     "school_window"
+    ],
+    "library": [
+     "rahima_yard",
+     "rahima_room",
+     "hospital",
+     "kuddus_veranda",
+     "lane",
+     "lane_night"
+    ]
+   },
+   "limits_carried_forward": [
+    "Floor sitting and lying in bed are not runtime poses (shots 15, 16, 21, 22, 25, 26).",
+    "A back-view walk is not solved (shots 23, 44, 70); the static back view exists.",
+    "The lungi does not follow the legs when a figure walks (Jalil, Kuddus in the flashback).",
+    "Sari and pallu adjustment is not solved (Rahima, Halima).",
+    "Only the 23 closed-mouth expressions are used in scenes.",
+    "Props are not designed (prescription, blue shirt, notebook, water glass, medicine bottle and the rest).",
+    "production/camera_plan.md is not written."
+   ]
   }
  ]
 }

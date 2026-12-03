@@ -35,7 +35,7 @@ the remote upload has been verified.
 | `production/shot_timing.json`, `production/shot_timing.md`, `production/dialogue_map.json` | Git history (commit `480805be7cf4e5474c6c49f9aa35052df2139d39`, built from the `7feb2b02…` sentence times) | yes |
 | `production/camera_plan.md` | Git history | pending |
 | `film/cast.py` (cast and the seated pose), `scripts/make_character_pack.py` | Git history | yes |
-| `film/places.py`, `scripts/make_environment_pack.py`, `approvals/environment_designs/` (9 PNG sheets, `README.md`, `places.json`) | Git history | yes — Stage 5 proposal, rendered by `scripts/make_environment_pack.py`; **not approved yet** |
+| `film/places.py`, `scripts/make_environment_pack.py`, `approvals/environment_designs/` (9 PNG sheets, `README.md`, `places.json`) | Git history | yes — rendered by `scripts/make_environment_pack.py`; **approved by the owner on 2026-12-03** (pack commit `34ccbde6…`) |
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
 | `approvals/character_designs/` (11 PNG sheets, `README.md`, `cast.json`, `APPROVAL.md`), `approvals/approvals.json` | Git history | yes — rendered by `scripts/make_character_pack.py`; **approved by the owner on 2026-12-03** (pack commit `63a276c4…`) |
 | other `approvals/**`, other `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | pending |
@@ -56,9 +56,12 @@ the remote upload has been verified.
 - Stage 4 character design (2026-12-03): the whole pack is approved as proposed. Kuddus's flashback has a separate look
   (darker hair, olive shirt and lungi); Halima Khala is the new elderly variant, not Shiuli; the Head Sir wears the Mahbub
   costume with glasses.
+- Stage 5 environment design (2026-12-03): all 19 places approved as proposed. Signboards kept ("জলিল টি স্টল",
+  "আদর্শ উচ্চ বিদ্যালয়"); the hospital bed stays in the corridor; the front-seated pose and the night/dusk palette
+  are approved.
 
 ## Open gate
 
-- Stage 5 (environment design): the proposal (19 places, 35 views) is pushed; the owner's decision is pending. Nothing in it is approved yet.
+- Stage 6 (key-scene board): next. Nothing in it is approved yet.
 
 No credential, token, `.env` or `.git/config` is stored in this repository.
