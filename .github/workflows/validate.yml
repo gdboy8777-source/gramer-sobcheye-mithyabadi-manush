@@ -1,0 +1,50 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Pinned library subset (vendor/library)
+        run: python scripts/check_vendor.py
+
+      - name: Camera plan against the rig and the timing file
+        run: |
+          python scripts/check_camera_plan.py
+          git diff --exit-code production/camera_plan.md
+
+      - name: Timeline and shot data against the plan
+        run: python scripts/check_shot_list.py
+
+      - name: Approved key-scene panels, pixel for pixel
+        run: python scripts/check_panels.py
+
+      - name: Runner capacity
+        run: |
+          echo "cpus: $(nproc)"
+          free -h
+          df -h /
+          ffmpeg -version | head -1
+          python -c "import PIL, numpy, resvg_py; print('Pillow', PIL.__version__, '| numpy', numpy.__version__, '| resvg-py ok')"
+
+      - name: Contact sheet of every sub-shot (layout pass)
+        run: python scripts/render_film.py sheet --out review/subshots_sheet.jpg --workers 3
+
+      - name: Upload the contact sheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: subshot-sheet
+          path: review/subshots_sheet.jpg
+          retention-days: 14

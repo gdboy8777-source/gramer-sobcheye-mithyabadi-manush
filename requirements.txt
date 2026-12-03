@@ -1,0 +1,11 @@
+# Runtime dependencies of the film renderer and its checks (Python 3.13).
+# Exact versions; the hash-pinned set used on the runners is requirements.lock.
+#
+# resvg-py is the rasteriser: the approved design sheets were rendered with it and vendor/library/shim/cairosvg.py
+# routes the library's cairosvg calls to it, so that a film frame of an approved picture is that picture.
+# Pillow, fonttools and uharfbuzz are what the pinned library subset imports; numpy is used by the verifier.
+resvg-py==0.5.0
+pillow==12.3.0
+numpy==2.5.5
+fonttools==4.69.1
+uharfbuzz==0.57.0

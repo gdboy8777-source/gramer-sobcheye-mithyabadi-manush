@@ -1,0 +1,131 @@
+name: render-segments
+
+on:
+  workflow_dispatch:
+    inputs:
+      segment_frames:
+        description: "Frames per segment (the last one may be shorter)"
+        type: number
+        default: 1000
+      workers:
+        description: "Render processes per runner"
+        type: number
+        default: 3
+      only:
+        description: "Segment numbers to (re)render, comma-separated; empty = all"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      segments: ${{ steps.plan.outputs.segments }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          ffmpeg: "false"
+
+      - name: Plan the frame ranges
+        id: plan
+        run: |
+          python scripts/render_film.py info --segment-frames ${{ inputs.segment_frames }} > plan.json
+          only="${{ inputs.only }}"
+          if [ -n "$only" ]; then
+            jq -c --arg only "$only" \
+              '[.segments[] | select(.index as $i | ($only | split(",") | map(tonumber) | index($i)) != null)]' plan.json > selected.json
+          else
+            jq -c '.segments' plan.json > selected.json
+          fi
+          echo "segments=$(cat selected.json)" >> "$GITHUB_OUTPUT"
+          jq -r '.segments[] | "segment \(.index): frames \(.start)-\(.end) (\(.frames) f)"' plan.json
+
+      - name: Upload the plan
+        uses: actions/upload-artifact@v4
+        with:
+          name: segments-plan
+          path: plan.json
+          retention-days: 2
+
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        segment: ${{ fromJSON(needs.plan.outputs.segments) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Runner capacity
+        run: |
+          echo "cpus: $(nproc)"
+          free -h
+          df -h /
+          free_gb=$(df --output=avail -BG / | tail -1 | tr -dc '0-9')
+          echo "free disk: ${free_gb} GB"
+          test "$free_gb" -ge 5
+
+      - name: Render segment ${{ matrix.segment.index }} and verify it
+        run: |
+          s=${{ matrix.segment.start }}
+          e=${{ matrix.segment.end }}
+          i=${{ matrix.segment.index }}
+          name="segments/seg_$(printf '%04d' "$i")_f$(printf '%05d' "$s")-$(printf '%05d' "$e")"
+          python scripts/render_film.py segment --start "$s" --end "$e" --out "$name.mp4" --workers ${{ inputs.workers }}
+          python scripts/verify_render.py "$name.mp4" --start "$s" --end "$e" --report "$name.verify.json"
+
+      - name: Upload segment ${{ matrix.segment.index }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: segment-${{ matrix.segment.index }}
+          path: segments/
+          retention-days: 2
+
+  manifest:
+    needs: [plan, render]
+    if: ${{ always() && needs.plan.result == 'success' && needs.render.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          ffmpeg: "false"
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: segment-*
+          merge-multiple: true
+          path: segments
+
+      - name: Check that the segments tile the film
+        run: |
+          python - <<'PY'
+          import json, glob
+          segs = sorted((json.loads(open(f).read()) for f in glob.glob("segments/seg_*.json")), key=lambda s: s["start"])
+          total = json.loads(open("production/shot_timing.json").read())["total_frames"]
+          gaps = [(a["end"], b["start"]) for a, b in zip(segs, segs[1:]) if a["end"] != b["start"]]
+          covered = sum(s["frames"] for s in segs)
+          print(f"{len(segs)} segments, {covered} frames, film has {total}")
+          if "${{ inputs.only }}" == "":
+              assert not gaps and segs[0]["start"] == 0 and segs[-1]["end"] == total, (gaps, segs[0]["start"], segs[-1]["end"])
+              print("the segments tile the film with no gap and no overlap")
+          else:
+              print("partial set (only=${{ inputs.only }}): gaps are expected")
+          PY
+
+      - name: Upload the manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: segments-manifest
+          path: segments/*.json
+          retention-days: 2

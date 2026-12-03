@@ -1,0 +1,38 @@
+name: "Film render environment"
+description: "Python 3.13, the hash-pinned dependencies (requirements.lock) and, when asked, ffmpeg and the narration"
+
+inputs:
+  ffmpeg:
+    description: "Install ffmpeg (segments, preview and final assembly need it)"
+    required: false
+    default: "true"
+  narration:
+    description: "Download the supplied narration from the release and check its sha256"
+    required: false
+    default: "false"
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.13"
+        cache: pip
+        cache-dependency-path: requirements.lock
+
+    - shell: bash
+      run: python -m pip install --require-hashes -r requirements.lock
+
+    - shell: bash
+      if: inputs.ffmpeg == 'true'
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg
+
+    - shell: bash
+      if: inputs.narration == 'true'
+      run: |
+        mkdir -p inputs
+        curl -fsSL -o inputs/NARRATION.wav \
+          "https://github.com/gdboy8777-source/gramer-sobcheye-mithyabadi-manush/releases/download/inputs-v1/NARRATION.wav"
+        echo "b18392f4e1335ce019c6a7e3437b6a751e0a92b34ef8742820bdc76eb020c0ac  inputs/NARRATION.wav" | sha256sum -c -

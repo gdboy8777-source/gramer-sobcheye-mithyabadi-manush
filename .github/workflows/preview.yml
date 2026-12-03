@@ -1,0 +1,77 @@
+name: preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "First frame of the preview"
+        type: number
+        default: 0
+      frames:
+        description: "Number of frames (240 = 10 s)"
+        type: number
+        default: 240
+      workers:
+        description: "Render processes on the runner"
+        type: number
+        default: 3
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          narration: "true"
+
+      - name: Render the preview segment and verify it
+        run: |
+          start=${{ inputs.start }}
+          end=$((start + ${{ inputs.frames }}))
+          name="preview/preview_f$(printf '%05d' "$start")-$(printf '%05d' "$end")"
+          python scripts/render_film.py segment --start "$start" --end "$end" --out "$name.mp4" --workers ${{ inputs.workers }}
+          python scripts/verify_render.py "$name.mp4" --start "$start" --end "$end" --report "$name.verify.json"
+
+      - name: Add the narration of the same range (preview only; the final film is muxed once)
+        run: |
+          start=${{ inputs.start }}
+          frames=${{ inputs.frames }}
+          for f in preview/preview_f*.mp4; do
+            ffmpeg -y -hide_banner -loglevel error -i "$f" -ss "$(python -c "print($start / 24)")" \
+              -t "$(python -c "print($frames / 24)")" -i inputs/NARRATION.wav -map 0:v:0 -map 1:a:0 \
+              -c:v copy -c:a aac -b:a 192k -shortest "${f%.mp4}_with_narration.mp4"
+          done
+
+      - name: Upload the preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: preview/
+          retention-days: 14
+
+  stills:
+    needs: preview
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          ffmpeg: "false"
+
+      - name: Representative stills at full size
+        run: |
+          python scripts/render_film.py stills --labels 01,05a,13a,20,24b,26a,36b,49a,56,63b,66b,70 \
+            --out stills --workers ${{ inputs.workers }}
+
+      - name: Upload the stills
+        uses: actions/upload-artifact@v4
+        with:
+          name: stills
+          path: stills/
+          retention-days: 14
