@@ -280,7 +280,7 @@ def clamp_words(words, speech):
     return n
 
 
-def repeated_runs(words, n=4):
+def repeated_runs(words, n=3):
     """Indices of words that belong to a loop of >= n identical consecutive words."""
     bad = set()
     i = 0
@@ -293,6 +293,84 @@ def repeated_runs(words, n=4):
             bad.update(range(i, j))
         i = max(j, i + 1)
     return bad
+
+
+def repair_words(words, speech):
+    """Put every word inside the speech span it belongs to and give it a real duration.
+
+    Whisper often stamps a word at the end of its predecessor with no duration, or starts it
+    inside the pause before the phrase. Speech cannot start in a pause, so:
+      * a word that starts in a pause goes to the earlier span if that span still has room (its
+        last word ends 0.08 s or more before the offset) and the word is stamped no more than
+        0.60 s into the pause; otherwise it starts at the next onset;
+      * a word with no duration takes the room left before the offset; if there is none and the
+        next word begins after the following pause, it is the first word of that next span.
+    Returns (moved to another span, given a duration)."""
+    onsets = [s[0] for s in speech]
+    offsets = [s[1] for s in speech]
+    moved = squeezed = 0
+    for k, w in enumerate(words):
+        prev_end = words[k - 1]["end"] if k > 0 else 0.0
+        nxt_start = words[k + 1]["start"] if k + 1 < len(words) else None
+        i = bisect.bisect_right(onsets, w["start"] + 0.05) - 1
+        if i < 0:
+            w["start"] = onsets[0]
+            w["end"] = max(w["end"], w["start"] + 0.08)
+            w["moved"] = True
+            moved += 1
+            continue
+        dur = max(w["end"] - w["start"], 0.0)
+        zero = dur < 0.03
+        room = offsets[i] - prev_end
+        if w["start"] <= offsets[i]:
+            after_pause = i + 1 < len(onsets) and (nxt_start is None or nxt_start >= onsets[i + 1] - 0.02)
+            if zero and room < 0.08 and after_pause and offsets[i] - w["start"] < 0.12:
+                w["start"] = onsets[i + 1]          # no room here: it is the first word of the next span
+                w["end"] = max(w["end"], w["start"] + 0.08)
+                w["moved"] = True
+                moved += 1
+                continue
+            if zero:
+                end = min(offsets[i], max(w["start"] + 0.08, min(nxt_start if nxt_start is not None else 1e9,
+                                                                   w["start"] + 0.25)))
+                if end - w["start"] < 0.08:
+                    w["start"] = max(onsets[i], prev_end, offsets[i] - 0.12)
+                    end = offsets[i]
+                w["end"] = max(end, w["start"] + 0.03)
+                squeezed += 1
+            if w["end"] > offsets[i]:
+                w["end"] = offsets[i]
+                w["clamped"] = True
+        elif room >= 0.08 and w["start"] - offsets[i] <= 0.60:
+            w["end"] = offsets[i]                    # late stamp of the last word of this span
+            w["start"] = max(onsets[i], prev_end, offsets[i] - max(min(dur, 0.25), 0.08))
+            squeezed += 1
+        elif i + 1 < len(onsets):
+            w["start"] = onsets[i + 1]               # early stamp of the first word of the next span
+            w["end"] = max(w["end"], w["start"] + 0.08)
+            w["moved"] = True
+            moved += 1
+    return moved, squeezed
+
+
+def fix_boundaries(aligned, speech):
+    """A sentence that follows another with no measurable gap, where the earlier sentence ends
+    within 0.25 s of a speech offset and the later sentence has no token of its own before the
+    following pause (every token stamped there runs to the offset), starts at that pause's end."""
+    offs = [s[1] for s in speech]
+    ons = [s[0] for s in speech]
+    n = 0
+    for i in range(1, len(aligned)):
+        a_end, b = aligned[i - 1]["raw_end"], aligned[i]
+        j = bisect.bisect_left(offs, a_end - 0.02)
+        if j + 1 >= len(ons) or offs[j] > a_end + 0.25 or ons[j + 1] - offs[j] > 2.0:
+            continue
+        off, nxt = offs[j], ons[j + 1]
+        head = [tk for tk in b["tokens"] if tk["start"] < nxt - 0.05]
+        if b["raw_start"] < nxt and head and all(tk["end"] >= off - 0.02 for tk in head):
+            b["raw_start"] = nxt
+            n += 1
+    return n
 
 
 def coverage(words, speech):
@@ -412,21 +490,45 @@ def align_chars(sents, words, dur, speech):
             t1[blk.a + k] = a_t1[blk.b + k]
             matched[blk.a + k] = True
     hits = [i for i, m in enumerate(matched) if m]
-    edges = [(-1, 0.0)] + [(i, t1[i]) for i in hits] + [(len(s_chars), dur)]
-    for (pi, pe), (ni, ns) in zip(edges, edges[1:]):
+    # an unmatched run lies between the END of its previous matched character and the START of
+    # its next matched character; the next character's own time is not part of the run
+    edges = [(-1, 0.0, 0.0)] + [(i, t0[i], t1[i]) for i in hits] + [(len(s_chars), dur, dur)]
+    for (pi, _, pe), (ni, ns, _) in zip(edges, edges[1:]):
         span = ni - pi - 1
         if span <= 0:
             continue
         cum, segs = speech_map(speech, pe, ns)
         total = cum[-1] if segs else 0.0
-        for k in range(span):
-            f0, f1 = k / span, (k + 1) / span
-            if total > 0:
-                t0[pi + 1 + k] = speech_to_real(cum, segs, total * f0)
-                t1[pi + 1 + k] = speech_to_real(cum, segs, total * f1)
-            else:
-                t0[pi + 1 + k] = pe + (ns - pe) * f0
-                t1[pi + 1 + k] = pe + (ns - pe) * f1
+        prev_sent = s_sent[pi] if pi >= 0 else -1
+        next_sent = s_sent[ni] if ni < len(s_chars) else 10 ** 9
+        idxs = [pi + 1 + k for k in range(span)]
+        if not segs or any(s_sent[i] not in (prev_sent, next_sent) for i in idxs):
+            # nothing measured between the anchors, or a whole unmatched sentence: spread over the
+            # interval; such a sentence is flagged low confidence
+            for k, idx in enumerate(idxs):
+                f0, f1 = k / span, (k + 1) / span
+                if total > 0:
+                    t0[idx] = speech_to_real(cum, segs, total * f0)
+                    t1[idx] = speech_to_real(cum, segs, total * f1)
+                else:
+                    t0[idx] = pe + (ns - pe) * f0
+                    t1[idx] = pe + (ns - pe) * f1
+            continue
+        if len(segs) == 1:
+            for k, idx in enumerate(idxs):
+                t0[idx] = speech_to_real(cum, segs, total * k / span)
+                t1[idx] = speech_to_real(cum, segs, total * (k + 1) / span)
+            continue
+        # a pause separates the two sentences: the unmatched tail of the earlier sentence takes
+        # the speech before the last pause, the unmatched head of the later sentence the speech
+        # after it
+        cut = len(segs) - 1
+        for group, (c0, c1) in (([i for i in idxs if s_sent[i] == prev_sent], (cum[0], cum[cut])),
+                                ([i for i in idxs if s_sent[i] == next_sent], (cum[cut], cum[-1]))):
+            g = len(group)
+            for k, idx in enumerate(group):
+                t0[idx] = speech_to_real(cum, segs, c0 + (c1 - c0) * k / g)
+                t1[idx] = speech_to_real(cum, segs, c0 + (c1 - c0) * (k + 1) / g)
     last = 0.0
     for i in range(len(s_chars)):  # keep times monotonic
         t0[i] = max(t0[i], last)
@@ -452,6 +554,76 @@ def align_chars(sents, words, dur, speech):
 def snap(t, points, tol):
     c = [o for o in points if abs(o - t) <= tol]
     return min(c, key=lambda o: abs(o - t)) if c else t
+
+
+def settle_edges(aligned, speech, silences, dur):
+    """Sentence edges from the raw character edges, respecting the measured speech.
+
+    A sentence cannot start or end inside a pause: such an edge is moved to the pause edge. An
+    edge pair that overlaps is split at its midpoint. An edge is then snapped to the nearest
+    measured onset/offset within tolerance (0.40 s; 0.90 s for a low-confidence sentence) only
+    when that does not cross the neighbouring sentence."""
+    onsets = [s[0] for s in speech]
+    offsets = [s[1] for s in speech]
+    n = len(aligned)
+    st = [a["raw_start"] for a in aligned]
+    en = [a["raw_end"] for a in aligned]
+    tol = [0.40 if a["char_matched"] >= 0.3 else 0.90 for a in aligned]
+
+    def pause_at(t):
+        for p0, p1 in silences:
+            if p0 + 0.02 < t < p1 - 0.02:
+                return p0, p1
+        return None
+
+    for i in range(1, n):
+        a, b = en[i - 1], st[i]
+        if a > b:
+            a = b = (a + b) / 2
+        p = pause_at(a)
+        if p:
+            a = p[0] if p[0] <= b + 0.02 else b
+        q = pause_at(b)
+        if q:
+            b = q[1] if q[1] >= a - 0.02 else a
+        if a == b:
+            r = pause_at(a)
+            if r:
+                a, b = r
+        en[i - 1], st[i] = a, b
+    for i in range(n):
+        c = [o for o in onsets if abs(o - st[i]) <= tol[i] and o <= en[i] and (i == 0 or o >= en[i - 1] - 0.02)]
+        if c:
+            st[i] = min(c, key=lambda o: abs(o - st[i]))
+        c = [o for o in offsets if abs(o - en[i]) <= tol[i] and o >= st[i]
+             and (i + 1 == n or o <= st[i + 1] + 0.02)]
+        if c:
+            en[i] = min(c, key=lambda o: abs(o - en[i]))
+    for i in range(1, n):
+        if en[i - 1] > st[i]:
+            st[i] = en[i - 1] = (en[i - 1] + st[i]) / 2
+    return st, en
+
+
+def unassigned_speech(st, en, speech):
+    """Measured speech time that lies in no sentence interval."""
+    total = free = 0.0
+    for a, b in speech:
+        total += b - a
+        cur = a
+        for s0, s1 in zip(st, en):
+            if s1 <= cur:
+                continue
+            if s0 >= b:
+                break
+            if s0 > cur:
+                free += min(s0, b) - cur
+            cur = max(cur, s1)
+            if cur >= b:
+                break
+        if cur < b:
+            free += b - cur
+    return total, free
 
 
 def mode_merge():
@@ -485,14 +657,24 @@ def mode_merge():
     gap_report, still_open = [], []
     if gaps:
         new_words, gap_report = transcribe_gaps(pcm, sr, speech, gaps)
+        bad2 = repeated_runs(new_words)
+        new_words = [w for i, w in enumerate(new_words) if i not in bad2]
         for g0, g1, i0, i1 in gaps:
             words = [w for w in words if not (g0 - 0.05 <= w["start"] <= g1 + 0.05)]
         words += new_words
         clamp_words(words, speech)
-        words.sort(key=lambda w: w["start"])
+        words.sort(key=lambda w: (w["start"], w["end"]))
+        moved, squeezed = repair_words(words, speech)
+        clamp_words(words, speech)
+        words.sort(key=lambda w: (w["start"], w["end"]))
         cov = coverage(words, speech)
         still_open = [[round(speech[i][0], 3), round(speech[i][1], 3)] for i, c in enumerate(cov) if not c]
     still_open = [[round(speech[i][0], 3), round(speech[i][1], 3)] for i, c in enumerate(cov) if not c]
+    if not gaps:
+        moved, squeezed = repair_words(words, speech)
+        clamp_words(words, speech)
+        words.sort(key=lambda w: (w["start"], w["end"]))
+    bad2 = bad2 if gaps else []
     last = 0.0
     for w in words:  # keep the merged list monotonic
         w["start"] = max(w["start"], last)
@@ -502,33 +684,37 @@ def mode_merge():
                  language="bn", shards=len(files), pieces=pieces, empty_pieces=empty, duration=round(dur, 3),
                  pass1_words=len(words) - sum(1 for w in words if w.get("pass2")), pass2_gaps=len(gap_report),
                  pass2_words=sum(1 for w in words if w.get("pass2")), clamped_words=clamped,
-                 repeated_words_removed=len(bad), uncovered_spans_after_pass2=len(still_open))
+                 words_moved_to_another_span=moved, words_given_a_duration=squeezed,
+                 repeated_words_removed=len(bad) + len(bad2),
+                 uncovered_spans_after_pass2=len(still_open))
     (OUT / "asr_words.json").write_text(json.dumps(dict(info=ainfo, segments=lines, words=words),
                                                     ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "gap_pass.json").write_text(json.dumps(dict(gaps=gap_report, uncovered_spans=still_open),
                                                   ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"pass 2: gaps={len(gap_report)} clamped={clamped} repeats_removed={len(bad)} uncovered_after={len(still_open)}", flush=True)
+    print(f"pass 2: gaps={len(gap_report)} clamped={clamped} repeats_removed={len(bad)} moved={moved} "
+          f"squeezed={squeezed} uncovered_after={len(still_open)}", flush=True)
 
     sents = split_sentences(SCRIPT.read_text(encoding="utf-8"))
     aligned, hit, total = align_chars(sents, words, dur, speech)
-    print(f"script sentences={len(sents)} chars={total} matched={hit} ({hit / max(1, total):.1%})", flush=True)
+    shifted = fix_boundaries(aligned, speech)
+    ainfo["sentence_starts_moved_to_next_onset"] = shifted
+    (OUT / "asr_words.json").write_text(json.dumps(dict(info=ainfo, segments=lines, words=words),
+                                                    ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"script sentences={len(sents)} chars={total} matched={hit} ({hit / max(1, total):.1%}) "
+          f"starts_moved={shifted}", flush=True)
 
     out = []
-    for s, al in zip(sents, aligned):
-        tol = 0.40 if al["char_matched"] >= 0.3 else 0.90
-        st = snap(al["raw_start"], onsets, tol)
-        en = snap(al["raw_end"], offsets, tol)
+    starts, ends = settle_edges(aligned, speech, sil, dur)
+    for s, al, st, en in zip(sents, aligned, starts, ends):
         conf = "high" if al["char_matched"] >= 0.5 else ("medium" if al["char_matched"] >= 0.3 else "low")
         out.append(dict(id=f"S{len(out) + 1:03d}", paragraph=s["paragraph"], text=s["text"],
                         start=round(st, 3), end=round(en, 3), asr_start=round(al["raw_start"], 3),
                         asr_end=round(al["raw_end"], 3), start_frame=int(round(st * FPS)),
                         end_frame=int(round(en * FPS)), matched_ratio=al["char_matched"], timing_confidence=conf,
                         chars=al["n_chars"], tokens=al["tokens"]))
-    for a, b in zip(out, out[1:]):
-        if a["end"] > b["start"]:
-            mid = round((a["end"] + b["start"]) / 2, 3)
-            a["end"] = mid
-            b["start"] = mid
+    speech_total, speech_free = unassigned_speech([s["start"] for s in out], [s["end"] for s in out], speech)
+    ainfo["speech_seconds"] = round(speech_total, 2)
+    ainfo["speech_seconds_outside_sentences"] = round(speech_free, 2)
     for s in out:
         d = s["end"] - s["start"]
         s["chars_per_second"] = round(s["chars"] / d, 1) if d > 0 else None
@@ -576,17 +762,26 @@ def mode_merge():
            "", "## Timing method", "",
            "1. The unchanged WAV is cut into silence-safe shards, then into pieces of at most 18 s cut at real pauses.",
            "2. Pass 1: faster-whisper large-v3 (CPU int8) transcribes every piece with word timestamps (Silero VAD off).",
-           "3. Words are clamped to the speech span they start in; repeated-word loops are removed.",
+           f"3. Words are clamped to the speech span they start in; a word stamped with no duration or inside a "
+           f"pause is put into the speech span it belongs to ({ainfo['words_moved_to_another_span']} moved, "
+           f"{ainfo['words_given_a_duration']} given a duration); repeated-word loops (3 or more) are removed.",
            "4. Pass 2: every run of speech spans without words is re-transcribed on its own.",
            "5. Script characters are matched to ASR characters with difflib (runs shorter than 3 characters are ignored); "
-           "unmatched script text is spread over the measured speech time between its matched neighbours.",
-           "6. Each sentence start/end is snapped to the nearest energy-VAD speech onset/offset (0.40 s; 0.90 s for "
-           "low-confidence sentences).",
+           "an unmatched run is spread over the measured speech between its matched neighbours, and where a pause "
+           "separates two sentences the earlier sentence's unmatched tail takes the speech before the pause and the "
+           "later sentence's unmatched head the speech after it.",
+           "6. A sentence edge inside a measured pause is moved to the pause edge, an overlapping edge pair is split at "
+           "its midpoint, and an edge is snapped to the nearest energy-VAD onset/offset within 0.40 s (0.90 s for a "
+           "low-confidence sentence) only when that does not cross the neighbouring sentence. A sentence that follows "
+           "another with no gap and has no token of its own before the following pause starts at that pause's end "
+           f"({shifted} sentences).",
            "7. The narration file is never rewritten, regenerated, cut or time-stretched.", "",
            "## Result", "",
            f"- Script characters matched: {hit} / {total} ({hit / max(1, total):.1%})",
            f"- Sentences: {len(out)}; low timing confidence: {n_low}; flagged for review: {n_flag}",
            f"- Pass 2 gaps: {len(gap_report)}; speech spans still without words: {len(still_open)}",
+           f"- Measured speech {speech_total:.2f} s; outside every sentence interval: {speech_free:.2f} s "
+           f"({speech_free / max(1e-9, speech_total):.1%}); the spoken title before the first sentence is part of this.",
            "", "## Limits", "",
            "- ASR word timestamps are proposals and were not certified by listening.",
            "- The narration is in a regional dialect; the ASR spells many words differently, so `matched_ratio` is a "
