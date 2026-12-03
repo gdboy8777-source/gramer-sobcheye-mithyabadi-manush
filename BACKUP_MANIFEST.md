@@ -34,12 +34,12 @@ the remote upload has been verified.
 | `production/cue_audit.md`, `production/cue_audit.json` | Git history (commit `342f9f20a79c676f215ced6e1659cb65306918ac`, re-run against the `7feb2b02…` sentence times; first run `01ae4f63…`) | yes |
 | `production/shot_timing.json`, `production/shot_timing.md`, `production/dialogue_map.json` | Git history (commit `480805be7cf4e5474c6c49f9aa35052df2139d39`, built from the `7feb2b02…` sentence times) | yes |
 | `production/camera_plan.md` | Git history | pending |
-| `film/cast.py` (cast and the seated pose), `scripts/make_character_pack.py` | Git history | yes |
+| `film/cast.py` (cast and the seated pose; `actor_parts()` and the seated torso added for Stage 6), `scripts/make_character_pack.py` | Git history | yes |
 | `film/places.py`, `scripts/make_environment_pack.py`, `approvals/environment_designs/` (9 PNG sheets, `README.md`, `places.json`) | Git history | yes — rendered by `scripts/make_environment_pack.py`; **approved by the owner on 2026-12-03** (pack commit `34ccbde6…`) |
-| `film/props.py`, `scripts/make_keyscene_board.py`, `approvals/key_scenes/` (15 PNG sheets, `README.md`, `key_scenes.json`) | Git history | proposal — rendered by `scripts/make_keyscene_board.py`; **Stage 6 gate, not approved yet** (28 panels for shots 1–70) |
+| `film/props.py`, `scripts/make_keyscene_board.py`, `approvals/key_scenes/` (15 PNG sheets, `README.md`, `APPROVAL.md`, `key_scenes.json`) | Git history | yes — rendered by `scripts/make_keyscene_board.py`; **approved by the owner on 2026-12-03** (board commit `020e5e47…`; 28 panels for shots 1–70) |
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
 | `approvals/character_designs/` (11 PNG sheets, `README.md`, `cast.json`, `APPROVAL.md`), `approvals/approvals.json` | Git history | yes — rendered by `scripts/make_character_pack.py`; **approved by the owner on 2026-12-03** (pack commit `63a276c4…`) |
-| other `approvals/**`, other `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | pending |
+| other `approvals/**`, other `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | yes |
 
 ## Deliverables
 
@@ -60,10 +60,14 @@ the remote upload has been verified.
 - Stage 5 environment design (2026-12-03): all 19 places approved as proposed. Signboards kept ("জলিল টি স্টল",
   "আদর্শ উচ্চ বিদ্যালয়"); the hospital bed stays in the corridor; the front-seated pose and the night/dusk palette
   are approved.
+- Stage 6 key-scene board (2026-12-03): all 28 panels approved as proposed. The five new or alternative pictures are
+  kept (13a, 24a, 25b, 36a, 66a); title over the cemetery wide, slow push-in on shot 05, S186–S187 on the veranda
+  two-shot, S244 bridged over shot 59; nurse and sheet in 26a, whisper in 29, Head Sir's hands in 63 and 65, Rashed
+  beside the doorway in 70, purple shirt in the cloth shop, placeholder amounts in 67.
 
 ## Open gate
 
-- Stage 6 (key-scene board): the proposal is rendered and backed up (28 panels, 14 sheets and an overview in
-  `approvals/key_scenes/`). Nothing in it is approved yet.
+- Stage 6 (key-scene board) was approved on 2026-12-03. Open: `production/camera_plan.md`, the render workflows and
+  the animation build (Stages 7–11). Floor sitting, lying in bed and the back-view walk remain unsolved.
 
 No credential, token, `.env` or `.git/config` is stored in this repository.

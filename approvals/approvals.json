@@ -102,6 +102,60 @@
     "Props are not designed (prescription, blue shirt, notebook, water glass, medicine bottle and the rest).",
     "production/camera_plan.md is not written."
    ]
+  },
+  {
+   "gate": "Stage 6 - key-scene board",
+   "status": "approved",
+   "date": "2026-12-03",
+   "approved_commit": "020e5e47883570895d14b09e006d1db255f95572",
+   "approved_files": [
+    "approvals/key_scenes/00_keyscene_overview.png",
+    "approvals/key_scenes/01_opening.png",
+    "approvals/key_scenes/02_panjabi.png",
+    "approvals/key_scenes/03_school_fund.png",
+    "approvals/key_scenes/04_hospital.png",
+    "approvals/key_scenes/05_pharmacy_death.png",
+    "approvals/key_scenes/06_judgment.png",
+    "approvals/key_scenes/07_confession.png",
+    "approvals/key_scenes/08_kuddus_yard.png",
+    "approvals/key_scenes/09_present.png",
+    "approvals/key_scenes/10_blue_shirt.png",
+    "approvals/key_scenes/11_news.png",
+    "approvals/key_scenes/12_tea_stall.png",
+    "approvals/key_scenes/13_old_house.png",
+    "approvals/key_scenes/14_ending.png",
+    "approvals/key_scenes/APPROVAL.md",
+    "approvals/key_scenes/README.md",
+    "approvals/key_scenes/key_scenes.json"
+   ],
+   "decision": "The owner approved all 28 panels as proposed.",
+   "answers": {
+    "board": "approve_all",
+    "pictures": "all_five - 13a bench story, 24a drawer insert, 25b medicine counter, 36a room glimpse, 66a Halima in the yard",
+    "camera_timing": "as_proposed - title over the cemetery wide; slow push-in on shot 05; S186-S187 on the veranda two-shot of panel 49; S244 bridged over shot 59",
+    "additions": "as_proposed - nurse and sheet in 26a; whisper in 29; Head Sir's hands on his thighs in 63 and 65; Rashed beside the doorway in 70; purple shirt in the cloth shop; placeholder amounts in 67",
+    "nine_open_questions": {
+     "shot_01_title": "title over the cemetery wide for 2.75 s, then clears before S001",
+     "shot_05_hold": "one slow push-in toward the grave; no cut inside the hold",
+     "shot_13_hold": "13a bench story for S026-S031, then 13b panjabi on S032",
+     "shot_24_interior": "24a drawer key and eight thousand taka for S073-S075, then 24b window picture",
+     "shot_25_pharmacy": "25b medicine counter, still two-shot for the hold",
+     "shot_36_room": "36a interior glimpse with a slow pan, then 36b yard",
+     "shot_48_dialogue": "S186-S187 on the veranda two-shot of panel 49",
+     "shot_59_s244": "option A - S244 bridged over shot 59 (3.46 s)",
+     "shot_66_yard": "66a Halima Khala in the yard, then 66b box"
+    }
+   },
+   "scope": "28 key frames for shots 1-70; film/props.py; scripts/make_keyscene_board.py; kuddus_doorway(furnished=True) and kuddus_front in film/places.py; actor_parts() and the seated torso in film/cast.py; bazaar(avoid_blue=True) for the bazaar panels of this board.",
+   "limits_carried_forward": [
+    "Gaze: the face model has no eye-direction parameter; the three-quarter head, head tilt and lean carry it.",
+    "Lying in bed is not a runtime pose; bed_form stands in for it (25a, 26a, 26b, 58).",
+    "Floor sitting is not a runtime pose; 66b uses a low stool.",
+    "A back-view walk is not solved; 24b and 48 show a standing back view.",
+    "Back-view heads are the library's plain hair shape with ears.",
+    "The amounts in the notebook (67) are placeholders.",
+    "production/camera_plan.md is not written yet."
+   ]
   }
  ]
 }
