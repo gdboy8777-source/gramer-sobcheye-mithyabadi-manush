@@ -22,10 +22,11 @@ the remote upload has been verified.
 
 | Path | Storage | Verified |
 |---|---|---|
-| `scripts/analyze_audio.py`, `scripts/audit_cues.py`, `.github/workflows/analyze-audio.yml` | Git history | yes |
-| `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `script_sentences.json`, `asr_words.json`, `gap_pass.json`, `silence.json`, `plan.json`, `shards/` | Git history (written by the `analyze-audio` workflow, commit `4c642f7800c67a9bde1608c84f208f5ed88487be`) | yes — sizes re-read from the remote tree |
+| `scripts/analyze_audio.py`, `scripts/audit_cues.py`, `scripts/build_shot_timing.py`, `.github/workflows/analyze-audio.yml` | Git history | yes |
+| `production/audio_analysis.md`, `transcript.md`, `sentence_times.json`, `script_sentences.json`, `asr_words.json`, `gap_pass.json`, `silence.json`, `plan.json`, `shards/` | Git history (written by the `analyze-audio` workflow, commit `7feb2b023b81f3bcfe4c74676c81ddc5f89f8ff8`, run 47109201941; earlier runs `415793ba…`, `4c642f78…` remain in history) | yes — sizes re-read from the remote tree |
 | `production/cue_audit.md`, `production/cue_audit.json` | Git history (commit `01ae4f6370163a24f2804122a902fc2e095a3887`) | yes |
-| `production/shot_timing.json`, `camera_plan.md`, `dialogue_map.json` | Git history | pending |
+| `production/shot_timing.json`, `production/shot_timing.md`, `production/dialogue_map.json` | Git history (commit `480805be7cf4e5474c6c49f9aa35052df2139d39`, built from the `7feb2b02…` sentence times) | yes |
+| `production/camera_plan.md` | Git history | pending |
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
 | `approvals/**` | Git history | pending |
 | `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | pending |
@@ -41,5 +42,7 @@ the remote upload has been verified.
 
 - Engine: Python SVG runtime (not Remotion). Frame rate: 24 fps (not 30 fps). Backup home: this repository.
   Visual research gaps: proceed with labelled design assumptions.
+- Narration text of record: the spoken script text. Storyboard cues that differ are kept verbatim and flagged (16 shots).
+- Shot order follows the audio: 41a -> 43 -> 41b -> 42 -> 44. All 70 shots are kept; shot 60 is a silent insert inside S245.
 
 No credential, token, `.env` or `.git/config` is stored in this repository.
