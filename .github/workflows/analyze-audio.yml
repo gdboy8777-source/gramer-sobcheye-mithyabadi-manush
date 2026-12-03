@@ -2,6 +2,11 @@ name: analyze-audio
 
 on:
   workflow_dispatch:
+    inputs:
+      reuse_asr:
+        description: "Reuse production/asr_words.json instead of re-transcribing"
+        type: boolean
+        default: false
   push:
     paths:
       - "scripts/analyze_audio.py"
@@ -11,9 +16,53 @@ permissions:
   contents: write
 
 jobs:
-  analyze:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --upgrade pip
+          pip install "numpy==2.2.6"
+
+      - name: Download the original narration (Release asset, checksum verified)
+        run: |
+          mkdir -p inputs
+          curl -fsSL -o inputs/NARRATION.wav \
+            "https://github.com/gdboy8777-source/gramer-sobcheye-mithyabadi-manush/releases/download/inputs-v1/NARRATION.wav"
+          echo "b18392f4e1335ce019c6a7e3437b6a751e0a92b34ef8742820bdc76eb020c0ac  inputs/NARRATION.wav" | sha256sum -c -
+          ffprobe -v error -show_entries stream=codec_name,sample_rate,channels,bits_per_sample:format=duration -of default=nw=1 inputs/NARRATION.wav
+
+      - name: Measure audio and plan silence-safe shards
+        id: plan
+        run: |
+          python scripts/analyze_audio.py --plan
+          echo "shards=$(jq -c '[.shards | keys[]]' production/plan.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Upload plan
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio-plan
+          path: production/
+          retention-days: 7
+
+  asr:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
       - uses: actions/checkout@v4
 
@@ -34,12 +83,62 @@ jobs:
           curl -fsSL -o inputs/NARRATION.wav \
             "https://github.com/gdboy8777-source/gramer-sobcheye-mithyabadi-manush/releases/download/inputs-v1/NARRATION.wav"
           echo "b18392f4e1335ce019c6a7e3437b6a751e0a92b34ef8742820bdc76eb020c0ac  inputs/NARRATION.wav" | sha256sum -c -
-          ffprobe -v error -show_entries stream=codec_name,sample_rate,channels,bits_per_sample:format=duration -of default=nw=1 inputs/NARRATION.wav
 
-      - name: Run audio analysis
-        run: python scripts/analyze_audio.py --reuse-asr
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-plan
+          path: production
+
+      - name: Transcribe shard ${{ matrix.shard }}
+        run: python scripts/analyze_audio.py --asr --shard ${{ matrix.shard }}
+
+      - name: Upload shard
+        uses: actions/upload-artifact@v4
+        with:
+          name: asr-shard-${{ matrix.shard }}
+          path: production/shards/
+          retention-days: 7
+
+  merge:
+    needs: [plan, asr]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --upgrade pip
+          pip install "numpy==2.2.6"
+
+      - name: Download the original narration (Release asset, checksum verified)
+        run: |
+          mkdir -p inputs
+          curl -fsSL -o inputs/NARRATION.wav \
+            "https://github.com/gdboy8777-source/gramer-sobcheye-mithyabadi-manush/releases/download/inputs-v1/NARRATION.wav"
+          echo "b18392f4e1335ce019c6a7e3437b6a751e0a92b34ef8742820bdc76eb020c0ac  inputs/NARRATION.wav" | sha256sum -c -
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-plan
+          path: production
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: asr-shard-*
+          merge-multiple: true
+          path: production/shards
+
+      - name: Align script to audio
+        run: python scripts/analyze_audio.py --merge ${{ inputs.reuse_asr && '--reuse-asr' || '' }}
 
       - name: Upload results
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: audio-analysis
