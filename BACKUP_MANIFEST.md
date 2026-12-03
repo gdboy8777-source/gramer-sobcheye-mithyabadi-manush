@@ -18,6 +18,13 @@ the remote upload has been verified.
 |---|---|---|
 | `vendor/library/` | Git history (subset of `assets-library-and-reference-style` @ `f18932276c54f8bb309ad5c3da8f4ca8572ce236`) | pending |
 
+## Project documents
+
+| Path | Storage | Verified |
+|---|---|---|
+| `PROJECT_BRIEF.md` (Stage 1 brief) | Git history (commit `21937591623f8ab93d50e0b5e800b222d370075a`) | yes |
+| `README.md` | Git history | yes |
+
 ## Production data and code
 
 | Path | Storage | Verified |
