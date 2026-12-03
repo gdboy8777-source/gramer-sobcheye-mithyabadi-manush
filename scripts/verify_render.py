@@ -109,7 +109,14 @@ def verify(path, start=0, end=None, narration=None, min_motion=None):
             m = min(len(src), len(audio))
             corr = float(np.corrcoef(src[:m], audio[:m])[0, 1]) if m else 0.0
             peak = float(np.abs(audio).max()) if len(audio) else 0.0
+            # The correlation is scale-invariant, so the level is compared as well:
+            # the narration must reach the film at its own level.
+            rms_out = float(np.sqrt(np.mean(audio[:m] ** 2))) if m else 0.0
+            rms_src = float(np.sqrt(np.mean(src[:m] ** 2))) if m else 0.0
+            level = float(20 * np.log10(max(rms_out, 1e-9) / max(rms_src, 1e-9)))
             r.update(audioSeconds=round(len(audio) / rate, 4), audioPeakDbfs=round(float(20 * np.log10(max(peak, 1e-9))), 2),
+                     audioRmsDbfs=round(float(20 * np.log10(max(rms_out, 1e-9))), 2),
+                     sourceRmsDbfs=round(float(20 * np.log10(max(rms_src, 1e-9))), 2), audioLevelDifferenceDb=round(level, 2),
                      audioCorrelationToOriginalSource=round(corr, 5),
                      sourceNarrationSha256=hashlib.sha256(Path(narration).read_bytes()).hexdigest())
             if abs(len(audio) / rate - n / FPS) > 0.1:
@@ -118,6 +125,8 @@ def verify(path, start=0, end=None, narration=None, min_motion=None):
                 problems.append("audio peak is at or above full scale")
             if corr <= 0.98:
                 problems.append(f"audio correlation to the narration is {corr:.4f} (minimum 0.98)")
+            if abs(level) > 1.0:
+                problems.append(f"audio level differs from the narration by {level:+.2f} dB (maximum 1.0 dB)")
         else:
             problems.append("the file has audio but no --narration was given to compare it with")
     elif narration:
@@ -138,8 +147,9 @@ def markdown(r):
                                                           f"{'passed' if r['motionPassed'] else 'NOT passed'}"
                                                           if "motionMinimumFraction" in r else " (reported only)"))]
     if "audioCodec" in r:
-        rows.append(("Audio", f"{r['audioCodec']}, {r['audioSeconds']} s, peak {r['audioPeakDbfs']} dBFS, correlation to the "
-                              f"supplied narration {r.get('audioCorrelationToOriginalSource', 'n/a')}"))
+        rows.append(("Audio", f"{r['audioCodec']}, {r['audioSeconds']} s, peak {r['audioPeakDbfs']} dBFS, RMS {r.get('audioRmsDbfs', 'n/a')} dBFS "
+                              f"(narration {r.get('sourceRmsDbfs', 'n/a')}, difference {r.get('audioLevelDifferenceDb', 'n/a')} dB), "
+                              f"correlation to the supplied narration {r.get('audioCorrelationToOriginalSource', 'n/a')}"))
     rows.append(("Technical result", "passed" if r["technicalPassed"] else "FAILED: " + "; ".join(r["problems"])))
     rows.append(("Artistic / listening review", "not done — `artisticReviewComplete`, `listeningVerified`, "
                                                 "`dialogueTimingReviewed` and `finalDeliveryReady` are false"))
