@@ -12,14 +12,22 @@
 ## Timing method
 
 1. The unchanged WAV is cut into silence-safe shards, then into pieces of at most 18 s cut at real pauses.
-2. faster-whisper large-v3 (CPU int8) transcribes every piece with word timestamps; the Silero VAD filter is off so no window is dropped as silence.
-3. Script characters are matched to ASR characters with difflib (runs shorter than 3 characters are ignored); unmatched script text is spread linearly between its matched neighbours.
-4. Each sentence start/end is snapped to the nearest energy-VAD speech onset/offset within 0.40 s.
-5. The narration file is never rewritten, regenerated, cut or time-stretched.
+2. Pass 1: faster-whisper large-v3 (CPU int8) transcribes every piece with word timestamps (Silero VAD off).
+3. Words are clamped to the speech span they start in; repeated-word loops are removed.
+4. Pass 2: every run of speech spans without words is re-transcribed on its own.
+5. Script characters are matched to ASR characters with difflib (runs shorter than 3 characters are ignored); unmatched script text is spread over the measured speech time between its matched neighbours.
+6. Each sentence start/end is snapped to the nearest energy-VAD speech onset/offset (0.40 s; 0.90 s for low-confidence sentences).
+7. The narration file is never rewritten, regenerated, cut or time-stretched.
+
+## Result
+
+- Script characters matched: 6795 / 8756 (77.6%)
+- Sentences: 305; low timing confidence: 5; flagged for review: 6
+- Pass 2 gaps: 15; speech spans still without words: 8
 
 ## Limits
 
 - ASR word timestamps are proposals and were not certified by listening.
 - The narration is in a regional dialect; the ASR spells many words differently, so `matched_ratio` is a character-level measure, not a word accuracy score.
-- Pieces with no ASR text: 0 of 90.
+- `timing_confidence: low` means the sentence text was interpolated between matched neighbours and snapped to pauses; its edges should be checked by ear before a cut depends on them.
 - This is not phoneme alignment; the film has no direct-dialogue lip-sync by design (single narrator).
