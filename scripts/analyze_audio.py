@@ -5,13 +5,16 @@ The narration is the timing authority and is never rewritten, cut or stretched.
 
 Modes (one per workflow job):
   --plan                 read the ORIGINAL WAV, measure it, run energy VAD, choose
-                         N silence-safe shard bounds -> production/plan.json, silence.json
-  --asr --shard I        transcribe shard I with faster-whisper large-v3 (CPU int8),
-                         word timestamps -> production/shards/shard_II.json
-  --merge [--reuse-asr]  merge shards, align ASR words to the supplied script tokens,
-                         snap sentence edges to VAD onsets/offsets -> production/*.json|md
+                         silence-safe shard bounds -> production/plan.json, silence.json
+  --asr --shard I        transcribe shard I with faster-whisper large-v3 (CPU int8) on
+                         short pieces cut at real pauses -> production/shards/shard_II.json
+  --merge [--reuse-asr]  merge shards, align ASR characters to the supplied script
+                         characters, snap sentence edges to VAD onsets/offsets
+                         -> production/*.json|md
 
-Honesty limits: ASR word times are PROPOSALS. Nothing here is a listening review and
+Honesty limits: ASR word times are PROPOSALS. The narration is read in a regional dialect,
+so the ASR spells many words differently from the script; alignment is therefore done at
+character level and unmatched text is interpolated. Nothing here is a listening review and
 nothing here is phoneme alignment.
 """
 import argparse
@@ -35,8 +38,15 @@ OUT = ROOT / "production"
 SHARDS = OUT / "shards"
 FPS = 24
 N_SHARDS = 4
-PAD = 0.15          # seconds of silence kept on each side of a shard
-MIN_CUT_GAP = 0.60  # a shard boundary may only fall inside a pause at least this long
+PAD = 0.15           # seconds of silence kept on each side of a shard
+MIN_CUT_GAP = 0.60   # a shard boundary may only fall inside a pause at least this long
+MAX_PIECE = 18.0     # longest audio piece handed to Whisper in one call
+MIN_PIECE = 8.0      # do not start a new piece before this length when a long pause allows it
+HARD_PAUSE = 0.60    # a pause long enough to end a piece
+PIECE_PAD = 0.12     # seconds of silence kept on each side of a piece
+MIN_BLOCK = 3        # ignore character matches shorter than this (stray single letters)
+PROMPT = "গ্রামের সবচেয়ে মিথ্যাবাদী মানুষ। কুদ্দুস চাচা, রাশেদ, জলিল, বাবু, হালিমা খালা, রহিমা, হেড স্যার।"
+CHAR_RE = re.compile(r"[ঀ-৿0-9A-Za-z]")
 
 
 # ----------------------------------------------------------------------------- audio
@@ -74,7 +84,7 @@ def vad(pcm, sr):
     win = int(0.020 * sr)
     n = 1 + max(0, (len(pcm) - win) // hop)
     idx = np.arange(n)[:, None] * hop + np.arange(win)[None, :]
-    seg = pcm[idx]                      # (n, win) view-by-index; 96k x 480 floats is fine
+    seg = pcm[idx]
     rms = np.sqrt(np.mean(seg * seg, axis=1))
     rdb = 20 * np.log10(np.maximum(rms, 1e-9))
     floor = float(np.percentile(rdb, 10))
@@ -134,6 +144,26 @@ def plan_shards(speech, dur, n):
     return bounds, cuts
 
 
+def build_pieces(speech, lo, hi):
+    """Group VAD speech spans into pieces <= MAX_PIECE, cutting only at real pauses."""
+    pieces, cur = [], None
+    for a, b in speech:
+        if b <= lo or a >= hi:
+            continue
+        if cur is None:
+            cur = [a, b]
+            continue
+        pause = a - cur[1]
+        if b - cur[0] > MAX_PIECE or (pause >= HARD_PAUSE and cur[1] - cur[0] >= MIN_PIECE):
+            pieces.append(cur)
+            cur = [a, b]
+        else:
+            cur[1] = b
+    if cur:
+        pieces.append(cur)
+    return pieces
+
+
 # ----------------------------------------------------------------------------- script
 def split_sentences(text):
     paras = [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
@@ -151,12 +181,11 @@ def split_sentences(text):
 
 
 def norm(tok):
-    tok = unicodedata.normalize("NFC", tok)
-    return re.sub(r"[^ঀ-৿0-9A-Za-z]", "", tok)
+    return CHAR_RE.findall(unicodedata.normalize("NFC", tok))
 
 
 def tokens(text):
-    return [t for t in (norm(x) for x in text.split()) if t]
+    return [t for t in ("".join(norm(x)) for x in text.split()) if t]
 
 
 # ----------------------------------------------------------------------------- modes
@@ -179,93 +208,117 @@ def mode_plan():
 
 def mode_asr(shard):
     plan = json.loads((OUT / "plan.json").read_text(encoding="utf-8"))
+    speech = json.loads((OUT / "silence.json").read_text(encoding="utf-8"))["speech"]
     t0, t1 = plan["shards"][shard]
     pcm, sr, *_ = load_wav(WAV)
-    s0 = max(0, int((t0 - PAD) * sr))
-    s1 = min(len(pcm), int((t1 + PAD) * sr))
-    offset = s0 / sr
+    pieces = build_pieces(speech, t0, t1)
+    from faster_whisper import WhisperModel
+    model = WhisperModel("large-v3", device="cpu", compute_type="int8", cpu_threads=4)
+    words, lines, empty = [], [], 0
     with tempfile.TemporaryDirectory() as td:
         part = Path(td) / "part24.wav"
         mono = Path(td) / "mono16.wav"
-        write_wav(part, pcm[s0:s1], sr)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(part), "-vn", "-ac", "1", "-ar", "16000",
-                        "-c:a", "pcm_s16le", str(mono)], check=True)
-        audio = read_mono16(mono)          # float32 @16 kHz: faster-whisper skips its PyAV decoder
-    from faster_whisper import WhisperModel
-    model = WhisperModel("large-v3", device="cpu", compute_type="int8", cpu_threads=4)
-    segs, info = model.transcribe(
-        audio, language="bn", beam_size=5, word_timestamps=True,
-        vad_filter=True, vad_parameters=dict(min_silence_duration_ms=350),
-        condition_on_previous_text=False, temperature=0.0,
-    )
-    words, lines = [], []
-    for s in segs:
-        lines.append(dict(start=round(s.start + offset, 3), end=round(s.end + offset, 3), text=s.text.strip()))
-        for w in (s.words or []):
-            txt = w.word.strip()
-            if txt:
-                words.append(dict(text=txt, start=round(float(w.start) + offset, 3),
-                                  end=round(float(w.end) + offset, 3), prob=round(float(w.probability), 3)))
-        print(f"shard {shard}: {lines[-1]['end']:.1f}s / {t1:.1f}s  words={len(words)}", flush=True)
+        for pi, (a, b) in enumerate(pieces):
+            s0 = max(0, int((a - PIECE_PAD) * sr))
+            s1 = min(len(pcm), int((b + PIECE_PAD) * sr))
+            offset = s0 / sr
+            write_wav(part, pcm[s0:s1], sr)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(part), "-vn", "-ac", "1", "-ar", "16000",
+                            "-c:a", "pcm_s16le", str(mono)], check=True)
+            audio = read_mono16(mono)      # float32 @16 kHz: faster-whisper skips its PyAV decoder
+            segs, info = model.transcribe(
+                audio, language="bn", beam_size=5, word_timestamps=True, vad_filter=False,
+                condition_on_previous_text=False, temperature=[0.0, 0.2, 0.4],
+                no_speech_threshold=None, initial_prompt=PROMPT,
+            )
+            n_before = len(words)
+            for s in segs:
+                text = s.text.strip()
+                if not text:
+                    continue
+                lines.append(dict(start=round(s.start + offset, 3), end=round(s.end + offset, 3), text=text))
+                for w in (s.words or []):
+                    txt = w.word.strip()
+                    if txt:
+                        words.append(dict(text=txt,
+                                          start=round(min(max(float(w.start) + offset, a - PIECE_PAD), b + PIECE_PAD), 3),
+                                          end=round(min(max(float(w.end) + offset, a - PIECE_PAD), b + PIECE_PAD), 3),
+                                          prob=round(float(w.probability), 3)))
+            if len(words) == n_before:
+                empty += 1
+            print(f"shard {shard}: piece {pi + 1}/{len(pieces)} {a:.1f}-{b:.1f}s words={len(words) - n_before}", flush=True)
     SHARDS.mkdir(parents=True, exist_ok=True)
     (SHARDS / f"shard_{shard:02d}.json").write_text(json.dumps(dict(
-        shard=shard, bounds=[t0, t1], offset=round(offset, 3), segments=lines, words=words),
-        ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"shard {shard} done: words={len(words)} segments={len(lines)}", flush=True)
+        shard=shard, bounds=[t0, t1], pieces=[[round(a, 3), round(b, 3)] for a, b in pieces], empty_pieces=empty,
+        segments=lines, words=words), ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"shard {shard} done: pieces={len(pieces)} empty={empty} words={len(words)} segments={len(lines)}", flush=True)
 
 
 # ----------------------------------------------------------------------------- align
-def align(script_tok, words):
-    """Script tokens get times from exact ASR matches; gaps are interpolated and flagged."""
-    a = script_tok
-    b = [norm(w["text"]) for w in words]
-    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
-    blocks = [blk for blk in sm.get_matching_blocks() if blk.size]
-    times = [None] * len(a)
-    conf = [0.0] * len(a)
-    for blk in blocks:
-        for k in range(blk.size):
-            w = words[blk.b + k]
-            times[blk.a + k] = (w["start"], w["end"])
-            conf[blk.a + k] = 1.0
-    gaps = []
-    pos_a = pos_b = 0
-    for blk in blocks:
-        if blk.a > pos_a:
-            gaps.append((pos_a, blk.a, pos_b, blk.b))
-        pos_a, pos_b = blk.a + blk.size, blk.b + blk.size
-    if pos_a < len(a):
-        gaps.append((pos_a, len(a), pos_b, len(b)))
-    for pa, na, pb, nb in gaps:
-        span = na - pa
-        prev_end = words[pb - 1]["end"] if pb > 0 else 0.0
-        nxt_start = words[nb]["start"] if nb < len(b) else (words[-1]["end"] if words else 0.0)
-        lens = np.array([max(1, len(a[pa + k])) for k in range(span)], dtype=float)
-        cum = np.concatenate([[0], np.cumsum(lens)]) / lens.sum()
-        if nb - pb == span:
-            for k in range(span):
-                times[pa + k] = (words[pb + k]["start"], words[pb + k]["end"])
-                conf[pa + k] = 0.5
-        else:
-            if nb > pb:
-                t0, t1, c = words[pb]["start"], words[nb - 1]["end"], 0.4
-            else:
-                t0, t1, c = prev_end, nxt_start, 0.2
-            t1 = max(t1, t0)
-            for k in range(span):
-                times[pa + k] = (round(float(t0 + (t1 - t0) * cum[k]), 3), round(float(t0 + (t1 - t0) * cum[k + 1]), 3))
-                conf[pa + k] = c
-    last = 0.0
-    for i, tt in enumerate(times):
-        if tt is None:
-            times[i] = (last, last)
+def align_chars(sents, words, dur):
+    """Give every script character a time from the ASR characters it matches.
+
+    Returns per-sentence token times and the fraction of characters matched. The ASR spells
+    the dialect differently, so matching is done on characters; unmatched runs are spread
+    linearly between their matched neighbours.
+    """
+    s_chars, s_sent, s_tok = [], [], []
+    tok_text = []
+    for si, s in enumerate(sents):
+        for tk in tokens(s["text"]):
+            ti = len(tok_text)
+            tok_text.append(tk)
+            for c in tk:
+                s_chars.append(c)
+                s_sent.append(si)
+                s_tok.append(ti)
+    a_chars, a_t0, a_t1 = [], [], []
+    for w in words:
+        cs = norm(w["text"])
+        n = len(cs)
+        for k, c in enumerate(cs):
+            a_chars.append(c)
+            a_t0.append(w["start"] + (w["end"] - w["start"]) * k / n)
+            a_t1.append(w["start"] + (w["end"] - w["start"]) * (k + 1) / n)
+    t0 = [None] * len(s_chars)
+    t1 = [None] * len(s_chars)
+    matched = [False] * len(s_chars)
+    sm = difflib.SequenceMatcher(None, s_chars, a_chars, autojunk=False)
+    for blk in sm.get_matching_blocks():
+        if blk.size < MIN_BLOCK:
             continue
-        s, e = tt
-        s = max(s, last)
-        e = max(e, s)
-        times[i] = (s, e)
-        last = e
-    return times, conf
+        for k in range(blk.size):
+            t0[blk.a + k] = a_t0[blk.b + k]
+            t1[blk.a + k] = a_t1[blk.b + k]
+            matched[blk.a + k] = True
+    hits = [i for i, m in enumerate(matched) if m]
+    edges = [(-1, 0.0)] + [(i, t1[i]) for i in hits] + [(len(s_chars), dur)]
+    for (pi, pe), (ni, ns) in zip(edges, edges[1:]):
+        span = ni - pi - 1
+        if span <= 0:
+            continue
+        for k in range(span):
+            f0, f1 = k / span, (k + 1) / span
+            t0[pi + 1 + k] = pe + (ns - pe) * f0
+            t1[pi + 1 + k] = pe + (ns - pe) * f1
+    last = 0.0
+    for i in range(len(s_chars)):  # keep times monotonic
+        t0[i] = max(t0[i], last)
+        t1[i] = max(t1[i], t0[i])
+        last = t1[i]
+    out = []
+    for si, s in enumerate(sents):
+        idx = [i for i, o in enumerate(s_sent) if o == si]
+        tks, seen = [], {}
+        for i in idx:
+            seen.setdefault(s_tok[i], []).append(i)
+        for ti, ii in seen.items():
+            m = sum(1 for i in ii if matched[i])
+            tks.append(dict(text=tok_text[ti], start=round(t0[ii[0]], 3), end=round(t1[ii[-1]], 3),
+                            matched_ratio=round(m / len(ii), 3)))
+        out.append(dict(tokens=tks, char_matched=round(sum(1 for i in idx if matched[i]) / max(1, len(idx)), 3),
+                        raw_start=t0[idx[0]], raw_end=t1[idx[-1]]))
+    return out, sum(1 for m in matched if m), len(s_chars)
 
 
 def snap_start(t, onsets, tol=0.40):
@@ -297,45 +350,36 @@ def mode_merge(reuse):
     else:
         files = sorted(SHARDS.glob("shard_*.json"))
         assert files, "no shard results found"
-        words, lines = [], []
+        words, lines, pieces, empty = [], [], 0, 0
         for f in files:
             d = json.loads(f.read_text(encoding="utf-8"))
             words += d["words"]
             lines += d["segments"]
+            pieces += len(d.get("pieces", []))
+            empty += d.get("empty_pieces", 0)
         last = 0.0
         for w in words:  # keep the merged list monotonic
             w["start"] = max(w["start"], last)
             w["end"] = max(w["end"], w["start"])
             last = w["end"]
-        ainfo = dict(model="faster-whisper large-v3 int8 cpu, sharded", language="bn", shards=len(files),
-                     duration=round(dur, 3))
+        ainfo = dict(model="faster-whisper large-v3 int8 cpu, sharded, <=18 s pieces cut at pauses",
+                     language="bn", shards=len(files), pieces=pieces, empty_pieces=empty, duration=round(dur, 3))
         cache.write_text(json.dumps(dict(info=ainfo, segments=lines, words=words), ensure_ascii=False, indent=1),
                          encoding="utf-8")
     print(f"asr words={len(words)} segments={len(lines)}", flush=True)
 
     sents = split_sentences(SCRIPT.read_text(encoding="utf-8"))
-    script_tok, owner = [], []
-    for si, s in enumerate(sents):
-        tk = tokens(s["text"])
-        script_tok += tk
-        owner += [si] * len(tk)
-    times, conf = align(script_tok, words)
-    matched = sum(1 for c in conf if c >= 1.0)
-    print(f"script sentences={len(sents)} tokens={len(script_tok)} exact-matched={matched}", flush=True)
+    aligned, hit, total = align_chars(sents, words, dur)
+    print(f"script sentences={len(sents)} chars={total} matched={hit} ({hit / max(1, total):.1%})", flush=True)
 
     out = []
-    for si, s in enumerate(sents):
-        idx = [i for i, o in enumerate(owner) if o == si]
-        raw_s, raw_e = times[idx[0]][0], times[idx[-1]][1]
-        st = snap_start(raw_s, onsets)
-        en = snap_end(raw_e, offsets)
-        ws = [dict(text=script_tok[i], start=round(times[i][0], 3), end=round(times[i][1], 3),
-                   matched=conf[i] >= 1.0, conf=conf[i]) for i in idx]
-        out.append(dict(id=f"S{si + 1:03d}", paragraph=s["paragraph"], text=s["text"],
-                        start=round(st, 3), end=round(en, 3), asr_start=round(raw_s, 3), asr_end=round(raw_e, 3),
-                        start_frame=int(round(st * FPS)), end_frame=int(round(en * FPS)),
-                        matched_ratio=round(sum(1 for i in idx if conf[i] >= 1.0) / max(1, len(idx)), 3),
-                        words=ws))
+    for s, al in zip(sents, aligned):
+        st = snap_start(al["raw_start"], onsets)
+        en = snap_end(al["raw_end"], offsets)
+        out.append(dict(id=f"S{len(out) + 1:03d}", paragraph=s["paragraph"], text=s["text"],
+                        start=round(st, 3), end=round(en, 3), asr_start=round(al["raw_start"], 3),
+                        asr_end=round(al["raw_end"], 3), start_frame=int(round(st * FPS)),
+                        end_frame=int(round(en * FPS)), matched_ratio=al["char_matched"], tokens=al["tokens"]))
     for a, b in zip(out, out[1:]):
         if a["end"] > b["start"]:
             mid = round((a["end"] + b["start"]) / 2, 3)
@@ -344,13 +388,14 @@ def mode_merge(reuse):
     (OUT / "script_sentences.json").write_text(json.dumps(sents, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "sentence_times.json").write_text(json.dumps(dict(
         fps=FPS, audio_sha256=sha, duration=round(dur, 3), method=ainfo,
-        note="ASR word times are proposals; sentence boundaries are snapped to energy-VAD onsets/offsets. Not a listening review.",
+        note="ASR word times are proposals; script characters are matched to ASR characters and unmatched text is "
+             "interpolated; sentence boundaries are snapped to energy-VAD onsets/offsets. Not a listening review.",
         sentences=out), ensure_ascii=False, indent=1), encoding="utf-8")
 
     md = ["# Narration transcript and timing proposal", "",
           f"- Audio: `{WAV.name}` {dur:.3f} s, {sr} Hz, {ch} ch, PCM16, sha256 `{sha}`",
           f"- ASR: {ainfo['model']} (word timestamps = proposals, not certified)",
-          f"- Script tokens exactly matched by ASR: {matched} / {len(script_tok)}",
+          f"- Script characters matched by ASR: {hit} / {total} ({hit / max(1, total):.1%})",
           "- Script sentences are the semantic source; the audio is the timing source.", "",
           "## Script sentences with proposed times", "", "| id | start | end | matched | text |", "|---|---|---|---|---|"]
     for s in out:
@@ -372,13 +417,18 @@ def mode_merge(reuse):
            f"- Energy VAD: floor {vstat['floor_db']} dB, speech peak {vstat['peak_db']} dB, threshold {vstat['threshold_db']} dB",
            f"- Speech spans {len(speech)}, pauses >=0.25 s: {len(gaps)} (median {float(np.median(gaps)) if gaps else 0:.2f} s, longest {max(gaps) if gaps else 0:.2f} s)",
            "", "## Timing method", "",
-           "1. The unchanged WAV is cut into silence-safe shards; faster-whisper large-v3 (CPU int8) transcribes each with word timestamps.",
-           "2. ASR words are aligned to the supplied script tokens with difflib; unmatched spans are interpolated and flagged (`conf`).",
-           "3. Each sentence start/end is the first/last aligned token, snapped to the nearest energy-VAD speech onset/offset within 0.40 s.",
-           "4. The narration file is never rewritten, regenerated, cut or time-stretched.", "",
+           "1. The unchanged WAV is cut into silence-safe shards, then into pieces of at most 18 s cut at real pauses.",
+           "2. faster-whisper large-v3 (CPU int8) transcribes every piece with word timestamps; the Silero VAD filter is off "
+           "so no window is dropped as silence.",
+           "3. Script characters are matched to ASR characters with difflib (runs shorter than 3 characters are ignored); "
+           "unmatched script text is spread linearly between its matched neighbours.",
+           "4. Each sentence start/end is snapped to the nearest energy-VAD speech onset/offset within 0.40 s.",
+           "5. The narration file is never rewritten, regenerated, cut or time-stretched.", "",
            "## Limits", "",
            "- ASR word timestamps are proposals and were not certified by listening.",
-           "- Bengali numerals/words that ASR writes differently are interpolated (`matched_ratio` < 1).",
+           "- The narration is in a regional dialect; the ASR spells many words differently, so `matched_ratio` is a "
+           "character-level measure, not a word accuracy score.",
+           f"- Pieces with no ASR text: {ainfo.get('empty_pieces', 'n/a')} of {ainfo.get('pieces', 'n/a')}.",
            "- This is not phoneme alignment; the film has no direct-dialogue lip-sync by design (single narrator).", ""]
     (OUT / "audio_analysis.md").write_text("\n".join(rep), encoding="utf-8")
     print("DONE", len(out), "sentences", flush=True)

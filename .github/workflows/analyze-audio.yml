@@ -154,5 +154,10 @@ jobs:
             echo "no changes"
           else
             git commit -m "Audio analysis: ASR word proposals + script sentence alignment"
-            git push
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              sleep 5
+            done
           fi
