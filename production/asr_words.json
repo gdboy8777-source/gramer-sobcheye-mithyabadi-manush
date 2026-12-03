@@ -6,12 +6,15 @@
   "pieces": 90,
   "empty_pieces": 0,
   "duration": 966.57,
-  "pass1_words": 1903,
+  "pass1_words": 1885,
   "pass2_gaps": 15,
-  "pass2_words": 80,
+  "pass2_words": 81,
   "clamped_words": 237,
-  "repeated_words_removed": 57,
-  "uncovered_spans_after_pass2": 8
+  "words_moved_to_another_span": 281,
+  "words_given_a_duration": 49,
+  "repeated_words_removed": 75,
+  "uncovered_spans_after_pass2": 3,
+  "sentence_starts_moved_to_next_onset": 73
  },
  "segments": [
   {
@@ -797,14 +800,16 @@
   {
    "text": "মানুষ।",
    "start": 1.54,
-   "end": 2.28,
-   "prob": 0.889
+   "end": 2.12,
+   "prob": 0.889,
+   "clamped": true
   },
   {
    "text": "কুদ্দুস",
-   "start": 3.08,
+   "start": 3.37,
    "end": 3.68,
-   "prob": 0.874
+   "prob": 0.874,
+   "moved": true
   },
   {
    "text": "চাচার",
@@ -857,14 +862,16 @@
   {
    "text": "জন।",
    "start": 5.74,
-   "end": 5.94,
-   "prob": 0.924
+   "end": 5.9,
+   "prob": 0.924,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 6.7,
+   "start": 6.86,
    "end": 7.0,
-   "prob": 0.99
+   "prob": 0.99,
+   "moved": true
   },
   {
    "text": "নিজে",
@@ -881,14 +888,16 @@
   {
    "text": "সিলা।",
    "start": 7.5,
-   "end": 7.9,
-   "prob": 0.892
+   "end": 7.81,
+   "prob": 0.892,
+   "clamped": true
   },
   {
    "text": "এক",
-   "start": 7.9,
+   "start": 8.75,
    "end": 9.0,
-   "prob": 0.958
+   "prob": 0.958,
+   "moved": true
   },
   {
    "text": "জন",
@@ -935,7 +944,7 @@
   },
   {
    "text": "দুই",
-   "start": 11.82,
+   "start": 11.73,
    "end": 11.85,
    "prob": 0.986,
    "clamped": true
@@ -1010,9 +1019,10 @@
   },
   {
    "text": "জানা",
-   "start": 18.14,
+   "start": 18.26,
    "end": 18.58,
-   "prob": 0.966
+   "prob": 0.966,
+   "moved": true
   },
   {
    "text": "জা",
@@ -1084,9 +1094,10 @@
   },
   {
    "text": "এক",
-   "start": 23.14,
+   "start": 23.71,
    "end": 23.82,
-   "prob": 0.962
+   "prob": 0.962,
+   "moved": true
   },
   {
    "text": "জন",
@@ -1140,14 +1151,16 @@
   {
    "text": "গালো",
    "start": 26.56,
-   "end": 26.86,
-   "prob": 0.964
+   "end": 26.85,
+   "prob": 0.964,
+   "clamped": true
   },
   {
    "text": "সেজবা",
-   "start": 27.36,
+   "start": 27.48,
    "end": 27.84,
-   "prob": 0.864
+   "prob": 0.864,
+   "moved": true
   },
   {
    "text": "এসে",
@@ -1194,9 +1207,10 @@
   },
   {
    "text": "আরেক",
-   "start": 30.62,
+   "start": 31.4,
    "end": 31.62,
-   "prob": 0.943
+   "prob": 0.943,
+   "moved": true
   },
   {
    "text": "জন",
@@ -1250,14 +1264,16 @@
   {
    "text": "না।",
    "start": 34.16,
-   "end": 34.46,
-   "prob": 0.976
+   "end": 34.4,
+   "prob": 0.976,
+   "clamped": true
   },
   {
    "text": "কথাটা",
-   "start": 34.46,
+   "start": 35.5,
    "end": 35.78,
-   "prob": 0.956
+   "prob": 0.956,
+   "moved": true
   },
   {
    "text": "সুনে",
@@ -1291,9 +1307,10 @@
   },
   {
    "text": "আমি",
-   "start": 38.21,
+   "start": 38.33,
    "end": 38.49,
-   "prob": 0.989
+   "prob": 0.989,
+   "moved": true
   },
   {
    "text": "থখন",
@@ -1322,14 +1339,16 @@
   {
    "text": "আছিলাম।",
    "start": 39.79,
-   "end": 40.35,
-   "prob": 0.943
+   "end": 40.23,
+   "prob": 0.943,
+   "clamped": true
   },
   {
    "text": "কিছু",
-   "start": 40.35,
+   "start": 41.1,
    "end": 41.25,
-   "prob": 0.992
+   "prob": 0.992,
+   "moved": true
   },
   {
    "text": "বললাম",
@@ -1346,9 +1365,10 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 42.51,
+   "start": 42.86,
    "end": 43.13,
-   "prob": 0.855
+   "prob": 0.855,
+   "moved": true
   },
   {
    "text": "চাচা",
@@ -1377,14 +1397,16 @@
   {
    "text": "কুইসেন।",
    "start": 44.27,
-   "end": 44.89,
-   "prob": 0.903
+   "end": 44.68,
+   "prob": 0.903,
+   "clamped": true
   },
   {
    "text": "তার",
-   "start": 44.89,
+   "start": 45.37,
    "end": 45.45,
-   "prob": 0.995
+   "prob": 0.995,
+   "moved": true
   },
   {
    "text": "মিথা",
@@ -1425,9 +1447,10 @@
   },
   {
    "text": "কিন্তো",
-   "start": 48.57,
+   "start": 48.69,
    "end": 48.89,
-   "prob": 0.966
+   "prob": 0.966,
+   "moved": true
   },
   {
    "text": "একটা",
@@ -1449,10 +1472,11 @@
   },
   {
    "text": "যেই",
-   "start": 50.21,
-   "end": 50.22,
+   "start": 51.1,
+   "end": 51.18,
    "prob": 0.897,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "মানুষ্টার",
@@ -1580,14 +1604,16 @@
   {
    "text": "দিশিলেন।",
    "start": 59.65,
-   "end": 60.15,
-   "prob": 0.94
+   "end": 60.07,
+   "prob": 0.94,
+   "clamped": true
   },
   {
    "text": "আর",
-   "start": 61.14,
+   "start": 61.26,
    "end": 61.36,
-   "prob": 0.977
+   "prob": 0.977,
+   "moved": true
   },
   {
    "text": "আমি",
@@ -1657,10 +1683,11 @@
   },
   {
    "text": "ছাছা,",
-   "start": 65.46,
-   "end": 65.48,
+   "start": 66.14,
+   "end": 66.22,
    "prob": 0.957,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "টাখাটা",
@@ -1684,9 +1711,10 @@
   },
   {
    "text": "কুদ্যুস",
-   "start": 68.52,
+   "start": 69.55,
    "end": 69.84,
-   "prob": 0.901
+   "prob": 0.901,
+   "moved": true
   },
   {
    "text": "চাচারে",
@@ -1732,9 +1760,10 @@
   },
   {
    "text": "সকাল",
-   "start": 72.91,
+   "start": 73.03,
    "end": 73.39,
-   "prob": 0.94
+   "prob": 0.94,
+   "moved": true
   },
   {
    "text": "হোইলে",
@@ -1787,9 +1816,10 @@
   },
   {
    "text": "এক",
-   "start": 76.59,
+   "start": 76.68,
    "end": 76.77,
-   "prob": 0.984
+   "prob": 0.984,
+   "moved": true
   },
   {
    "text": "কাপ",
@@ -1825,9 +1855,10 @@
   },
   {
    "text": "এক",
-   "start": 79.33,
+   "start": 79.47,
    "end": 79.67,
-   "prob": 0.991
+   "prob": 0.991,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -1903,9 +1934,10 @@
   },
   {
    "text": "জলিল",
-   "start": 85.24,
+   "start": 85.36,
    "end": 85.68,
-   "prob": 0.938
+   "prob": 0.938,
+   "moved": true
   },
   {
    "text": "জিগাইল,",
@@ -1934,9 +1966,10 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 87.78,
+   "start": 87.87,
    "end": 88.34,
-   "prob": 0.811
+   "prob": 0.811,
+   "moved": true
   },
   {
    "text": "চাচা",
@@ -2031,17 +2064,17 @@
    "prob": 0.99
   },
   {
-   "text": "আই",
-   "start": 94.02,
-   "end": 94.02,
-   "prob": 0.916
-  },
-  {
    "text": "হাপনারে",
    "start": 94.02,
    "end": 94.19,
    "prob": 0.949,
    "clamped": true
+  },
+  {
+   "text": "আই",
+   "start": 94.19,
+   "end": 94.19,
+   "prob": 0.916
   },
   {
    "text": "ছারা",
@@ -2069,9 +2102,10 @@
   },
   {
    "text": "জলির",
-   "start": 96.71,
+   "start": 96.83,
    "end": 97.15,
-   "prob": 0.899
+   "prob": 0.899,
+   "moved": true
   },
   {
    "text": "কোইলো,",
@@ -2124,9 +2158,10 @@
   },
   {
    "text": "ছাচা",
-   "start": 100.07,
+   "start": 100.46,
    "end": 100.75,
-   "prob": 0.94
+   "prob": 0.94,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -2136,9 +2171,10 @@
   },
   {
    "text": "ধরি",
-   "start": 101.45,
+   "start": 101.64,
    "end": 101.85,
-   "prob": 0.868
+   "prob": 0.868,
+   "moved": true
   },
   {
    "text": "দোগান",
@@ -2173,9 +2209,10 @@
   },
   {
    "text": "সবাই",
-   "start": 103.77,
+   "start": 104.31,
    "end": 104.57,
-   "prob": 0.94
+   "prob": 0.94,
+   "moved": true
   },
   {
    "text": "হাশলো",
@@ -2184,28 +2221,11 @@
    "prob": 0.934
   },
   {
-   "text": "ক্যানে",
-   "start": 104.97,
-   "end": 105.07,
-   "prob": 0.665
-  },
-  {
-   "text": "ক্যানে",
-   "start": 105.07,
-   "end": 105.07,
-   "prob": 0.841
-  },
-  {
-   "text": "ক্যানে",
-   "start": 105.07,
-   "end": 105.07,
-   "prob": 0.952
-  },
-  {
    "text": "চাচা",
-   "start": 105.58,
+   "start": 105.7,
    "end": 105.92,
-   "prob": 0.949
+   "prob": 0.949,
+   "moved": true
   },
   {
    "text": "ও",
@@ -2221,10 +2241,11 @@
   },
   {
    "text": "আবার",
-   "start": 106.44,
-   "end": 106.44,
+   "start": 107.1,
+   "end": 107.17999999999999,
    "prob": 0.987,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কোনো",
@@ -2271,10 +2292,11 @@
   },
   {
    "text": "মাশে",
-   "start": 109.36,
-   "end": 109.36,
+   "start": 109.83,
+   "end": 109.91,
    "prob": 0.947,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "মাশে",
@@ -2296,10 +2318,11 @@
   },
   {
    "text": "দেশে",
-   "start": 110.86,
-   "end": 110.86,
+   "start": 111.34,
+   "end": 111.42,
    "prob": 0.995,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "আইলে",
@@ -2382,9 +2405,10 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 117.61,
+   "start": 117.73,
    "end": 117.99,
-   "prob": 0.869
+   "prob": 0.869,
+   "moved": true
   },
   {
    "text": "চাচার",
@@ -2431,9 +2455,10 @@
   },
   {
    "text": "অন্ততো",
-   "start": 120.97,
+   "start": 121.18,
    "end": 121.47,
-   "prob": 0.957
+   "prob": 0.957,
+   "moved": true
   },
   {
    "text": "গ্রামের",
@@ -2474,9 +2499,10 @@
   },
   {
    "text": "তোবু",
-   "start": 123.89,
+   "start": 124.48,
    "end": 124.73,
-   "prob": 0.893
+   "prob": 0.893,
+   "moved": true
   },
   {
    "text": "তিনি",
@@ -2499,14 +2525,16 @@
   {
    "text": "কোইতেন।",
    "start": 125.87,
-   "end": 126.21,
-   "prob": 0.938
+   "end": 126.15,
+   "prob": 0.938,
+   "clamped": true
   },
   {
    "text": "ইদের",
-   "start": 127.22,
+   "start": 127.34,
    "end": 127.52,
-   "prob": 0.939
+   "prob": 0.939,
+   "moved": true
   },
   {
    "text": "আগে",
@@ -2552,10 +2580,11 @@
   },
   {
    "text": "মানুষ",
-   "start": 130.08,
-   "end": 130.08,
+   "start": 130.95,
+   "end": 131.03,
    "prob": 0.969,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "জিগেলে",
@@ -2591,9 +2620,10 @@
   },
   {
    "text": "এক",
-   "start": 134.16,
+   "start": 134.54,
    "end": 134.66,
-   "prob": 0.955
+   "prob": 0.955,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -2664,9 +2694,10 @@
   },
   {
    "text": "নিজের",
-   "start": 139.1,
+   "start": 139.22,
    "end": 139.52,
-   "prob": 0.961
+   "prob": 0.961,
+   "moved": true
   },
   {
    "text": "জন্নো",
@@ -2707,9 +2738,10 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 141.64,
+   "start": 141.87,
    "end": 142.12,
-   "prob": 0.821
+   "prob": 0.821,
+   "moved": true
   },
   {
    "text": "চাচা",
@@ -2756,9 +2788,10 @@
   },
   {
    "text": "বলায়",
-   "start": 145.44,
+   "start": 145.61,
    "end": 145.9,
-   "prob": 0.876
+   "prob": 0.876,
+   "moved": true
   },
   {
    "text": "আইলে",
@@ -2787,14 +2820,16 @@
   {
    "text": "�",
    "start": 147.12,
-   "end": 147.38,
-   "prob": 0.878
+   "end": 147.28,
+   "prob": 0.878,
+   "clamped": true
   },
   {
    "text": "এই",
-   "start": 148.41,
+   "start": 148.53,
    "end": 148.63,
-   "prob": 0.99
+   "prob": 0.99,
+   "moved": true
   },
   {
    "text": "কথা",
@@ -2835,9 +2870,10 @@
   },
   {
    "text": "তখন",
-   "start": 151.07,
+   "start": 151.51,
    "end": 152.01,
-   "prob": 0.954
+   "prob": 0.954,
+   "moved": true
   },
   {
    "text": "আমার",
@@ -2861,16 +2897,18 @@
   },
   {
    "text": "বাপ",
-   "start": 154.15,
+   "start": 154.93,
    "end": 155.25,
-   "prob": 0.967
+   "prob": 0.967,
+   "moved": true
   },
   {
    "text": "ছোটো",
-   "start": 155.25,
-   "end": 155.25,
+   "start": 155.64,
+   "end": 155.72,
    "prob": 0.953,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "বালায়",
@@ -2887,14 +2925,16 @@
   {
    "text": "সিলো।",
    "start": 156.41,
-   "end": 156.69,
-   "prob": 0.964
+   "end": 156.68,
+   "prob": 0.964,
+   "clamped": true
   },
   {
    "text": "মা",
-   "start": 157.58,
+   "start": 157.7,
    "end": 157.86,
-   "prob": 0.993
+   "prob": 0.993,
+   "moved": true
   },
   {
    "text": "মানুষের",
@@ -2942,9 +2982,10 @@
   },
   {
    "text": "আমাকো",
-   "start": 161.5,
+   "start": 161.93,
    "end": 162.16,
-   "prob": 0.96
+   "prob": 0.96,
+   "moved": true
   },
   {
    "text": "ঘরে",
@@ -2967,9 +3008,10 @@
   },
   {
    "text": "কিংতু",
-   "start": 163.9,
+   "start": 164.08,
    "end": 164.28,
-   "prob": 0.9
+   "prob": 0.9,
+   "moved": true
   },
   {
    "text": "মা",
@@ -3015,9 +3057,10 @@
   },
   {
    "text": "সন্ধায়",
-   "start": 167.14,
+   "start": 167.26,
    "end": 167.62,
-   "prob": 0.947
+   "prob": 0.947,
+   "moved": true
   },
   {
    "text": "বাডি",
@@ -3053,15 +3096,17 @@
   {
    "text": "খাইসোস।",
    "start": 169.84,
-   "end": 170.54,
-   "prob": 0.919
+   "end": 170.51,
+   "prob": 0.919,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 170.54,
-   "end": 170.54,
+   "start": 171.41,
+   "end": 171.49,
    "prob": 0.991,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কোইতাম",
@@ -3077,7 +3122,7 @@
   },
   {
    "text": "বা",
-   "start": 172.08,
+   "start": 172.0,
    "end": 172.09,
    "prob": 0.964,
    "clamped": true
@@ -3096,9 +3141,10 @@
   },
   {
    "text": "জদিও",
-   "start": 174.44,
+   "start": 175.24,
    "end": 175.5,
-   "prob": 0.884
+   "prob": 0.884,
+   "moved": true
   },
   {
    "text": "অনেক",
@@ -3140,14 +3186,16 @@
   {
    "text": "না।",
    "start": 177.76,
-   "end": 177.94,
-   "prob": 0.966
+   "end": 177.93,
+   "prob": 0.966,
+   "clamped": true
   },
   {
    "text": "মায়ের",
-   "start": 179.38,
+   "start": 179.5,
    "end": 179.78,
-   "prob": 0.942
+   "prob": 0.942,
+   "moved": true
   },
   {
    "text": "একটা",
@@ -3170,9 +3218,10 @@
   },
   {
    "text": "প্রথমে",
-   "start": 181.26,
+   "start": 181.71,
    "end": 182.0,
-   "prob": 0.968
+   "prob": 0.968,
+   "moved": true
   },
   {
    "text": "শুক্না",
@@ -3189,9 +3238,10 @@
   },
   {
    "text": "পরে",
-   "start": 183.02,
+   "start": 183.4,
    "end": 183.6,
-   "prob": 0.957
+   "prob": 0.957,
+   "moved": true
   },
   {
    "text": "এক",
@@ -3244,9 +3294,10 @@
   },
   {
    "text": "আমি",
-   "start": 186.62,
+   "start": 187.17,
    "end": 187.38,
-   "prob": 0.991
+   "prob": 0.991,
+   "moved": true
   },
   {
    "text": "ডাক্তার",
@@ -3280,9 +3331,10 @@
   },
   {
    "text": "কোইতো",
-   "start": 190.89,
+   "start": 191.01,
    "end": 191.27,
-   "prob": 0.942
+   "prob": 0.942,
+   "moved": true
   },
   {
    "text": "আমারে",
@@ -3323,10 +3375,11 @@
   },
   {
    "text": "তুই",
-   "start": 193.81,
-   "end": 193.83,
+   "start": 194.39,
+   "end": 194.47,
    "prob": 0.951,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "পডাশো",
@@ -3349,9 +3402,10 @@
   },
   {
    "text": "কেন্তু",
-   "start": 195.95,
+   "start": 196.43,
    "end": 196.61,
-   "prob": 0.935
+   "prob": 0.935,
+   "moved": true
   },
   {
    "text": "এক",
@@ -3422,9 +3476,10 @@
   },
   {
    "text": "পরিখা",
-   "start": 201.11,
+   "start": 201.23,
    "end": 201.61,
-   "prob": 0.895
+   "prob": 0.895,
+   "moved": true
   },
   {
    "text": "করানো",
@@ -3435,14 +3490,16 @@
   {
    "text": "দরকার।",
    "start": 201.91,
-   "end": 202.49,
-   "prob": 0.906
+   "end": 202.34,
+   "prob": 0.906,
+   "clamped": true
   },
   {
    "text": "আমার",
-   "start": 202.49,
+   "start": 203.31,
    "end": 203.55,
-   "prob": 0.996
+   "prob": 0.996,
+   "moved": true
   },
   {
    "text": "কাছে",
@@ -3471,9 +3528,10 @@
   },
   {
    "text": "স্কুলে",
-   "start": 205.05,
+   "start": 205.4,
    "end": 205.75,
-   "prob": 0.983
+   "prob": 0.983,
+   "moved": true
   },
   {
    "text": "গরিব",
@@ -3532,8 +3590,9 @@
   {
    "text": "হিসেলো।",
    "start": 208.95,
-   "end": 209.43,
-   "prob": 0.909
+   "end": 209.36,
+   "prob": 0.909,
+   "clamped": true
   },
   {
    "text": "গ্রামের",
@@ -3591,9 +3650,10 @@
   },
   {
    "text": "হেড",
-   "start": 213.48,
+   "start": 213.6,
    "end": 213.78,
-   "prob": 0.85
+   "prob": 0.85,
+   "moved": true
   },
   {
    "text": "স্যার",
@@ -3622,15 +3682,17 @@
   {
    "text": "রাক্তেন,",
    "start": 214.7,
-   "end": 215.1,
-   "prob": 0.945
+   "end": 215.09,
+   "prob": 0.945,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 215.1,
-   "end": 215.1,
+   "start": 215.73,
+   "end": 215.81,
    "prob": 0.996,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "তার",
@@ -3671,94 +3733,74 @@
   },
   {
    "text": "সেই",
-   "start": 218.43,
+   "start": 218.63,
    "end": 218.91,
-   "prob": 0.977,
-   "pass2": true
+   "prob": 0.976,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "তহুবিল্লি",
    "start": 218.91,
    "end": 219.41,
-   "prob": 0.824,
+   "prob": 0.813,
    "pass2": true
   },
   {
-   "text": "এত",
+   "text": "এ",
    "start": 219.41,
    "end": 219.55,
-   "prob": 0.564,
+   "prob": 0.624,
    "pass2": true
   },
   {
-   "text": "কখন",
+   "text": "দখন",
    "start": 219.55,
-   "end": 219.79,
-   "prob": 0.684,
+   "end": 219.77,
+   "prob": 0.741,
    "pass2": true
   },
   {
    "text": "আঠ",
-   "start": 219.79,
+   "start": 219.77,
    "end": 220.13,
-   "prob": 0.927,
+   "prob": 0.936,
    "pass2": true
   },
   {
-   "text": "হাজার",
+   "text": "হাজা",
    "start": 220.13,
-   "end": 220.45,
-   "prob": 0.909,
+   "end": 220.41,
+   "prob": 0.947,
    "pass2": true
   },
   {
-   "text": "টা",
-   "start": 220.45,
-   "end": 220.53,
-   "prob": 0.966,
+   "text": "টার",
+   "start": 220.41,
+   "end": 220.61,
+   "prob": 0.728,
    "pass2": true
   },
   {
    "text": "জোমা",
-   "start": 220.53,
+   "start": 220.61,
    "end": 220.89,
-   "prob": 0.686,
+   "prob": 0.796,
    "pass2": true
   },
   {
-   "text": "आসিরূ।",
+   "text": "�",
    "start": 220.89,
-   "end": 221.25,
-   "prob": 0.649,
-   "pass2": true,
-   "clamped": true
-  },
-  {
-   "text": "১া",
-   "start": 221.93,
-   "end": 222.35,
-   "prob": 0.583,
-   "pass2": true
-  },
-  {
-   "text": "-কৎটৈ",
-   "start": 222.35,
-   "end": 222.59,
-   "prob": 0.452,
-   "pass2": true
-  },
-  {
-   "text": "রা�",
-   "start": 222.59,
-   "end": 222.79,
-   "prob": 0.807,
+   "end": 221.01,
+   "prob": 0.0,
    "pass2": true
   },
   {
    "text": "ড্রায়ের",
-   "start": 225.46,
+   "start": 225.58,
    "end": 225.94,
-   "prob": 0.892
+   "prob": 0.892,
+   "moved": true
   },
   {
    "text": "চাবি",
@@ -3794,9 +3836,10 @@
   },
   {
    "text": "সেই",
-   "start": 228.38,
+   "start": 229.06,
    "end": 229.28,
-   "prob": 0.94
+   "prob": 0.94,
+   "moved": true
   },
   {
    "text": "রাতে",
@@ -3830,9 +3873,10 @@
   },
   {
    "text": "আমি",
-   "start": 231.76,
+   "start": 231.88,
    "end": 232.02,
-   "prob": 0.988
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "উঠানে",
@@ -3849,15 +3893,17 @@
   {
    "text": "আসেলাম,",
    "start": 232.6,
-   "end": 233.0,
-   "prob": 0.949
+   "end": 232.97,
+   "prob": 0.949,
+   "clamped": true
   },
   {
    "text": "এক",
-   "start": 233.0,
-   "end": 233.0,
+   "start": 233.84,
+   "end": 233.92000000000002,
    "prob": 0.99,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "বার",
@@ -3891,9 +3937,10 @@
   },
   {
    "text": "আমারে",
-   "start": 235.3,
+   "start": 235.91,
    "end": 236.18,
-   "prob": 0.982
+   "prob": 0.982,
+   "moved": true
   },
   {
    "text": "বোইশা",
@@ -3939,8 +3986,8 @@
   },
   {
    "text": "আমি",
-   "start": 239.12,
-   "end": 239.68,
+   "start": 238.44,
+   "end": 238.53,
    "prob": 0.998
   },
   {
@@ -3964,9 +4011,10 @@
   },
   {
    "text": "মা",
-   "start": 242.36,
+   "start": 242.48,
    "end": 242.68,
-   "prob": 0.989
+   "prob": 0.989,
+   "moved": true
   },
   {
    "text": "আমার",
@@ -4000,10 +4048,11 @@
   },
   {
    "text": "তারপর",
-   "start": 244.16,
-   "end": 244.16,
+   "start": 244.83,
+   "end": 244.91000000000003,
    "prob": 0.95,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কোয়লো,",
@@ -4051,10 +4100,11 @@
   },
   {
    "text": "আমার",
-   "start": 249.38,
-   "end": 249.38,
+   "start": 249.99,
+   "end": 250.07000000000002,
    "prob": 0.978,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "লাইগা",
@@ -4076,9 +4126,10 @@
   },
   {
    "text": "আমি",
-   "start": 252.58,
+   "start": 252.7,
    "end": 252.88,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "কোন",
@@ -4150,10 +4201,11 @@
   },
   {
    "text": "পেছনে",
-   "start": 257.1,
-   "end": 257.1,
+   "start": 258.25,
+   "end": 258.33,
    "prob": 0.987,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "জান্লাটা",
@@ -4193,22 +4245,24 @@
   },
   {
    "text": "ওইখান",
-   "start": 260.66,
-   "end": 260.66,
+   "start": 260.56,
+   "end": 260.64,
    "prob": 0.946,
    "clamped": true
   },
   {
    "text": "দিয়",
    "start": 261.74,
-   "end": 262.66,
-   "prob": 0.956
+   "end": 262.57,
+   "prob": 0.956,
+   "clamped": true
   },
   {
    "text": "দ্রায়েরে",
-   "start": 263.47,
+   "start": 263.59,
    "end": 264.05,
-   "prob": 0.901
+   "prob": 0.901,
+   "moved": true
   },
   {
    "text": "চাবি",
@@ -4224,10 +4278,11 @@
   },
   {
    "text": "আঠ",
-   "start": 264.73,
-   "end": 264.73,
+   "start": 265.41,
+   "end": 265.49,
    "prob": 0.877,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "হাজার",
@@ -4267,10 +4322,11 @@
   },
   {
    "text": "বাইরে",
-   "start": 267.71,
-   "end": 267.71,
+   "start": 268.83,
+   "end": 268.90999999999997,
    "prob": 0.948,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "আশার",
@@ -4328,9 +4384,10 @@
   },
   {
    "text": "তিনি",
-   "start": 273.22,
+   "start": 273.34,
    "end": 273.5,
-   "prob": 0.965
+   "prob": 0.965,
+   "moved": true
   },
   {
    "text": "রাস্থাদ্ধারে",
@@ -4347,9 +4404,10 @@
   },
   {
    "text": "আমারে",
-   "start": 275.34,
+   "start": 275.89,
    "end": 276.22,
-   "prob": 0.991
+   "prob": 0.991,
+   "moved": true
   },
   {
    "text": "দিখে",
@@ -4372,14 +4430,16 @@
   {
    "text": "নাই।",
    "start": 277.4,
-   "end": 277.74,
-   "prob": 0.982
+   "end": 277.68,
+   "prob": 0.982,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 277.74,
+   "start": 278.43,
    "end": 278.64,
-   "prob": 0.993
+   "prob": 0.993,
+   "moved": true
   },
   {
    "text": "শুদু",
@@ -4408,14 +4468,16 @@
   {
    "text": "করসিলাম।",
    "start": 279.84,
-   "end": 280.4,
-   "prob": 0.918
+   "end": 280.25,
+   "prob": 0.918,
+   "clamped": true
   },
   {
    "text": "পার",
-   "start": 280.4,
+   "start": 281.28,
    "end": 281.36,
-   "prob": 0.918
+   "prob": 0.918,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -4461,9 +4523,10 @@
   },
   {
    "text": "নাক্তার",
-   "start": 284.1,
+   "start": 284.22,
    "end": 284.66,
-   "prob": 0.935
+   "prob": 0.935,
+   "moved": true
   },
   {
    "text": "পরিখা",
@@ -4536,7 +4599,7 @@
   },
   {
    "text": "আগে",
-   "start": 290.46,
+   "start": 290.34,
    "end": 290.46,
    "prob": 0.995,
    "clamped": true
@@ -4561,9 +4624,10 @@
   },
   {
    "text": "আমি",
-   "start": 293.17,
+   "start": 293.29,
    "end": 293.47,
-   "prob": 0.986
+   "prob": 0.986,
+   "moved": true
   },
   {
    "text": "তখনো",
@@ -4610,14 +4674,16 @@
   {
    "text": "ফির্বো।",
    "start": 295.69,
-   "end": 296.17,
-   "prob": 0.901
+   "end": 296.02,
+   "prob": 0.901,
+   "clamped": true
   },
   {
    "text": "সেই",
-   "start": 296.17,
+   "start": 296.95,
    "end": 297.21,
-   "prob": 0.972
+   "prob": 0.972,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -4675,10 +4741,11 @@
   },
   {
    "text": "তেনি",
-   "start": 300.53,
-   "end": 300.55,
+   "start": 301.3,
+   "end": 301.38,
    "prob": 0.905,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "নিজের",
@@ -4706,9 +4773,10 @@
   },
   {
    "text": "আমারে",
-   "start": 303.78,
+   "start": 303.9,
    "end": 304.16,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "দেখে",
@@ -4773,10 +4841,11 @@
   },
   {
    "text": "আমি",
-   "start": 308.1,
-   "end": 308.1,
+   "start": 309.0,
+   "end": 309.08,
    "prob": 0.996,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "সালাম",
@@ -4816,9 +4885,10 @@
   },
   {
    "text": "কাই",
-   "start": 312.04,
+   "start": 312.47,
    "end": 312.6,
-   "prob": 0.945
+   "prob": 0.945,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -4852,9 +4922,10 @@
   },
   {
    "text": "সকালে",
-   "start": 314.88,
+   "start": 315.0,
    "end": 315.34,
-   "prob": 0.951
+   "prob": 0.951,
+   "moved": true
   },
   {
    "text": "অসুত",
@@ -4883,14 +4954,16 @@
   {
    "text": "সিলাম,",
    "start": 316.16,
-   "end": 316.48,
-   "prob": 0.923
+   "end": 316.46,
+   "prob": 0.923,
+   "clamped": true
   },
   {
    "text": "ফিরাইশা",
-   "start": 316.54,
+   "start": 317.46,
    "end": 317.84,
-   "prob": 0.895
+   "prob": 0.895,
+   "moved": true
   },
   {
    "text": "দেখি,",
@@ -4931,10 +5004,11 @@
   },
   {
    "text": "মায়ের",
-   "start": 319.8,
-   "end": 319.81,
+   "start": 321.03,
+   "end": 321.10999999999996,
    "prob": 0.966,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "মুখের",
@@ -4962,7 +5036,7 @@
   },
   {
    "text": "নার্স",
-   "start": 322.66,
+   "start": 322.57,
    "end": 322.69,
    "prob": 0.961,
    "clamped": true
@@ -5005,9 +5079,10 @@
   },
   {
    "text": "আমি",
-   "start": 326.65,
+   "start": 326.77,
    "end": 326.93,
-   "prob": 0.988
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "মারে",
@@ -5023,7 +5098,7 @@
   },
   {
    "text": "মা",
-   "start": 327.99,
+   "start": 327.91,
    "end": 328.0,
    "prob": 0.993,
    "clamped": true
@@ -5043,9 +5118,10 @@
   },
   {
    "text": "নার",
-   "start": 330.39,
+   "start": 330.98,
    "end": 331.11,
-   "prob": 0.982
+   "prob": 0.982,
+   "moved": true
   },
   {
    "text": "সামাদ",
@@ -5087,14 +5163,16 @@
   {
    "text": "কথাকন।",
    "start": 333.75,
-   "end": 334.39,
-   "prob": 0.926
+   "end": 334.21,
+   "prob": 0.926,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 334.39,
+   "start": 335.32,
    "end": 335.49,
-   "prob": 0.995
+   "prob": 0.995,
+   "moved": true
   },
   {
    "text": "তোখনো",
@@ -5122,9 +5200,10 @@
   },
   {
    "text": "মায়ের",
-   "start": 337.88,
+   "start": 338.0,
    "end": 338.24,
-   "prob": 0.956
+   "prob": 0.956,
+   "moved": true
   },
   {
    "text": "বালেশের",
@@ -5164,10 +5243,11 @@
   },
   {
    "text": "বাডি",
-   "start": 340.2,
-   "end": 340.2,
+   "start": 341.1,
+   "end": 341.18,
    "prob": 0.942,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "ফিল্লে",
@@ -5226,9 +5306,10 @@
   },
   {
    "text": "ব্যাগের",
-   "start": 344.98,
+   "start": 345.51,
    "end": 345.74,
-   "prob": 0.969
+   "prob": 0.969,
+   "moved": true
   },
   {
    "text": "ভিতোর�",
@@ -5262,9 +5343,10 @@
   },
   {
    "text": "মা",
-   "start": 348.78,
+   "start": 348.9,
    "end": 349.04,
-   "prob": 0.981
+   "prob": 0.981,
+   "moved": true
   },
   {
    "text": "জামাটা",
@@ -5292,10 +5374,11 @@
   },
   {
    "text": "আমি",
-   "start": 350.24,
-   "end": 350.24,
+   "start": 351.24,
+   "end": 351.32,
    "prob": 0.966,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "জামাটা",
@@ -5329,10 +5412,11 @@
   },
   {
    "text": "মায়ার",
-   "start": 352.88,
-   "end": 352.88,
+   "start": 353.96,
+   "end": 354.03999999999996,
    "prob": 0.871,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "বাডি",
@@ -5354,9 +5438,10 @@
   },
   {
    "text": "দাফনের",
-   "start": 355.64,
+   "start": 356.13,
    "end": 356.56,
-   "prob": 0.993
+   "prob": 0.993,
+   "moved": true
   },
   {
    "text": "পট",
@@ -5395,28 +5480,11 @@
    "prob": 0.93
   },
   {
-   "text": "ক্যান্তে",
-   "start": 357.86,
-   "end": 357.96,
-   "prob": 0.693
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 357.96,
-   "end": 357.96,
-   "prob": 0.886
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 357.96,
-   "end": 357.96,
-   "prob": 0.959
-  },
-  {
    "text": "গোরিপ",
-   "start": 358.67,
+   "start": 358.79,
    "end": 359.09,
-   "prob": 0.865
+   "prob": 0.865,
+   "moved": true
   },
   {
    "text": "ছাত্রতে",
@@ -5451,9 +5519,10 @@
   },
   {
    "text": "হেড",
-   "start": 361.45,
+   "start": 362.03,
    "end": 362.11,
-   "prob": 0.833
+   "prob": 0.833,
+   "moved": true
   },
   {
    "text": "স্যার",
@@ -5488,8 +5557,8 @@
   },
   {
    "text": "তুইতো",
-   "start": 364.35,
-   "end": 364.35,
+   "start": 364.26,
+   "end": 364.34,
    "prob": 0.937,
    "clamped": true
   },
@@ -5532,9 +5601,10 @@
   },
   {
    "text": "আমি",
-   "start": 368.46,
+   "start": 368.58,
    "end": 368.74,
-   "prob": 0.985
+   "prob": 0.985,
+   "moved": true
   },
   {
    "text": "মাথা",
@@ -5568,10 +5638,11 @@
   },
   {
    "text": "সার",
-   "start": 370.26,
-   "end": 370.26,
+   "start": 370.66,
+   "end": 370.74,
    "prob": 0.967,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "আবার",
@@ -5582,14 +5653,16 @@
   {
    "text": "জিগাইলেন,",
    "start": 371.28,
-   "end": 371.74,
-   "prob": 0.965
+   "end": 371.7,
+   "prob": 0.965,
+   "clamped": true
   },
   {
    "text": "তুই",
-   "start": 371.8,
+   "start": 372.83,
    "end": 372.98,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "নিসোস,",
@@ -5599,8 +5672,8 @@
   },
   {
    "text": "আমি",
-   "start": 373.58,
-   "end": 373.58,
+   "start": 373.45,
+   "end": 373.53,
    "prob": 0.999,
    "clamped": true
   },
@@ -5624,9 +5697,10 @@
   },
   {
    "text": "এক",
-   "start": 375.94,
+   "start": 376.89,
    "end": 376.98,
-   "prob": 0.958
+   "prob": 0.958,
+   "moved": true
   },
   {
    "text": "জন",
@@ -5654,8 +5728,8 @@
   },
   {
    "text": "গরিবে",
-   "start": 378.63,
-   "end": 379.13,
+   "start": 377.94,
+   "end": 378.14,
    "prob": 0.939
   },
   {
@@ -5698,9 +5772,10 @@
   },
   {
    "text": "আরেক",
-   "start": 382.39,
+   "start": 382.82,
    "end": 383.07,
-   "prob": 0.975
+   "prob": 0.975,
+   "moved": true
   },
   {
    "text": "জন",
@@ -5754,15 +5829,17 @@
   {
    "text": "নাই।",
    "start": 386.23,
-   "end": 386.69,
-   "prob": 0.993
+   "end": 386.66,
+   "prob": 0.993,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 386.69,
-   "end": 386.69,
+   "start": 387.81,
+   "end": 387.89,
    "prob": 0.994,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "চাইলে",
@@ -5779,14 +5856,16 @@
   {
    "text": "শোত্তি",
    "start": 388.61,
-   "end": 389.71,
-   "prob": 0.886
+   "end": 389.62,
+   "prob": 0.886,
+   "clamped": true
   },
   {
    "text": "কিতো",
-   "start": 390.48,
+   "start": 390.6,
    "end": 390.74,
-   "prob": 0.895
+   "prob": 0.895,
+   "moved": true
   },
   {
    "text": "মায়ের",
@@ -5864,9 +5943,10 @@
   },
   {
    "text": "ঠিক",
-   "start": 395.56,
+   "start": 396.22,
    "end": 396.56,
-   "prob": 0.917
+   "prob": 0.917,
+   "moved": true
   },
   {
    "text": "তখন",
@@ -5912,9 +5992,10 @@
   },
   {
    "text": "কোইলেন,",
-   "start": 400.76,
+   "start": 400.88,
    "end": 401.3,
-   "prob": 0.918
+   "prob": 0.918,
+   "moved": true
   },
   {
    "text": "টাকাডা",
@@ -5937,7 +6018,7 @@
   },
   {
    "text": "হেড",
-   "start": 403.66,
+   "start": 403.6,
    "end": 403.69,
    "prob": 0.862,
    "clamped": true
@@ -5968,10 +6049,11 @@
   },
   {
    "text": "আপনি,",
-   "start": 406.24,
-   "end": 406.27,
+   "start": 406.88,
+   "end": 406.96,
    "prob": 0.987,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "চাচা",
@@ -5988,16 +6070,17 @@
   },
   {
    "text": "হা,",
-   "start": 409.56,
+   "start": 409.76,
    "end": 410.0,
-   "prob": 0.909,
-   "pass2": true
+   "prob": 0.914,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "কেন",
-   "start": 410.1,
+   "start": 410.03000000000003,
    "end": 410.11,
-   "prob": 0.934,
+   "prob": 0.936,
    "pass2": true,
    "clamped": true
   },
@@ -6005,91 +6088,121 @@
    "text": "নিস্যন?",
    "start": 411.6,
    "end": 412.02,
-   "prob": 0.838,
+   "prob": 0.834,
    "pass2": true
   },
   {
    "text": "টাকার",
-   "start": 412.88,
+   "start": 413.17,
    "end": 413.4,
-   "prob": 0.978,
-   "pass2": true
+   "prob": 0.979,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "দরক",
    "start": 413.4,
    "end": 413.68,
-   "prob": 0.904,
+   "prob": 0.894,
    "pass2": true
   },
   {
    "text": "আ",
    "start": 413.68,
-   "end": 413.76,
-   "prob": 0.653,
+   "end": 413.78,
+   "prob": 0.651,
    "pass2": true
   },
   {
-   "text": "সিরো.",
-   "start": 413.76,
+   "text": "সিরো?",
+   "start": 413.78,
    "end": 414.06,
    "prob": 0.754,
    "pass2": true
   },
   {
-   "text": "গৃপ",
-   "start": 415.0,
-   "end": 415.52,
-   "prob": 0.751,
-   "pass2": true
+   "text": "বৃপ",
+   "start": 415.13,
+   "end": 415.5,
+   "prob": 0.559,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "পূলা",
-   "start": 415.52,
-   "end": 415.78,
-   "prob": 0.803,
+   "start": 415.5,
+   "end": 415.76,
+   "prob": 0.785,
    "pass2": true
   },
   {
-   "text": "ফন৆র",
-   "start": 415.78,
+   "text": "ফুন৆র",
+   "start": 415.76,
    "end": 416.02,
-   "prob": 0.665,
+   "prob": 0.686,
    "pass2": true
   },
   {
    "text": "তা",
    "start": 416.02,
    "end": 416.38,
-   "prob": 0.732,
+   "prob": 0.702,
+   "pass2": true
+  },
+  {
+   "text": "-ট",
+   "start": 416.38,
+   "end": 416.48,
+   "prob": 0.411,
+   "pass2": true
+  },
+  {
+   "text": "-া�",
+   "start": 416.48,
+   "end": 416.72,
+   "prob": 0.459,
+   "pass2": true
+  },
+  {
+   "text": "চুর",
+   "start": 416.72,
+   "end": 416.88,
+   "prob": 0.773,
+   "pass2": true
+  },
+  {
+   "text": "-ই",
+   "start": 416.88,
+   "end": 416.92,
+   "prob": 0.373,
+   "pass2": true
+  },
+  {
+   "text": "ছু",
+   "start": 416.92,
+   "end": 417.06,
+   "prob": 0.679,
+   "pass2": true
+  },
+  {
+   "text": "-ডী",
+   "start": 417.06,
+   "end": 417.18,
+   "prob": 0.371,
+   "pass2": true
+  },
+  {
+   "text": "মা?",
+   "start": 417.18,
+   "end": 417.22,
+   "prob": 0.535,
    "pass2": true
   },
   {
    "text": "-ক",
-   "start": 416.38,
-   "end": 416.64,
-   "prob": 0.487,
-   "pass2": true
-  },
-  {
-   "text": "-চুডি",
-   "start": 416.64,
-   "end": 416.88,
-   "prob": 0.655,
-   "pass2": true
-  },
-  {
-   "text": "ছুর",
-   "start": 416.88,
-   "end": 417.06,
-   "prob": 0.625,
-   "pass2": true
-  },
-  {
-   "text": "-লীন।",
-   "start": 417.06,
-   "end": 417.32,
-   "prob": 0.583,
+   "start": 417.22,
+   "end": 417.31,
+   "prob": 0.463,
    "pass2": true
   },
   {
@@ -6124,9 +6237,10 @@
   },
   {
    "text": "সার",
-   "start": 421.04,
+   "start": 421.16,
    "end": 421.38,
-   "prob": 0.962
+   "prob": 0.962,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -6162,9 +6276,10 @@
   },
   {
    "text": "চাচা",
-   "start": 424.06,
+   "start": 424.52,
    "end": 424.74,
-   "prob": 0.975
+   "prob": 0.975,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -6199,10 +6314,11 @@
   },
   {
    "text": "তাকাডা",
-   "start": 426.74,
-   "end": 426.74,
+   "start": 427.54,
+   "end": 427.62,
    "prob": 0.908,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "ফেরত",
@@ -6219,9 +6335,10 @@
   },
   {
    "text": "সাদ",
-   "start": 428.8,
+   "start": 429.41,
    "end": 429.62,
-   "prob": 0.988
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -6268,14 +6385,16 @@
   {
    "text": "টা",
    "start": 431.46,
-   "end": 432.42,
-   "prob": 0.948
+   "end": 432.32,
+   "prob": 0.948,
+   "clamped": true
   },
   {
    "text": "পরে",
-   "start": 433.34,
+   "start": 433.46,
    "end": 433.66,
-   "prob": 0.939
+   "prob": 0.939,
+   "moved": true
   },
   {
    "text": "শুন্ছিলাম,",
@@ -6328,9 +6447,10 @@
   },
   {
    "text": "জমিটাই",
-   "start": 437.84,
+   "start": 438.12,
    "end": 438.54,
-   "prob": 0.98
+   "prob": 0.98,
+   "moved": true
   },
   {
    "text": "ছিলো",
@@ -6359,9 +6479,10 @@
   },
   {
    "text": "তাকা",
-   "start": 440.2,
+   "start": 440.49,
    "end": 440.74,
-   "prob": 0.962
+   "prob": 0.962,
+   "moved": true
   },
   {
    "text": "ফেরদ",
@@ -6390,45 +6511,47 @@
   },
   {
    "text": "গ্রামের",
-   "start": 442.05,
-   "end": 442.05,
-   "prob": 0.981,
+   "start": 442.25,
+   "end": 442.33,
+   "prob": 0.98,
    "pass2": true,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "মারোষতা",
    "start": 442.63,
    "end": 443.01,
-   "prob": 0.786,
+   "prob": 0.792,
    "pass2": true
   },
   {
    "text": "র",
    "start": 443.01,
    "end": 443.09,
-   "prob": 0.621,
-   "pass2": true
-  },
-  {
-   "text": "'এ",
-   "start": 443.09,
-   "end": 443.11,
-   "prob": 0.354,
+   "prob": 0.63,
    "pass2": true
   },
   {
    "text": "ছা�",
    "start": 443.11,
    "end": 443.49,
-   "prob": 0.819,
+   "prob": 0.818,
+   "pass2": true
+  },
+  {
+   "text": "'এ",
+   "start": 443.69,
+   "end": 443.81,
+   "prob": 0.307,
    "pass2": true
   },
   {
    "text": "জলিলের",
-   "start": 444.85,
+   "start": 444.97,
    "end": 445.39,
-   "prob": 0.931
+   "prob": 0.931,
+   "moved": true
   },
   {
    "text": "দোকানে",
@@ -6499,9 +6622,10 @@
   },
   {
    "text": "লজ্যা",
-   "start": 450.05,
+   "start": 450.52,
    "end": 450.91,
-   "prob": 0.955
+   "prob": 0.955,
+   "moved": true
   },
   {
    "text": "ও",
@@ -6518,9 +6642,10 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 452.05,
+   "start": 452.43,
    "end": 452.67,
-   "prob": 0.745
+   "prob": 0.745,
+   "moved": true
   },
   {
    "text": "চাচা,",
@@ -6578,9 +6703,10 @@
   },
   {
    "text": "কিছ্ছু",
-   "start": 455.44,
+   "start": 455.56,
    "end": 455.88,
-   "prob": 0.909
+   "prob": 0.909,
+   "moved": true
   },
   {
    "text": "কোয়লেন",
@@ -6596,10 +6722,11 @@
   },
   {
    "text": "শুদু",
-   "start": 456.36,
-   "end": 456.36,
+   "start": 457.12,
+   "end": 457.2,
    "prob": 0.882,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "চায়ের",
@@ -6628,9 +6755,10 @@
   },
   {
    "text": "এক",
-   "start": 459.22,
+   "start": 460.03,
    "end": 460.16,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -6678,9 +6806,10 @@
   },
   {
    "text": "ঘারের",
-   "start": 462.28,
+   "start": 463.07,
    "end": 463.32,
-   "prob": 0.921
+   "prob": 0.921,
+   "moved": true
   },
   {
    "text": "মুদ্দে",
@@ -6714,9 +6843,10 @@
   },
   {
    "text": "দেযালের",
-   "start": 465.11,
+   "start": 465.23,
    "end": 465.65,
-   "prob": 0.977
+   "prob": 0.977,
+   "moved": true
   },
   {
    "text": "পাসে",
@@ -6745,9 +6875,10 @@
   },
   {
    "text": "চাচা",
-   "start": 467.29,
+   "start": 468.1,
    "end": 468.35,
-   "prob": 0.968
+   "prob": 0.968,
+   "moved": true
   },
   {
    "text": "উঠানে",
@@ -6764,9 +6895,10 @@
   },
   {
    "text": "আমারে",
-   "start": 469.69,
+   "start": 470.16,
    "end": 470.39,
-   "prob": 0.994
+   "prob": 0.994,
+   "moved": true
   },
   {
    "text": "দেখা",
@@ -6819,9 +6951,10 @@
   },
   {
    "text": "তোর",
-   "start": 474.09,
+   "start": 474.48,
    "end": 474.57,
-   "prob": 0.938
+   "prob": 0.938,
+   "moved": true
   },
   {
    "text": "মা",
@@ -6838,14 +6971,16 @@
   {
    "text": "সে�",
    "start": 475.27,
-   "end": 475.37,
-   "prob": 0.995
+   "end": 475.28,
+   "prob": 0.995,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 476.42,
+   "start": 476.54,
    "end": 476.76,
-   "prob": 0.986
+   "prob": 0.986,
+   "moved": true
   },
   {
    "text": "মাথা",
@@ -6862,15 +6997,17 @@
   {
    "text": "করলাম,",
    "start": 477.22,
-   "end": 477.6,
-   "prob": 0.927
+   "end": 477.57,
+   "prob": 0.927,
+   "clamped": true
   },
   {
    "text": "চাচা",
-   "start": 477.62,
-   "end": 477.62,
+   "start": 478.66,
+   "end": 478.74,
    "prob": 0.934,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "আর",
@@ -6898,10 +7035,11 @@
   },
   {
    "text": "কেছু",
-   "start": 479.96,
-   "end": 479.96,
+   "start": 480.98,
+   "end": 481.06,
    "prob": 0.945,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কোন",
@@ -6948,9 +7086,10 @@
   },
   {
    "text": "আমি",
-   "start": 485.57,
+   "start": 485.69,
    "end": 485.91,
-   "prob": 0.986
+   "prob": 0.986,
+   "moved": true
   },
   {
    "text": "চোমকাইয়া",
@@ -6961,14 +7100,16 @@
   {
    "text": "তাকাইলাম।",
    "start": 486.51,
-   "end": 487.11,
-   "prob": 0.954
+   "end": 486.94,
+   "prob": 0.954,
+   "clamped": true
   },
   {
    "text": "তিনি",
-   "start": 487.11,
+   "start": 488.1,
    "end": 488.25,
-   "prob": 0.988
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -7034,15 +7175,17 @@
   {
    "text": "দেকসি।",
    "start": 491.85,
-   "end": 492.29,
-   "prob": 0.927
+   "end": 492.27,
+   "prob": 0.927,
+   "clamped": true
   },
   {
    "text": "পার",
-   "start": 492.29,
-   "end": 492.29,
+   "start": 493.13,
+   "end": 493.21,
    "prob": 0.92,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -7107,9 +7250,10 @@
   },
   {
    "text": "হাতে",
-   "start": 497.15,
+   "start": 497.27,
    "end": 497.51,
-   "prob": 0.98
+   "prob": 0.98,
+   "moved": true
   },
   {
    "text": "যে",
@@ -7143,9 +7287,10 @@
   },
   {
    "text": "আমি",
-   "start": 498.91,
+   "start": 500.03,
    "end": 500.23,
-   "prob": 0.99
+   "prob": 0.99,
+   "moved": true
   },
   {
    "text": "চুপ,",
@@ -7168,10 +7313,11 @@
   },
   {
    "text": "কতো",
-   "start": 502.27,
-   "end": 502.29,
+   "start": 502.96,
+   "end": 503.03999999999996,
    "prob": 0.946,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "ঠাকা",
@@ -7200,21 +7346,23 @@
   },
   {
    "text": "আঠাজার",
-   "start": 505.82,
+   "start": 506.02,
    "end": 506.56,
-   "prob": 0.896,
-   "pass2": true
+   "prob": 0.892,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "আঠাজার,",
    "start": 506.56,
    "end": 506.56,
-   "prob": 0.962
+   "prob": 0.962,
+   "moved": true
   },
   {
    "text": "কি",
-   "start": 507.0,
-   "end": 507.98,
+   "start": 506.56,
+   "end": 506.65,
    "prob": 0.989
   },
   {
@@ -7231,8 +7379,8 @@
   },
   {
    "text": "মায়ের",
-   "start": 508.94,
-   "end": 510.22,
+   "start": 508.6,
+   "end": 508.69,
    "prob": 0.921
   },
   {
@@ -7249,10 +7397,11 @@
   },
   {
    "text": "তিনি",
-   "start": 511.04,
-   "end": 511.04,
+   "start": 512.35,
+   "end": 512.4300000000001,
    "prob": 0.97,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "আর",
@@ -7275,14 +7424,16 @@
   {
    "text": "না,",
    "start": 513.42,
-   "end": 513.6,
-   "prob": 0.925
+   "end": 513.58,
+   "prob": 0.925,
+   "clamped": true
   },
   {
    "text": "তারপোর",
-   "start": 514.04,
+   "start": 514.99,
    "end": 515.26,
-   "prob": 0.944
+   "prob": 0.944,
+   "moved": true
   },
   {
    "text": "উঠানে",
@@ -7310,9 +7461,10 @@
   },
   {
    "text": "আমার",
-   "start": 517.59,
+   "start": 517.71,
    "end": 518.03,
-   "prob": 0.994
+   "prob": 0.994,
+   "moved": true
   },
   {
    "text": "একটা",
@@ -7334,10 +7486,11 @@
   },
   {
    "text": "আমি",
-   "start": 519.09,
-   "end": 519.09,
+   "start": 520.34,
+   "end": 520.4200000000001,
    "prob": 0.993,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "আগে",
@@ -7372,8 +7525,8 @@
   },
   {
    "text": "তখন",
-   "start": 523.29,
-   "end": 524.73,
+   "start": 523.13,
+   "end": 523.23,
    "prob": 0.959
   },
   {
@@ -7396,8 +7549,8 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 525.93,
-   "end": 527.45,
+   "start": 525.59,
+   "end": 525.69,
    "prob": 0.827
   },
   {
@@ -7432,9 +7585,10 @@
   },
   {
    "text": "এক",
-   "start": 530.55,
+   "start": 530.67,
    "end": 530.81,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -7494,9 +7648,10 @@
   },
   {
    "text": "চাচা",
-   "start": 535.13,
+   "start": 535.7,
    "end": 535.89,
-   "prob": 0.951
+   "prob": 0.951,
+   "moved": true
   },
   {
    "text": "প্রথমে",
@@ -7544,14 +7699,16 @@
   {
    "text": "রাকসেন।",
    "start": 538.99,
-   "end": 539.47,
-   "prob": 0.929
+   "end": 539.44,
+   "prob": 0.929,
+   "clamped": true
   },
   {
    "text": "পরে",
-   "start": 540.5,
+   "start": 540.62,
    "end": 540.76,
-   "prob": 0.937
+   "prob": 0.937,
+   "moved": true
   },
   {
    "text": "বাবুরে",
@@ -7568,9 +7725,10 @@
   },
   {
    "text": "বাবু",
-   "start": 541.92,
+   "start": 542.85,
    "end": 543.08,
-   "prob": 0.973
+   "prob": 0.973,
+   "moved": true
   },
   {
    "text": "প্রুথমে",
@@ -7593,9 +7751,10 @@
   },
   {
    "text": "চাচার",
-   "start": 544.9,
+   "start": 545.54,
    "end": 545.84,
-   "prob": 0.975
+   "prob": 0.975,
+   "moved": true
   },
   {
    "text": "রাগ",
@@ -7631,9 +7790,10 @@
   },
   {
    "text": "পরে",
-   "start": 548.5,
+   "start": 549.35,
    "end": 549.5,
-   "prob": 0.994
+   "prob": 0.994,
+   "moved": true
   },
   {
    "text": "বাবু",
@@ -7650,14 +7810,16 @@
   {
    "text": "কান্তে",
    "start": 550.16,
-   "end": 551.08,
-   "prob": 0.992
+   "end": 550.99,
+   "prob": 0.992,
+   "clamped": true
   },
   {
    "text": "মায়ের",
-   "start": 551.63,
+   "start": 551.75,
    "end": 552.05,
-   "prob": 0.933
+   "prob": 0.933,
+   "moved": true
   },
   {
    "text": "অসুদ",
@@ -7686,9 +7848,10 @@
   },
   {
    "text": "চাচা",
-   "start": 554.17,
+   "start": 554.48,
    "end": 554.73,
-   "prob": 0.962
+   "prob": 0.962,
+   "moved": true
   },
   {
    "text": "তখন",
@@ -7717,13 +7880,14 @@
   },
   {
    "text": "তার",
-   "start": 556.31,
-   "end": 557.07,
-   "prob": 0.994
+   "start": 557.0,
+   "end": 557.08,
+   "prob": 0.994,
+   "moved": true
   },
   {
    "text": "মনে",
-   "start": 557.07,
+   "start": 557.08,
    "end": 557.33,
    "prob": 0.983
   },
@@ -7782,28 +7946,11 @@
    "prob": 0.956
   },
   {
-   "text": "প্রস্তে",
-   "start": 561.21,
-   "end": 561.33,
-   "prob": 0.711
-  },
-  {
-   "text": "প্রস্তে",
-   "start": 561.33,
-   "end": 561.45,
-   "prob": 0.844
-  },
-  {
-   "text": "প্রস্তে",
-   "start": 561.45,
-   "end": 561.45,
-   "prob": 0.957
-  },
-  {
    "text": "তিনি",
-   "start": 562.4,
+   "start": 562.52,
    "end": 562.64,
-   "prob": 0.985
+   "prob": 0.985,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -7845,18 +7992,20 @@
   {
    "text": "কোইসিলাম।",
    "start": 565.58,
-   "end": 566.24,
-   "prob": 0.935
+   "end": 566.11,
+   "prob": 0.935,
+   "clamped": true
   },
   {
    "text": "কোইসিলাম,",
-   "start": 566.24,
+   "start": 567.16,
    "end": 567.58,
-   "prob": 0.998
+   "prob": 0.998,
+   "moved": true
   },
   {
    "text": "চোরি",
-   "start": 567.64,
+   "start": 567.58,
    "end": 567.67,
    "prob": 0.899,
    "clamped": true
@@ -7882,15 +8031,17 @@
   {
    "text": "কস।",
    "start": 569.36,
-   "end": 569.74,
-   "prob": 0.904
+   "end": 569.72,
+   "prob": 0.904,
+   "clamped": true
   },
   {
    "text": "সেই",
-   "start": 569.74,
-   "end": 569.74,
+   "start": 570.92,
+   "end": 571.0,
    "prob": 0.907,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "রাইতে",
@@ -7930,28 +8081,11 @@
    "prob": 0.915
   },
   {
-   "text": "ক্যান্তে",
-   "start": 573.32,
-   "end": 573.42,
-   "prob": 0.698
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 573.42,
-   "end": 573.42,
-   "prob": 0.884
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 573.42,
-   "end": 573.42,
-   "prob": 0.954
-  },
-  {
    "text": "চাচা",
-   "start": 574.45,
+   "start": 574.57,
    "end": 574.79,
-   "prob": 0.868
+   "prob": 0.868,
+   "moved": true
   },
   {
    "text": "প্রথমে",
@@ -7998,9 +8132,10 @@
   },
   {
    "text": "কিন্তু",
-   "start": 578.41,
+   "start": 579.08,
    "end": 579.25,
-   "prob": 0.97
+   "prob": 0.97,
+   "moved": true
   },
   {
    "text": "রাত",
@@ -8028,8 +8163,8 @@
   },
   {
    "text": "বাবু",
-   "start": 580.67,
-   "end": 581.37,
+   "start": 580.13,
+   "end": 580.22,
    "prob": 0.935
   },
   {
@@ -8046,10 +8181,11 @@
   },
   {
    "text": "পার",
-   "start": 581.89,
-   "end": 581.92,
+   "start": 582.39,
+   "end": 582.47,
    "prob": 0.941,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -8060,14 +8196,16 @@
   {
    "text": "খুঝলেন।",
    "start": 582.73,
-   "end": 583.27,
-   "prob": 0.944
+   "end": 583.22,
+   "prob": 0.944,
+   "clamped": true
   },
   {
    "text": "বাজারে,",
-   "start": 583.91,
+   "start": 584.03,
    "end": 584.57,
-   "prob": 0.952
+   "prob": 0.952,
+   "moved": true
   },
   {
    "text": "আত্যোর",
@@ -8090,7 +8228,7 @@
   },
   {
    "text": "কোথাও",
-   "start": 586.89,
+   "start": 586.81,
    "end": 586.91,
    "prob": 0.91,
    "clamped": true
@@ -8110,9 +8248,10 @@
   },
   {
    "text": "এরপোর",
-   "start": 589.37,
+   "start": 589.78,
    "end": 590.05,
-   "prob": 0.929
+   "prob": 0.929,
+   "moved": true
   },
   {
    "text": "অনেক",
@@ -8134,7 +8273,7 @@
   },
   {
    "text": "বাবুর",
-   "start": 590.83,
+   "start": 590.77,
    "end": 590.85,
    "prob": 0.978,
    "clamped": true
@@ -8177,13 +8316,14 @@
   },
   {
    "text": "কেও",
-   "start": 595.07,
-   "end": 595.27,
-   "prob": 0.865
+   "start": 595.19,
+   "end": 595.2700000000001,
+   "prob": 0.865,
+   "moved": true
   },
   {
    "text": "বারিতে",
-   "start": 595.27,
+   "start": 595.2700000000001,
    "end": 595.61,
    "prob": 0.971
   },
@@ -8232,9 +8372,10 @@
   },
   {
    "text": "এক",
-   "start": 599.03,
+   "start": 599.51,
    "end": 599.63,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -8256,10 +8397,11 @@
   },
   {
    "text": "বিজানায়",
-   "start": 600.47,
-   "end": 600.47,
+   "start": 601.15,
+   "end": 601.23,
    "prob": 0.917,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "শুযা",
@@ -8275,9 +8417,10 @@
   },
   {
    "text": "মারা",
-   "start": 602.91,
+   "start": 603.02,
    "end": 603.25,
-   "prob": 0.968
+   "prob": 0.968,
+   "moved": true
   },
   {
    "text": "জা঵নের",
@@ -8329,9 +8472,10 @@
   },
   {
    "text": "পোলাটা",
-   "start": 606.23,
+   "start": 606.35,
    "end": 606.67,
-   "prob": 0.901
+   "prob": 0.901,
+   "moved": true
   },
   {
    "text": "কি",
@@ -8378,8 +8522,8 @@
   },
   {
    "text": "খবোর",
-   "start": 609.65,
-   "end": 610.17,
+   "start": 609.35,
+   "end": 609.44,
    "prob": 0.838
   },
   {
@@ -8391,9 +8535,10 @@
   },
   {
    "text": "এটা",
-   "start": 611.03,
+   "start": 611.25,
    "end": 611.45,
-   "prob": 0.995
+   "prob": 0.995,
+   "moved": true
   },
   {
    "text": "উছিল",
@@ -8416,9 +8561,10 @@
   },
   {
    "text": "বুমারা",
-   "start": 612.53,
+   "start": 612.95,
    "end": 613.47,
-   "prob": 0.879
+   "prob": 0.879,
+   "moved": true
   },
   {
    "text": "জাওনের",
@@ -8458,9 +8604,10 @@
   },
   {
    "text": "আমি",
-   "start": 616.77,
+   "start": 616.89,
    "end": 617.03,
-   "prob": 0.985
+   "prob": 0.985,
+   "moved": true
   },
   {
    "text": "চিকাইলাম,",
@@ -8501,9 +8648,10 @@
   },
   {
    "text": "তেনি",
-   "start": 619.51,
+   "start": 620.02,
    "end": 620.15,
-   "prob": 0.96
+   "prob": 0.96,
+   "moved": true
   },
   {
    "text": "মাথা",
@@ -8519,10 +8667,11 @@
   },
   {
    "text": "তারপর",
-   "start": 620.89,
-   "end": 620.89,
+   "start": 621.43,
+   "end": 621.51,
    "prob": 0.922,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -8582,52 +8731,63 @@
   },
   {
    "text": "দুর",
-   "start": 625.82,
+   "start": 626.02,
    "end": 626.28,
-   "prob": 0.963,
+   "prob": 0.962,
+   "pass2": true,
+   "moved": true
+  },
+  {
+   "text": "থেই",
+   "start": 626.28,
+   "end": 626.48,
+   "prob": 0.903,
    "pass2": true
   },
   {
-   "text": "থেইকা,",
-   "start": 626.28,
-   "end": 626.6,
-   "prob": 0.891,
+   "text": "কা,",
+   "start": 626.48,
+   "end": 626.62,
+   "prob": 0.852,
    "pass2": true
   },
   {
    "text": "ডাক্তো",
-   "start": 626.62,
-   "end": 626.64,
-   "prob": 0.887,
+   "start": 627.23,
+   "end": 627.3100000000001,
+   "prob": 0.882,
    "pass2": true,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "গিয়া",
    "start": 627.64,
    "end": 627.88,
-   "prob": 0.894,
+   "prob": 0.897,
    "pass2": true
   },
   {
    "text": "ধারি",
    "start": 627.88,
    "end": 628.26,
-   "prob": 0.669,
+   "prob": 0.668,
    "pass2": true
   },
   {
    "text": "মা",
    "start": 628.26,
-   "end": 628.86,
-   "prob": 0.835,
-   "pass2": true
+   "end": 628.69,
+   "prob": 0.849,
+   "pass2": true,
+   "clamped": true
   },
   {
    "text": "কেন",
-   "start": 629.39,
+   "start": 629.51,
    "end": 629.61,
-   "prob": 0.947
+   "prob": 0.947,
+   "moved": true
   },
   {
    "text": "ঠাকেন",
@@ -8643,13 +8803,14 @@
   },
   {
    "text": "তিনি",
-   "start": 630.31,
-   "end": 630.91,
-   "prob": 0.988
+   "start": 630.83,
+   "end": 630.9100000000001,
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "আমার",
-   "start": 630.91,
+   "start": 630.9100000000001,
    "end": 631.21,
    "prob": 0.992
   },
@@ -8668,9 +8829,10 @@
   },
   {
    "text": "যোদি",
-   "start": 632.33,
+   "start": 632.58,
    "end": 632.83,
-   "prob": 0.871
+   "prob": 0.871,
+   "moved": true
   },
   {
    "text": "ছিনে",
@@ -8710,8 +8872,8 @@
   },
   {
    "text": "এটুকু",
-   "start": 635.49,
-   "end": 636.09,
+   "start": 635.01,
+   "end": 635.09,
    "prob": 0.837
   },
   {
@@ -8741,9 +8903,10 @@
   },
   {
    "text": "অনেক",
-   "start": 637.85,
+   "start": 638.18,
    "end": 638.49,
-   "prob": 0.963
+   "prob": 0.963,
+   "moved": true
   },
   {
    "text": "খুন",
@@ -8765,8 +8928,8 @@
   },
   {
    "text": "তোরে",
-   "start": 639.89,
-   "end": 640.17,
+   "start": 639.25,
+   "end": 639.39,
    "prob": 0.971
   },
   {
@@ -8801,7 +8964,7 @@
   },
   {
    "text": "তুই",
-   "start": 641.81,
+   "start": 641.73,
    "end": 641.83,
    "prob": 0.967,
    "clamped": true
@@ -8820,8 +8983,8 @@
   },
   {
    "text": "ওই",
-   "start": 643.73,
-   "end": 644.15,
+   "start": 643.29,
+   "end": 643.39,
    "prob": 0.942
   },
   {
@@ -8856,10 +9019,11 @@
   },
   {
    "text": "কিন্তু",
-   "start": 646.65,
-   "end": 646.65,
+   "start": 647.29,
+   "end": 647.37,
    "prob": 0.965,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "তোরে",
@@ -8983,9 +9147,10 @@
   },
   {
    "text": "আমি",
-   "start": 654.25,
+   "start": 654.37,
    "end": 654.47,
-   "prob": 0.976
+   "prob": 0.976,
+   "moved": true
   },
   {
    "text": "মাধা",
@@ -9008,14 +9173,16 @@
   {
    "text": "রয়লাম।",
    "start": 655.61,
-   "end": 656.07,
-   "prob": 0.842
+   "end": 655.89,
+   "prob": 0.842,
+   "clamped": true
   },
   {
    "text": "তিনি",
-   "start": 656.07,
+   "start": 656.84,
    "end": 657.03,
-   "prob": 0.974
+   "prob": 0.974,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -9080,10 +9247,11 @@
   },
   {
    "text": "তোর",
-   "start": 660.57,
-   "end": 660.58,
+   "start": 661.24,
+   "end": 661.32,
    "prob": 0.961,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "বেলায়",
@@ -9124,20 +9292,22 @@
   {
    "text": "প্রমান্তে",
    "start": 663.09,
-   "end": 663.09,
+   "end": 663.1700000000001,
    "prob": 0.686
   },
   {
    "text": "প্রমান্তে",
-   "start": 663.09,
-   "end": 663.31,
-   "prob": 0.875
+   "start": 663.1700000000001,
+   "end": 663.21,
+   "prob": 0.875,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 664.02,
+   "start": 664.14,
    "end": 664.38,
-   "prob": 0.982
+   "prob": 0.982,
+   "moved": true
   },
   {
    "text": "সেদিন",
@@ -9172,14 +9342,16 @@
   {
    "text": "বসাছিলাম।",
    "start": 666.02,
-   "end": 666.86,
-   "prob": 0.897
+   "end": 666.62,
+   "prob": 0.897,
+   "clamped": true
   },
   {
    "text": "কুদ্দুস",
-   "start": 666.86,
+   "start": 667.29,
    "end": 667.68,
-   "prob": 0.886
+   "prob": 0.886,
+   "moved": true
   },
   {
    "text": "চাচা",
@@ -9214,15 +9386,17 @@
   {
    "text": "নাই।",
    "start": 669.0,
-   "end": 669.3,
-   "prob": 0.977
+   "end": 669.26,
+   "prob": 0.977,
+   "clamped": true
   },
   {
    "text": "ছুদু",
-   "start": 669.3,
-   "end": 669.3,
+   "start": 669.93,
+   "end": 670.01,
    "prob": 0.899,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কোইসিলেন,",
@@ -9257,9 +9431,10 @@
   },
   {
    "text": "আর",
-   "start": 672.6,
+   "start": 672.67,
    "end": 672.78,
-   "prob": 0.991
+   "prob": 0.991,
+   "moved": true
   },
   {
    "text": "যে�",
@@ -9323,8 +9498,8 @@
   },
   {
    "text": "আমি",
-   "start": 677.24,
-   "end": 677.54,
+   "start": 676.48,
+   "end": 676.68,
    "prob": 0.986
   },
   {
@@ -9359,10 +9534,11 @@
   },
   {
    "text": "একটা",
-   "start": 679.2,
-   "end": 679.22,
+   "start": 679.79,
+   "end": 679.87,
    "prob": 0.985,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "঵োরক্ষপে",
@@ -9384,10 +9560,11 @@
   },
   {
    "text": "রাতে",
-   "start": 681.18,
-   "end": 681.19,
+   "start": 681.82,
+   "end": 681.9000000000001,
    "prob": 0.993,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "পডাশনা",
@@ -9403,9 +9580,10 @@
   },
   {
    "text": "বছোর",
-   "start": 683.54,
+   "start": 683.86,
    "end": 684.24,
-   "prob": 0.964
+   "prob": 0.964,
+   "moved": true
   },
   {
    "text": "কয়ক",
@@ -9439,9 +9617,10 @@
   },
   {
    "text": "মাজে",
-   "start": 687.19,
+   "start": 687.31,
    "end": 687.55,
-   "prob": 0.919
+   "prob": 0.919,
+   "moved": true
   },
   {
    "text": "মধে",
@@ -9463,10 +9642,11 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 688.55,
-   "end": 688.55,
+   "start": 689.09,
+   "end": 689.1700000000001,
    "prob": 0.87,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "চাচার",
@@ -9500,9 +9680,10 @@
   },
   {
    "text": "এক",
-   "start": 691.29,
+   "start": 691.37,
    "end": 691.55,
-   "prob": 0.981
+   "prob": 0.981,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -9548,9 +9729,10 @@
   },
   {
    "text": "তিনি",
-   "start": 693.13,
+   "start": 693.91,
    "end": 694.13,
-   "prob": 0.961
+   "prob": 0.961,
+   "moved": true
   },
   {
    "text": "নিলেন",
@@ -9566,10 +9748,11 @@
   },
   {
    "text": "কোইলেন,",
-   "start": 694.67,
-   "end": 694.68,
+   "start": 695.29,
+   "end": 695.37,
    "prob": 0.923,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "আ",
@@ -9580,51 +9763,53 @@
   },
   {
    "text": "আমার",
-   "start": 695.86,
+   "start": 696.06,
    "end": 696.32,
    "prob": 0.99,
-   "pass2": true
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "দেনা",
    "start": 696.32,
-   "end": 696.66,
+   "end": 696.64,
    "prob": 0.995,
    "pass2": true
   },
   {
    "text": "তুই",
-   "start": 696.66,
+   "start": 696.64,
    "end": 696.88,
-   "prob": 0.975,
+   "prob": 0.974,
    "pass2": true
   },
   {
    "text": "শোধ",
    "start": 696.88,
    "end": 697.14,
-   "prob": 0.845,
+   "prob": 0.842,
    "pass2": true
   },
   {
    "text": "করবি",
    "start": 697.14,
    "end": 697.38,
-   "prob": 0.944,
+   "prob": 0.942,
    "pass2": true
   },
   {
    "text": "খ্যাম",
    "start": 697.38,
    "end": 697.62,
-   "prob": 0.773,
+   "prob": 0.77,
    "pass2": true
   },
   {
    "text": "আমি",
-   "start": 698.62,
+   "start": 698.74,
    "end": 698.84,
-   "prob": 0.983
+   "prob": 0.983,
+   "moved": true
   },
   {
    "text": "বললাম,",
@@ -9640,7 +9825,7 @@
   },
   {
    "text": "আপনার",
-   "start": 699.76,
+   "start": 699.64,
    "end": 699.76,
    "prob": 0.974,
    "clamped": true
@@ -9684,9 +9869,10 @@
   },
   {
    "text": "তিনি",
-   "start": 702.62,
+   "start": 703.06,
    "end": 703.2,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "বললেন,",
@@ -9696,7 +9882,7 @@
   },
   {
    "text": "জোমি",
-   "start": 703.6,
+   "start": 703.52,
    "end": 703.62,
    "prob": 0.985,
    "clamped": true
@@ -9709,8 +9895,8 @@
   },
   {
    "text": "আবার",
-   "start": 705.14,
-   "end": 705.7,
+   "start": 704.8,
+   "end": 704.92,
    "prob": 0.981
   },
   {
@@ -9727,9 +9913,10 @@
   },
   {
    "text": "তোর",
-   "start": 706.64,
+   "start": 706.78,
    "end": 707.02,
-   "prob": 0.938
+   "prob": 0.938,
+   "moved": true
   },
   {
    "text": "জিবন্টা",
@@ -9757,9 +9944,10 @@
   },
   {
    "text": "তারপোর",
-   "start": 708.85,
+   "start": 708.97,
    "end": 709.35,
-   "prob": 0.886
+   "prob": 0.886,
+   "moved": true
   },
   {
    "text": "আর",
@@ -9794,14 +9982,16 @@
   {
    "text": "নাই।",
    "start": 710.39,
-   "end": 710.71,
-   "prob": 0.929
+   "end": 710.64,
+   "prob": 0.929,
+   "clamped": true
   },
   {
    "text": "বয়েশ",
-   "start": 711.39,
+   "start": 711.55,
    "end": 711.91,
-   "prob": 0.897
+   "prob": 0.897,
+   "moved": true
   },
   {
    "text": "বারার",
@@ -9854,14 +10044,16 @@
   {
    "text": "গালো।",
    "start": 714.25,
-   "end": 714.59,
-   "prob": 0.961
+   "end": 714.54,
+   "prob": 0.961,
+   "clamped": true
   },
   {
    "text": "চায়ের",
-   "start": 714.59,
+   "start": 715.22,
    "end": 715.49,
-   "prob": 0.928
+   "prob": 0.928,
+   "moved": true
   },
   {
    "text": "দুকানে",
@@ -9895,10 +10087,11 @@
   },
   {
    "text": "তবে",
-   "start": 716.87,
-   "end": 716.89,
+   "start": 717.57,
+   "end": 717.6500000000001,
    "prob": 0.907,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "ইদের",
@@ -9938,9 +10131,10 @@
   },
   {
    "text": "এক",
-   "start": 720.18,
+   "start": 720.3,
    "end": 720.46,
-   "prob": 0.987
+   "prob": 0.987,
+   "moved": true
   },
   {
    "text": "দিন",
@@ -10022,9 +10216,10 @@
   },
   {
    "text": "শাটটার",
-   "start": 724.56,
+   "start": 725.13,
    "end": 725.52,
-   "prob": 0.954
+   "prob": 0.954,
+   "moved": true
   },
   {
    "text": "একটা",
@@ -10041,14 +10236,16 @@
   {
    "text": "ছেরা।",
    "start": 726.12,
-   "end": 726.56,
-   "prob": 0.936
+   "end": 726.52,
+   "prob": 0.936,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 727.1,
+   "start": 727.22,
    "end": 727.36,
-   "prob": 0.984
+   "prob": 0.984,
+   "moved": true
   },
   {
    "text": "জিগাইলাম,",
@@ -10065,7 +10262,7 @@
   },
   {
    "text": "এটা",
-   "start": 728.52,
+   "start": 728.43,
    "end": 728.55,
    "prob": 0.989,
    "clamped": true
@@ -10084,8 +10281,8 @@
   },
   {
    "text": "তিনি",
-   "start": 730.08,
-   "end": 730.7,
+   "start": 729.86,
+   "end": 729.95,
    "prob": 0.989
   },
   {
@@ -10103,15 +10300,16 @@
   },
   {
    "text": "হা",
-   "start": 731.33,
+   "start": 731.53,
    "end": 731.79,
-   "prob": 0.87,
-   "pass2": true
+   "prob": 0.868,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "আমি",
-   "start": 732.22,
-   "end": 732.84,
+   "start": 731.79,
+   "end": 731.88,
    "prob": 0.999
   },
   {
@@ -10153,8 +10351,8 @@
   },
   {
    "text": "তিনি",
-   "start": 735.16,
-   "end": 735.78,
+   "start": 734.9,
+   "end": 734.98,
    "prob": 0.998
   },
   {
@@ -10190,9 +10388,10 @@
   },
   {
    "text": "আমি",
-   "start": 738.38,
+   "start": 738.5,
    "end": 738.66,
-   "prob": 0.986
+   "prob": 0.986,
+   "moved": true
   },
   {
    "text": "আর",
@@ -10221,43 +10420,37 @@
   },
   {
    "text": "কিছু",
-   "start": 740.16,
+   "start": 740.36,
    "end": 740.58,
-   "prob": 0.979,
-   "pass2": true
+   "prob": 0.978,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "দির",
    "start": 740.58,
    "end": 740.68,
-   "prob": 0.831,
+   "prob": 0.83,
    "pass2": true
   },
   {
-   "text": "পরশুন",
+   "text": "পরশুন্লাম",
    "start": 740.68,
-   "end": 741.08,
-   "prob": 0.808,
+   "end": 741.24,
+   "prob": 0.849,
    "pass2": true
   },
   {
-   "text": "লাম",
-   "start": 741.08,
-   "end": 741.26,
-   "prob": 0.908,
-   "pass2": true
-  },
-  {
-   "text": "গুরূদু�",
-   "start": 741.26,
-   "end": 741.78,
-   "prob": 0.639,
+   "text": "গুরোস",
+   "start": 741.24,
+   "end": 741.76,
+   "prob": 0.674,
    "pass2": true
   },
   {
    "text": "আমি",
-   "start": 749.32,
-   "end": 749.56,
+   "start": 748.5000000000001,
+   "end": 748.74,
    "prob": 0.99
   },
   {
@@ -10288,10 +10481,11 @@
   },
   {
    "text": "তিনি",
-   "start": 752.02,
-   "end": 752.02,
+   "start": 752.71,
+   "end": 752.7900000000001,
    "prob": 0.991,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -10308,23 +10502,25 @@
   },
   {
    "text": "দেখাই",
-   "start": 753.56,
+   "start": 753.76,
    "end": 754.1,
-   "prob": 0.926,
-   "pass2": true
+   "prob": 0.927,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "সি",
    "start": 754.1,
-   "end": 754.24,
-   "prob": 0.839,
+   "end": 754.26,
+   "prob": 0.82,
    "pass2": true
   },
   {
    "text": "ওশুত",
-   "start": 754.78,
+   "start": 754.99,
    "end": 755.26,
-   "prob": 0.85
+   "prob": 0.85,
+   "moved": true
   },
   {
    "text": "খাইতেসেন?",
@@ -10334,16 +10530,17 @@
   },
   {
    "text": "হো,",
-   "start": 756.18,
-   "end": 756.82,
+   "start": 755.74,
+   "end": 755.84,
    "prob": 0.914
   },
   {
    "text": "হা",
-   "start": 756.82,
+   "start": 756.58,
    "end": 756.9,
-   "prob": 0.889,
-   "pass2": true
+   "prob": 0.894,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "এক্টু",
@@ -10365,9 +10562,10 @@
   },
   {
    "text": "তোর",
-   "start": 759.22,
+   "start": 759.34,
    "end": 759.5,
-   "prob": 0.961
+   "prob": 0.961,
+   "moved": true
   },
   {
    "text": "স্কুলে",
@@ -10395,8 +10593,8 @@
   },
   {
    "text": "আমি",
-   "start": 761.4,
-   "end": 761.94,
+   "start": 760.94,
+   "end": 761.09,
    "prob": 0.996
   },
   {
@@ -10414,15 +10612,16 @@
   },
   {
    "text": "আসে",
-   "start": 762.59,
+   "start": 762.79,
    "end": 762.99,
-   "prob": 0.93,
-   "pass2": true
+   "prob": 0.936,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "পোরিক্খার",
-   "start": 763.32,
-   "end": 764.4,
+   "start": 762.99,
+   "end": 763.11,
    "prob": 0.896
   },
   {
@@ -10469,9 +10668,10 @@
   },
   {
    "text": "আসে",
-   "start": 766.88,
+   "start": 767.21,
    "end": 767.42,
-   "prob": 0.994
+   "prob": 0.994,
+   "moved": true
   },
   {
    "text": "চাচা।",
@@ -10481,9 +10681,10 @@
   },
   {
    "text": "তিনি",
-   "start": 768.39,
+   "start": 768.51,
    "end": 768.61,
-   "prob": 0.963
+   "prob": 0.963,
+   "moved": true
   },
   {
    "text": "একটু",
@@ -10512,9 +10713,10 @@
   },
   {
    "text": "তারপর",
-   "start": 770.29,
+   "start": 770.87,
    "end": 771.07,
-   "prob": 0.949
+   "prob": 0.949,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -10550,14 +10752,16 @@
   {
    "text": "জামো।",
    "start": 773.03,
-   "end": 773.65,
-   "prob": 0.961
+   "end": 773.4,
+   "prob": 0.961,
+   "clamped": true
   },
   {
    "text": "আমে",
-   "start": 773.65,
+   "start": 774.25,
    "end": 774.43,
-   "prob": 0.988
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "কোইলাম,",
@@ -10586,14 +10790,16 @@
   {
    "text": "জাইয়েন।",
    "start": 775.97,
-   "end": 776.47,
-   "prob": 0.952
+   "end": 776.38,
+   "prob": 0.952,
+   "clamped": true
   },
   {
    "text": "তিনি",
-   "start": 776.47,
+   "start": 777.28,
    "end": 777.43,
-   "prob": 0.998
+   "prob": 0.998,
+   "moved": true
   },
   {
    "text": "যার",
@@ -10627,9 +10833,10 @@
   },
   {
    "text": "এর",
-   "start": 779.13,
+   "start": 779.25,
    "end": 779.39,
-   "prob": 0.984
+   "prob": 0.984,
+   "moved": true
   },
   {
    "text": "কয়ক",
@@ -10676,9 +10883,10 @@
   },
   {
    "text": "জানা",
-   "start": 782.41,
+   "start": 782.49,
    "end": 782.83,
-   "prob": 0.966
+   "prob": 0.966,
+   "moved": true
   },
   {
    "text": "জায়",
@@ -10719,9 +10927,10 @@
   },
   {
    "text": "কবোর",
-   "start": 784.83,
+   "start": 785.0,
    "end": 785.25,
-   "prob": 0.871
+   "prob": 0.871,
+   "moved": true
   },
   {
    "text": "দিয়া",
@@ -10756,9 +10965,10 @@
   },
   {
    "text": "জলিলে",
-   "start": 787.17,
+   "start": 787.29,
    "end": 787.75,
-   "prob": 0.898
+   "prob": 0.898,
+   "moved": true
   },
   {
    "text": "দোকানে",
@@ -10822,9 +11032,10 @@
   },
   {
    "text": "এক",
-   "start": 791.45,
+   "start": 791.57,
    "end": 791.71,
-   "prob": 0.958
+   "prob": 0.958,
+   "moved": true
   },
   {
    "text": "জন",
@@ -10840,7 +11051,7 @@
   },
   {
    "text": "পোলাটা",
-   "start": 792.27,
+   "start": 792.18,
    "end": 792.3,
    "prob": 0.939,
    "clamped": true
@@ -10890,9 +11101,10 @@
   },
   {
    "text": "আমি",
-   "start": 796.61,
+   "start": 796.95,
    "end": 797.23,
-   "prob": 0.995
+   "prob": 0.995,
+   "moved": true
   },
   {
    "text": "সে",
@@ -10933,9 +11145,10 @@
   },
   {
    "text": "কোইলাম,",
-   "start": 799.09,
+   "start": 799.42,
    "end": 799.83,
-   "prob": 0.985
+   "prob": 0.985,
+   "moved": true
   },
   {
    "text": "কুদ্দুস",
@@ -10959,12 +11172,12 @@
   {
    "text": "কোনু",
    "start": 801.27,
-   "end": 801.29,
+   "end": 801.35,
    "prob": 0.829
   },
   {
    "text": "পুলা",
-   "start": 801.29,
+   "start": 801.35,
    "end": 801.63,
    "prob": 0.902
   },
@@ -10977,14 +11190,16 @@
   {
    "text": "থাগেনা।",
    "start": 801.95,
-   "end": 802.35,
-   "prob": 0.925
+   "end": 802.33,
+   "prob": 0.925,
+   "clamped": true
   },
   {
    "text": "সবাই",
-   "start": 802.98,
+   "start": 803.1,
    "end": 803.5,
-   "prob": 0.919
+   "prob": 0.919,
+   "moved": true
   },
   {
    "text": "আমার",
@@ -11007,9 +11222,10 @@
   },
   {
    "text": "আমি",
-   "start": 804.72,
+   "start": 805.03,
    "end": 805.18,
-   "prob": 0.993
+   "prob": 0.993,
+   "moved": true
   },
   {
    "text": "কোইলাম,",
@@ -11044,10 +11260,11 @@
   },
   {
    "text": "নাম",
-   "start": 807.48,
-   "end": 807.48,
+   "start": 808.14,
+   "end": 808.22,
    "prob": 0.995,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "বাবু।",
@@ -11058,9 +11275,10 @@
   },
   {
    "text": "ছোটো",
-   "start": 809.34,
+   "start": 809.91,
    "end": 810.1,
-   "prob": 0.931
+   "prob": 0.931,
+   "moved": true
   },
   {
    "text": "বেলায়",
@@ -11101,20 +11319,23 @@
   {
    "text": "নিসিলো।",
    "start": 812.24,
-   "end": 812.7,
-   "prob": 0.955
+   "end": 812.69,
+   "prob": 0.955,
+   "clamped": true
   },
   {
    "text": "প",
-   "start": 812.78,
-   "end": 812.78,
-   "prob": 0.975
+   "start": 813.57,
+   "end": 813.6500000000001,
+   "prob": 0.975,
+   "moved": true
   },
   {
    "text": "কুদ্দুস",
-   "start": 813.45,
+   "start": 813.6500000000001,
    "end": 813.95,
-   "prob": 0.801
+   "prob": 0.801,
+   "moved": true
   },
   {
    "text": "চাচা",
@@ -11137,14 +11358,16 @@
   {
    "text": "নাই।",
    "start": 814.85,
-   "end": 815.13,
-   "prob": 0.891
+   "end": 815.06,
+   "prob": 0.891,
+   "clamped": true
   },
   {
    "text": "সবার",
-   "start": 815.13,
+   "start": 815.92,
    "end": 816.25,
-   "prob": 0.938
+   "prob": 0.938,
+   "moved": true
   },
   {
    "text": "সামনে",
@@ -11179,9 +11402,10 @@
   },
   {
    "text": "সেই",
-   "start": 818.61,
+   "start": 819.22,
    "end": 819.39,
-   "prob": 0.956
+   "prob": 0.956,
+   "moved": true
   },
   {
    "text": "পোলাহা",
@@ -11216,14 +11440,16 @@
   {
    "text": "সিলো।",
    "start": 820.97,
-   "end": 821.41,
-   "prob": 0.977
+   "end": 821.34,
+   "prob": 0.977,
+   "clamped": true
   },
   {
    "text": "আর",
-   "start": 821.41,
+   "start": 822.2,
    "end": 822.39,
-   "prob": 0.988
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "কোনো",
@@ -11257,9 +11483,10 @@
   },
   {
    "text": "জলিল",
-   "start": 824.79,
+   "start": 824.91,
    "end": 825.21,
-   "prob": 0.946
+   "prob": 0.946,
+   "moved": true
   },
   {
    "text": "মিযা",
@@ -11307,14 +11534,16 @@
   {
    "text": "নে।",
    "start": 827.37,
-   "end": 827.65,
-   "prob": 0.867
+   "end": 827.59,
+   "prob": 0.867,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 827.65,
+   "start": 828.64,
    "end": 828.75,
-   "prob": 0.99
+   "prob": 0.99,
+   "moved": true
   },
   {
    "text": "অনেক",
@@ -11343,14 +11572,16 @@
   {
    "text": "রহিলাম।",
    "start": 829.91,
-   "end": 830.39,
-   "prob": 0.859
+   "end": 830.26,
+   "prob": 0.859,
+   "clamped": true
   },
   {
    "text": "তারপর",
-   "start": 830.39,
+   "start": 831.06,
    "end": 831.39,
-   "prob": 0.92
+   "prob": 0.92,
+   "moved": true
   },
   {
    "text": "কোইলাম,",
@@ -11408,28 +11639,11 @@
    "prob": 0.944
   },
   {
-   "text": "ক্যান্তে",
-   "start": 835.33,
-   "end": 835.49,
-   "prob": 0.692
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 835.49,
-   "end": 835.49,
-   "prob": 0.887
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 835.49,
-   "end": 835.49,
-   "prob": 0.966
-  },
-  {
    "text": "দোকানের",
-   "start": 836.35,
+   "start": 836.47,
    "end": 836.93,
-   "prob": 0.974
+   "prob": 0.974,
+   "moved": true
   },
   {
    "text": "ভিদোরে",
@@ -11470,9 +11684,10 @@
   },
   {
    "text": "আমি",
-   "start": 839.27,
+   "start": 839.56,
    "end": 839.79,
-   "prob": 0.991
+   "prob": 0.991,
+   "moved": true
   },
   {
    "text": "কোইলাম,",
@@ -11525,9 +11740,10 @@
   },
   {
    "text": "মায়ের",
-   "start": 843.49,
+   "start": 844.22,
    "end": 844.59,
-   "prob": 0.957
+   "prob": 0.957,
+   "moved": true
   },
   {
    "text": "চিকিচ্ছার",
@@ -11543,9 +11759,10 @@
   },
   {
    "text": "কুদ্দুস",
-   "start": 846.07,
+   "start": 846.19,
    "end": 846.53,
-   "prob": 0.895
+   "prob": 0.895,
+   "moved": true
   },
   {
    "text": "চাচা",
@@ -11556,14 +11773,16 @@
   {
    "text": "জান্তেন,",
    "start": 846.71,
-   "end": 847.19,
-   "prob": 0.98
+   "end": 847.16,
+   "prob": 0.98,
+   "clamped": true
   },
   {
    "text": "তোবু",
-   "start": 847.21,
+   "start": 847.98,
    "end": 848.21,
-   "prob": 0.894
+   "prob": 0.894,
+   "moved": true
   },
   {
    "text": "নিজের",
@@ -11580,14 +11799,16 @@
   {
    "text": "নিসিলেন,",
    "start": 849.11,
-   "end": 849.63,
-   "prob": 0.973
+   "end": 849.6,
+   "prob": 0.973,
+   "clamped": true
   },
   {
    "text": "নিজের",
-   "start": 849.69,
+   "start": 850.09,
    "end": 850.55,
-   "prob": 0.998
+   "prob": 0.998,
+   "moved": true
   },
   {
    "text": "শেষ",
@@ -11670,9 +11891,10 @@
   },
   {
    "text": "কাপটা",
-   "start": 857.95,
+   "start": 858.07,
    "end": 858.35,
-   "prob": 0.926
+   "prob": 0.926,
+   "moved": true
   },
   {
    "text": "নামায়",
@@ -11689,9 +11911,10 @@
   },
   {
    "text": "কেয়",
-   "start": 859.51,
+   "start": 860.15,
    "end": 860.25,
-   "prob": 0.891
+   "prob": 0.891,
+   "moved": true
   },
   {
    "text": "আমারে",
@@ -11745,9 +11968,10 @@
   },
   {
    "text": "সোধু",
-   "start": 863.71,
+   "start": 864.01,
    "end": 864.21,
-   "prob": 0.818
+   "prob": 0.818,
+   "moved": true
   },
   {
    "text": "হেড",
@@ -11763,7 +11987,7 @@
   },
   {
    "text": "জিনি",
-   "start": 864.77,
+   "start": 864.66,
    "end": 864.78,
    "prob": 0.976,
    "clamped": true
@@ -11795,14 +12019,16 @@
   {
    "text": "বস",
    "start": 866.71,
-   "end": 867.47,
-   "prob": 0.896
+   "end": 867.37,
+   "prob": 0.896,
+   "clamped": true
   },
   {
    "text": "মাথা",
-   "start": 867.95,
+   "start": 868.07,
    "end": 868.37,
-   "prob": 0.954
+   "prob": 0.954,
+   "moved": true
   },
   {
    "text": "নিচু",
@@ -11819,14 +12045,16 @@
   {
    "text": "রহিলেন।",
    "start": 869.05,
-   "end": 869.69,
-   "prob": 0.753
+   "end": 869.47,
+   "prob": 0.753,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 869.69,
+   "start": 870.56,
    "end": 870.71,
-   "prob": 0.986
+   "prob": 0.986,
+   "moved": true
   },
   {
    "text": "জানি",
@@ -11886,35 +12114,38 @@
   {
    "text": "কিনা।",
    "start": 873.71,
-   "end": 874.23,
-   "prob": 0.966
+   "end": 874.08,
+   "prob": 0.966,
+   "clamped": true
   },
   {
    "text": "তোবে",
-   "start": 874.27,
+   "start": 874.47,
    "end": 874.83,
-   "prob": 0.931,
-   "pass2": true
+   "prob": 0.917,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "আমার",
    "start": 874.83,
    "end": 875.35,
-   "prob": 0.976,
+   "prob": 0.973,
    "pass2": true
   },
   {
-   "text": "নিজ্রীরভুকৃর",
+   "text": "নিজ্রীরভুকৃ",
    "start": 875.35,
-   "end": 876.11,
-   "prob": 0.769,
+   "end": 876.05,
+   "prob": 0.759,
    "pass2": true
   },
   {
    "text": "বাজার",
-   "start": 882.55,
+   "start": 882.67,
    "end": 883.03,
-   "prob": 0.928
+   "prob": 0.928,
+   "moved": true
   },
   {
    "text": "থেকা",
@@ -11948,10 +12179,11 @@
   },
   {
    "text": "ঘারে",
-   "start": 884.55,
-   "end": 884.55,
+   "start": 885.15,
+   "end": 885.23,
    "prob": 0.959,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "দর্জক",
@@ -11973,9 +12205,10 @@
   },
   {
    "text": "হালিমা",
-   "start": 886.87,
+   "start": 886.94,
    "end": 887.29,
-   "prob": 0.947
+   "prob": 0.947,
+   "moved": true
   },
   {
    "text": "খালা",
@@ -12004,73 +12237,77 @@
   },
   {
    "text": "আমি",
-   "start": 889.11,
+   "start": 889.31,
    "end": 889.45,
    "prob": 0.983,
-   "pass2": true
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "জিগাইলাব,",
    "start": 889.45,
    "end": 889.91,
-   "prob": 0.872,
+   "prob": 0.87,
    "pass2": true
   },
   {
    "text": "চা",
-   "start": 889.99,
-   "end": 889.99,
-   "prob": 0.963,
+   "start": 890.56,
+   "end": 890.64,
+   "prob": 0.967,
    "pass2": true,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "-চ্যা",
    "start": 890.67,
    "end": 890.83,
-   "prob": 0.713,
+   "prob": 0.708,
    "pass2": true
   },
   {
    "text": "যেনির",
    "start": 890.83,
    "end": 891.33,
-   "prob": 0.625,
+   "prob": 0.626,
    "pass2": true
   },
   {
    "text": "পতৃ",
    "start": 891.33,
    "end": 891.55,
-   "prob": 0.8,
+   "prob": 0.79,
    "pass2": true
   },
   {
    "text": "গুছা",
    "start": 891.55,
    "end": 891.79,
-   "prob": 0.979,
+   "prob": 0.981,
    "pass2": true
   },
   {
    "text": "'ই",
    "start": 891.79,
-   "end": 891.87,
-   "prob": 0.519,
+   "end": 891.85,
+   "prob": 0.496,
    "pass2": true
   },
   {
    "text": "স৆ন।",
-   "start": 891.87,
-   "end": 892.11,
-   "prob": 0.691,
-   "pass2": true
+   "start": 891.85,
+   "end": 892.1,
+   "prob": 0.7,
+   "pass2": true,
+   "clamped": true
   },
   {
    "text": "খালা",
-   "start": 892.95,
+   "start": 893.07,
    "end": 893.35,
-   "prob": 0.989
+   "prob": 0.989,
+   "moved": true
   },
   {
    "text": "কোইলেন,",
@@ -12080,7 +12317,7 @@
   },
   {
    "text": "আর",
-   "start": 893.69,
+   "start": 893.63,
    "end": 893.72,
    "prob": 0.987,
    "clamped": true
@@ -12105,10 +12342,11 @@
   },
   {
    "text": "কোয়াক্টা",
-   "start": 895.31,
-   "end": 895.31,
+   "start": 895.88,
+   "end": 895.96,
    "prob": 0.865,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কাপোর",
@@ -12119,99 +12357,104 @@
   {
    "text": "চোপোর।",
    "start": 896.49,
-   "end": 897.03,
-   "prob": 0.859
+   "end": 896.85,
+   "prob": 0.859,
+   "clamped": true
   },
   {
    "text": "ঘারের",
-   "start": 897.71,
-   "end": 898.29,
-   "prob": 0.908,
-   "pass2": true
+   "start": 897.91,
+   "end": 898.27,
+   "prob": 0.9,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "ভিতোরি",
-   "start": 898.29,
+   "start": 898.27,
    "end": 898.57,
-   "prob": 0.862,
+   "prob": 0.866,
    "pass2": true
   },
   {
    "text": "গিবা",
    "start": 898.57,
    "end": 898.77,
-   "prob": 0.722,
+   "prob": 0.724,
    "pass2": true
   },
   {
    "text": "কাঠ্যুর",
    "start": 898.77,
    "end": 899.27,
-   "prob": 0.792,
+   "prob": 0.791,
    "pass2": true
   },
   {
    "text": "বৎকৃসটা'",
    "start": 899.27,
    "end": 899.65,
-   "prob": 0.667,
+   "prob": 0.669,
    "pass2": true
   },
   {
-   "text": "খুলল৉ম।",
+   "text": "খুললৈম।",
    "start": 899.65,
    "end": 900.03,
-   "prob": 0.75,
+   "prob": 0.735,
    "pass2": true,
    "clamped": true
   },
   {
    "text": "হূযা,",
-   "start": 900.89,
+   "start": 900.99,
    "end": 901.31,
-   "prob": 0.485,
-   "pass2": true
+   "prob": 0.486,
+   "pass2": true,
+   "moved": true
   },
   {
    "text": "এক",
    "start": 901.35,
    "end": 901.43,
-   "prob": 0.748,
+   "prob": 0.747,
    "pass2": true
   },
   {
    "text": "পুর",
    "start": 901.43,
    "end": 901.77,
-   "prob": 0.751,
+   "prob": 0.744,
    "pass2": true
   },
   {
    "text": "-ক",
    "start": 901.77,
    "end": 901.97,
-   "prob": 0.473,
+   "prob": 0.468,
    "pass2": true
   },
   {
    "text": "'হা",
    "start": 901.97,
    "end": 902.19,
-   "prob": 0.656,
+   "prob": 0.646,
    "pass2": true
   },
   {
    "text": "-তা।",
    "start": 902.19,
-   "end": 902.45,
-   "prob": 0.722,
-   "pass2": true
+   "end": 902.41,
+   "prob": 0.711,
+   "pass2": true,
+   "clamped": true
   },
   {
    "text": "কোয়ক্টা",
-   "start": 903.29,
+   "start": 903.41,
    "end": 903.71,
-   "prob": 0.865
+   "prob": 0.865,
+   "moved": true
   },
   {
    "text": "হিশাব",
@@ -12228,9 +12471,10 @@
   },
   {
    "text": "বাবুর",
-   "start": 904.89,
+   "start": 905.35,
    "end": 905.73,
-   "prob": 0.972
+   "prob": 0.972,
+   "moved": true
   },
   {
    "text": "স্কুলের",
@@ -12246,7 +12490,7 @@
   },
   {
    "text": "বাবুর",
-   "start": 906.59,
+   "start": 906.49,
    "end": 906.61,
    "prob": 0.987,
    "clamped": true
@@ -12284,8 +12528,8 @@
   },
   {
    "text": "শেশপাতায়",
-   "start": 910.45,
-   "end": 912.03,
+   "start": 910.23,
+   "end": 910.32,
    "prob": 0.904
   },
   {
@@ -12309,14 +12553,16 @@
   {
    "text": "নাই।",
    "start": 912.77,
-   "end": 913.07,
-   "prob": 0.98
+   "end": 913.06,
+   "prob": 0.98,
+   "clamped": true
   },
   {
    "text": "খাতার",
-   "start": 913.99,
+   "start": 914.11,
    "end": 914.51,
-   "prob": 0.94
+   "prob": 0.94,
+   "moved": true
   },
   {
    "text": "নিচে",
@@ -12356,10 +12602,11 @@
   },
   {
    "text": "বুকের",
-   "start": 916.71,
-   "end": 916.71,
+   "start": 917.68,
+   "end": 917.76,
    "prob": 0.925,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "কাছে",
@@ -12382,14 +12629,16 @@
   {
    "text": "নাই।",
    "start": 918.83,
-   "end": 919.15,
-   "prob": 0.887
+   "end": 919.08,
+   "prob": 0.887,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 919.15,
+   "start": 920.35,
    "end": 920.49,
-   "prob": 0.994
+   "prob": 0.994,
+   "moved": true
   },
   {
    "text": "শাটটা",
@@ -12406,14 +12655,16 @@
   {
    "text": "নিলাম,",
    "start": 921.21,
-   "end": 921.59,
-   "prob": 0.99
+   "end": 921.57,
+   "prob": 0.99,
+   "clamped": true
   },
   {
    "text": "হালিমা",
-   "start": 921.63,
+   "start": 922.44,
    "end": 922.83,
-   "prob": 0.854
+   "prob": 0.854,
+   "moved": true
   },
   {
    "text": "খালা",
@@ -12440,28 +12691,11 @@
    "prob": 0.9
   },
   {
-   "text": "ক্যান্তে",
-   "start": 924.17,
-   "end": 924.29,
-   "prob": 0.687
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 924.29,
-   "end": 924.29,
-   "prob": 0.891
-  },
-  {
-   "text": "ক্যান্তে",
-   "start": 924.29,
-   "end": 924.29,
-   "prob": 0.964
-  },
-  {
    "text": "উইটা",
-   "start": 924.85,
+   "start": 924.97,
    "end": 925.25,
-   "prob": 0.929
+   "prob": 0.929,
+   "moved": true
   },
   {
    "text": "নামায়",
@@ -12515,14 +12749,16 @@
   {
    "text": "দেখাইবো।",
    "start": 928.89,
-   "end": 929.51,
-   "prob": 0.944
+   "end": 929.41,
+   "prob": 0.944,
+   "clamped": true
   },
   {
    "text": "আমি",
-   "start": 929.51,
+   "start": 930.52,
    "end": 930.87,
-   "prob": 0.993
+   "prob": 0.993,
+   "moved": true
   },
   {
    "text": "শাটটা",
@@ -12551,14 +12787,16 @@
   {
    "text": "রাকলাম।",
    "start": 932.17,
-   "end": 932.71,
-   "prob": 0.945
+   "end": 932.61,
+   "prob": 0.945,
+   "clamped": true
   },
   {
    "text": "তার",
-   "start": 932.71,
+   "start": 933.76,
    "end": 933.87,
-   "prob": 0.993
+   "prob": 0.993,
+   "moved": true
   },
   {
    "text": "পর",
@@ -12574,8 +12812,8 @@
   },
   {
    "text": "খালা,",
-   "start": 935.29,
-   "end": 935.67,
+   "start": 934.59,
+   "end": 934.76,
    "prob": 0.98
   },
   {
@@ -12630,9 +12868,10 @@
   },
   {
    "text": "খালা",
-   "start": 939.13,
+   "start": 939.76,
    "end": 940.13,
-   "prob": 0.999
+   "prob": 0.999,
+   "moved": true
   },
   {
    "text": "মাধা",
@@ -12643,26 +12882,29 @@
   {
    "text": "নারলেন।",
    "start": 940.65,
-   "end": 941.19,
-   "prob": 0.933
-  },
-  {
-   "text": "কোইলেন,",
-   "start": 941.19,
-   "end": 941.81,
-   "prob": 0.955
+   "end": 940.97,
+   "prob": 0.933,
+   "clamped": true
   },
   {
    "text": "কোইলেন",
-   "start": 941.81,
+   "start": 941.47,
+   "end": 941.77,
+   "prob": 0.879,
+   "pass2": true,
+   "moved": true
+  },
+  {
+   "text": "কোইলেন,",
+   "start": 941.77,
    "end": 941.81,
-   "prob": 0.874,
-   "pass2": true
+   "prob": 0.955,
+   "moved": true
   },
   {
    "text": "না",
-   "start": 942.13,
-   "end": 942.35,
+   "start": 941.81,
+   "end": 941.88,
    "prob": 0.992
   },
   {
@@ -12705,9 +12947,10 @@
   },
   {
    "text": "আমি",
-   "start": 945.88,
+   "start": 946.0,
    "end": 946.14,
-   "prob": 0.988
+   "prob": 0.988,
+   "moved": true
   },
   {
    "text": "ঘোরে",
@@ -12742,14 +12985,16 @@
   {
    "text": "আইলাম।",
    "start": 947.52,
-   "end": 948.06,
-   "prob": 0.904
+   "end": 947.85,
+   "prob": 0.904,
+   "clamped": true
   },
   {
    "text": "দেখলাম,",
-   "start": 948.06,
+   "start": 948.5,
    "end": 948.86,
-   "prob": 0.98
+   "prob": 0.98,
+   "moved": true
   },
   {
    "text": "দর্জার",
@@ -12790,9 +13035,10 @@
   },
   {
    "text": "ওইখানি",
-   "start": 952.08,
+   "start": 952.19,
    "end": 952.56,
-   "prob": 0.939
+   "prob": 0.939,
+   "moved": true
   },
   {
    "text": "হয়ে",
@@ -12844,9 +13090,10 @@
   },
   {
    "text": "ঘার",
-   "start": 955.53,
+   "start": 955.65,
    "end": 955.87,
-   "prob": 0.846
+   "prob": 0.846,
+   "moved": true
   },
   {
    "text": "থেকে",
@@ -12923,22 +13170,25 @@
   },
   {
    "text": "খুলা",
-   "start": 960.01,
+   "start": 960.46,
    "end": 960.83,
-   "prob": 0.969
+   "prob": 0.969,
+   "moved": true
   },
   {
    "text": "থাগুক।",
    "start": 960.83,
-   "end": 961.33,
-   "prob": 0.901
+   "end": 961.29,
+   "prob": 0.901,
+   "clamped": true
   },
   {
    "text": "মানুষ্টা",
-   "start": 961.33,
-   "end": 961.33,
+   "start": 962.33,
+   "end": 962.4100000000001,
    "prob": 0.955,
-   "clamped": true
+   "clamped": true,
+   "moved": true
   },
   {
    "text": "সারা",
@@ -12978,9 +13228,10 @@
   },
   {
    "text": "আমিয়ার",
-   "start": 965.1,
+   "start": 965.22,
    "end": 965.56,
-   "prob": 0.929
+   "prob": 0.929,
+   "moved": true
   },
   {
    "text": "বন্ধ",

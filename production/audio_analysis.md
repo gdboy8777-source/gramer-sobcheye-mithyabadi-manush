@@ -13,17 +13,18 @@
 
 1. The unchanged WAV is cut into silence-safe shards, then into pieces of at most 18 s cut at real pauses.
 2. Pass 1: faster-whisper large-v3 (CPU int8) transcribes every piece with word timestamps (Silero VAD off).
-3. Words are clamped to the speech span they start in; repeated-word loops are removed.
+3. Words are clamped to the speech span they start in; a word stamped with no duration or inside a pause is put into the speech span it belongs to (281 moved, 49 given a duration); repeated-word loops (3 or more) are removed.
 4. Pass 2: every run of speech spans without words is re-transcribed on its own.
-5. Script characters are matched to ASR characters with difflib (runs shorter than 3 characters are ignored); unmatched script text is spread over the measured speech time between its matched neighbours.
-6. Each sentence start/end is snapped to the nearest energy-VAD speech onset/offset (0.40 s; 0.90 s for low-confidence sentences).
+5. Script characters are matched to ASR characters with difflib (runs shorter than 3 characters are ignored); an unmatched run is spread over the measured speech between its matched neighbours, and where a pause separates two sentences the earlier sentence's unmatched tail takes the speech before the pause and the later sentence's unmatched head the speech after it.
+6. A sentence edge inside a measured pause is moved to the pause edge, an overlapping edge pair is split at its midpoint, and an edge is snapped to the nearest energy-VAD onset/offset within 0.40 s (0.90 s for a low-confidence sentence) only when that does not cross the neighbouring sentence. A sentence that follows another with no gap and has no token of its own before the following pause starts at that pause's end (73 sentences).
 7. The narration file is never rewritten, regenerated, cut or time-stretched.
 
 ## Result
 
 - Script characters matched: 6795 / 8756 (77.6%)
-- Sentences: 305; low timing confidence: 5; flagged for review: 6
-- Pass 2 gaps: 15; speech spans still without words: 8
+- Sentences: 305; low timing confidence: 5; flagged for review: 5
+- Pass 2 gaps: 15; speech spans still without words: 3
+- Measured speech 629.85 s; outside every sentence interval: 4.41 s (0.7%); the spoken title before the first sentence is part of this.
 
 ## Limits
 
