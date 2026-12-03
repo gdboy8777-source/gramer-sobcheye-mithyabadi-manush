@@ -129,10 +129,18 @@ def run_asr():
         lines = d.get("segments", [])
         print("reusing cached ASR words:", len(d["words"]), flush=True)
         return d["words"], lines, d["info"]
+    import subprocess
+    import tempfile
     from faster_whisper import WhisperModel
+    # faster-whisper decodes through PyAV; a 16 kHz mono WAV makes decoding independent of the PyAV build.
+    with tempfile.TemporaryDirectory() as td:
+        mono = Path(td) / "mono16k.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(WAV), "-vn", "-ac", "1", "-ar", "16000",
+                        "-c:a", "pcm_s16le", str(mono)], check=True)
+        audio = mono.read_bytes()
     model = WhisperModel("large-v3", device="cpu", compute_type="int8", cpu_threads=4)
     segs, info = model.transcribe(
-        str(WAV), language="bn", beam_size=5, word_timestamps=True,
+        audio, language="bn", beam_size=5, word_timestamps=True,
         vad_filter=True, vad_parameters=dict(min_silence_duration_ms=350),
         condition_on_previous_text=False, temperature=0.0,
     )
