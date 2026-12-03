@@ -11,15 +11,15 @@
   "duration": 966.57,
   "pass1_words": 1885,
   "pass2_gaps": 15,
-  "pass2_words": 81,
+  "pass2_words": 80,
   "clamped_words": 237,
-  "words_moved_to_another_span": 281,
-  "words_given_a_duration": 49,
+  "words_moved_to_another_span": 282,
+  "words_given_a_duration": 48,
   "repeated_words_removed": 75,
-  "uncovered_spans_after_pass2": 3,
-  "sentence_starts_moved_to_next_onset": 73,
+  "uncovered_spans_after_pass2": 2,
+  "sentence_starts_moved_to_next_onset": 75,
   "speech_seconds": 629.85,
-  "speech_seconds_outside_sentences": 4.41
+  "speech_seconds_outside_sentences": 2.52
  },
  "note": "ASR word times are proposals; script characters are matched to ASR characters, unmatched text is spread over measured speech time, and sentence boundaries are snapped to energy-VAD onsets/offsets. Not a listening review.",
  "sentences": [
@@ -2877,7 +2877,7 @@
    "tokens": [
     {
      "text": "যদিও",
-     "start": 174.11,
+     "start": 174.025,
      "end": 175.5,
      "matched_ratio": 0.75
     },
@@ -3400,11 +3400,11 @@
    "paragraph": 42,
    "text": "স্কুলে গরিব ছাত্রদের পরীক্ষার ফরম ফিলাপের জন্য একটা তহবিল করা হইছিল।",
    "start": 205.4,
-   "end": 209.36,
+   "end": 209.95,
    "asr_start": 205.4,
-   "asr_end": 209.36,
+   "asr_end": 209.95,
    "start_frame": 4930,
-   "end_frame": 5025,
+   "end_frame": 5039,
    "matched_ratio": 0.825,
    "timing_confidence": "high",
    "chars": 57,
@@ -3472,22 +3472,22 @@
     {
      "text": "হইছিল",
      "start": 208.95,
-     "end": 209.36,
+     "end": 209.95,
      "matched_ratio": 0.2
     }
    ],
-   "chars_per_second": 14.4,
+   "chars_per_second": 12.5,
    "flags": []
   },
   {
    "id": "S056",
    "paragraph": 42,
    "text": "গ্রামের মানুষ আর কয়েকজন প্রবাসী মিলে টাকা দিছিল।",
-   "start": 209.91,
+   "start": 209.95,
    "end": 212.76,
    "asr_start": 209.95,
    "asr_end": 212.76,
-   "start_frame": 5038,
+   "start_frame": 5039,
    "end_frame": 5106,
    "matched_ratio": 0.756,
    "timing_confidence": "high",
@@ -3542,7 +3542,7 @@
      "matched_ratio": 0.4
     }
    ],
-   "chars_per_second": 14.4,
+   "chars_per_second": 14.6,
    "flags": []
   },
   {
@@ -3664,12 +3664,12 @@
    "paragraph": 44,
    "text": "সেই তহবিলে তখন আট হাজার টাকা জমা আছিল।",
    "start": 218.63,
-   "end": 220.41,
+   "end": 221.25,
    "asr_start": 218.63,
-   "asr_end": 220.41,
+   "asr_end": 221.25,
    "start_frame": 5247,
-   "end_frame": 5290,
-   "matched_ratio": 0.5,
+   "end_frame": 5310,
+   "matched_ratio": 0.6,
    "timing_confidence": "high",
    "chars": 30,
    "tokens": [
@@ -3682,107 +3682,107 @@
     {
      "text": "তহবিলে",
      "start": 218.91,
-     "end": 219.433,
+     "end": 219.437,
      "matched_ratio": 0.833
     },
     {
      "text": "তখন",
-     "start": 219.433,
-     "end": 219.77,
+     "start": 219.437,
+     "end": 219.79,
      "matched_ratio": 0.667
     },
     {
      "text": "আট",
-     "start": 219.77,
+     "start": 219.79,
      "end": 220.13,
      "matched_ratio": 0.5
     },
     {
      "text": "হাজার",
      "start": 220.13,
-     "end": 220.41,
-     "matched_ratio": 0.8
+     "end": 220.45,
+     "matched_ratio": 1.0
     },
     {
      "text": "টাকা",
-     "start": 220.41,
-     "end": 220.41,
-     "matched_ratio": 0.0
+     "start": 220.45,
+     "end": 220.69,
+     "matched_ratio": 0.5
     },
     {
      "text": "জমা",
-     "start": 220.41,
-     "end": 220.41,
+     "start": 220.69,
+     "end": 220.93,
      "matched_ratio": 0.0
     },
     {
      "text": "আছিল",
-     "start": 220.41,
-     "end": 220.41,
+     "start": 220.93,
+     "end": 221.25,
      "matched_ratio": 0.0
     }
    ],
-   "chars_per_second": 16.9,
+   "chars_per_second": 11.5,
    "flags": []
   },
   {
    "id": "S060",
    "paragraph": 45,
    "text": "টাকাটা রাখা থাকত হেড স্যারের টেবিলের ড্রয়ারে।",
-   "start": 220.41,
-   "end": 225.771,
-   "asr_start": 220.41,
-   "asr_end": 225.771,
-   "start_frame": 5290,
-   "end_frame": 5419,
-   "matched_ratio": 0.154,
+   "start": 222.28,
+   "end": 225.85,
+   "asr_start": 222.28,
+   "asr_end": 225.85,
+   "start_frame": 5335,
+   "end_frame": 5420,
+   "matched_ratio": 0.077,
    "timing_confidence": "low",
    "chars": 39,
    "tokens": [
     {
      "text": "টাকাটা",
-     "start": 220.41,
-     "end": 220.543,
-     "matched_ratio": 0.333
+     "start": 221.25,
+     "end": 222.725,
+     "matched_ratio": 0.0
     },
     {
      "text": "রাখা",
-     "start": 220.543,
-     "end": 222.567,
-     "matched_ratio": 0.25
+     "start": 222.725,
+     "end": 223.022,
+     "matched_ratio": 0.0
     },
     {
      "text": "থাকত",
-     "start": 222.567,
-     "end": 222.951,
+     "start": 223.022,
+     "end": 223.319,
      "matched_ratio": 0.0
     },
     {
      "text": "হেড",
-     "start": 222.951,
-     "end": 223.238,
+     "start": 223.319,
+     "end": 223.541,
      "matched_ratio": 0.0
     },
     {
      "text": "স্যারের",
-     "start": 223.238,
-     "end": 223.909,
+     "start": 223.541,
+     "end": 224.061,
      "matched_ratio": 0.0
     },
     {
      "text": "টেবিলের",
-     "start": 223.909,
+     "start": 224.061,
      "end": 224.58,
      "matched_ratio": 0.0
     },
     {
      "text": "ড্রয়ারে",
      "start": 225.58,
-     "end": 225.771,
+     "end": 225.85,
      "matched_ratio": 0.375
     }
    ],
-   "chars_per_second": 7.3,
+   "chars_per_second": 10.9,
    "flags": [
     "interpolated"
    ]
@@ -3791,11 +3791,11 @@
    "id": "S061",
    "paragraph": 46,
    "text": "ড্রয়ারের চাবি কোথায় থাকে, আমি জানতাম।",
-   "start": 225.771,
+   "start": 225.85,
    "end": 228.01,
-   "asr_start": 225.771,
+   "asr_start": 225.85,
    "asr_end": 228.01,
-   "start_frame": 5419,
+   "start_frame": 5420,
    "end_frame": 5472,
    "matched_ratio": 0.719,
    "timing_confidence": "high",
@@ -3803,7 +3803,7 @@
    "tokens": [
     {
      "text": "ড্রয়ারের",
-     "start": 225.771,
+     "start": 225.85,
      "end": 225.94,
      "matched_ratio": 0.222
     },
@@ -3838,7 +3838,7 @@
      "matched_ratio": 0.667
     }
    ],
-   "chars_per_second": 14.3,
+   "chars_per_second": 14.8,
    "flags": []
   },
   {
@@ -4440,11 +4440,11 @@
    "paragraph": 56,
    "text": "ওইখান দিয়া ভিতরে ঢুকলাম।",
    "start": 261.46,
-   "end": 263.853,
+   "end": 264.05,
    "asr_start": 261.46,
-   "asr_end": 263.853,
+   "asr_end": 264.05,
    "start_frame": 6275,
-   "end_frame": 6332,
+   "end_frame": 6337,
    "matched_ratio": 0.429,
    "timing_confidence": "medium",
    "chars": 21,
@@ -4458,34 +4458,34 @@
     {
      "text": "দিয়া",
      "start": 261.74,
-     "end": 263.612,
+     "end": 263.628,
      "matched_ratio": 0.8
     },
     {
      "text": "ভিতরে",
-     "start": 263.612,
-     "end": 263.721,
+     "start": 263.628,
+     "end": 263.82,
      "matched_ratio": 0.0
     },
     {
      "text": "ঢুকলাম",
-     "start": 263.721,
-     "end": 263.853,
+     "start": 263.82,
+     "end": 264.05,
      "matched_ratio": 0.0
     }
    ],
-   "chars_per_second": 8.8,
+   "chars_per_second": 8.1,
    "flags": []
   },
   {
    "id": "S074",
    "paragraph": 56,
    "text": "ড্রয়ারের চাবি নিলাম।",
-   "start": 263.853,
+   "start": 264.05,
    "end": 264.73,
-   "asr_start": 263.853,
+   "asr_start": 264.05,
    "asr_end": 264.71,
-   "start_frame": 6332,
+   "start_frame": 6337,
    "end_frame": 6354,
    "matched_ratio": 0.5,
    "timing_confidence": "high",
@@ -4493,7 +4493,7 @@
    "tokens": [
     {
      "text": "ড্রয়ারের",
-     "start": 263.853,
+     "start": 264.05,
      "end": 264.05,
      "matched_ratio": 0.0
     },
@@ -4510,8 +4510,10 @@
      "matched_ratio": 1.0
     }
    ],
-   "chars_per_second": 20.5,
-   "flags": []
+   "chars_per_second": 26.5,
+   "flags": [
+    "fast"
+   ]
   },
   {
    "id": "S075",
@@ -4871,7 +4873,7 @@
    "tokens": [
     {
      "text": "ডাক্তার",
-     "start": 283.46,
+     "start": 283.42,
      "end": 284.66,
      "matched_ratio": 0.857
     },
@@ -7070,7 +7072,7 @@
    "start": 413.17,
    "end": 414.13,
    "asr_start": 413.17,
-   "asr_end": 414.13,
+   "asr_end": 414.063,
    "start_frame": 9916,
    "end_frame": 9939,
    "matched_ratio": 0.571,
@@ -7086,13 +7088,13 @@
     {
      "text": "দরকার",
      "start": 413.4,
-     "end": 413.83,
+     "end": 413.808,
      "matched_ratio": 0.6
     },
     {
      "text": "আছিল",
-     "start": 413.83,
-     "end": 414.13,
+     "start": 413.808,
+     "end": 414.063,
      "matched_ratio": 0.0
     }
    ],
@@ -7106,47 +7108,47 @@
    "start": 415.13,
    "end": 417.31,
    "asr_start": 415.13,
-   "asr_end": 417.31,
+   "asr_end": 417.233,
    "start_frame": 9963,
    "end_frame": 10015,
-   "matched_ratio": 0.118,
+   "matched_ratio": 0.0,
    "timing_confidence": "low",
    "chars": 34,
    "tokens": [
     {
      "text": "গরিব",
-     "start": 414.13,
-     "end": 415.355,
+     "start": 414.063,
+     "end": 415.318,
      "matched_ratio": 0.0
     },
     {
      "text": "পোলাপানের",
-     "start": 415.355,
-     "end": 415.861,
+     "start": 415.318,
+     "end": 415.893,
      "matched_ratio": 0.0
     },
     {
      "text": "পরীক্ষার",
-     "start": 415.861,
-     "end": 416.311,
+     "start": 415.893,
+     "end": 416.403,
      "matched_ratio": 0.0
     },
     {
      "text": "টাকা",
-     "start": 416.311,
-     "end": 416.72,
-     "matched_ratio": 0.25
+     "start": 416.403,
+     "end": 416.659,
+     "matched_ratio": 0.0
     },
     {
      "text": "চুরি",
-     "start": 416.72,
-     "end": 416.952,
-     "matched_ratio": 0.75
+     "start": 416.659,
+     "end": 416.914,
+     "matched_ratio": 0.0
     },
     {
      "text": "করলেন",
-     "start": 416.952,
-     "end": 417.31,
+     "start": 416.914,
+     "end": 417.233,
      "matched_ratio": 0.0
     }
    ],
@@ -7171,7 +7173,7 @@
    "tokens": [
     {
      "text": "কুদ্দুস",
-     "start": 417.31,
+     "start": 417.233,
      "end": 418.68,
      "matched_ratio": 0.0
     },
@@ -7333,7 +7335,7 @@
    "tokens": [
     {
      "text": "টাকাডা",
-     "start": 426.73,
+     "start": 426.68,
      "end": 427.62,
      "matched_ratio": 0.833
     },
@@ -10624,7 +10626,7 @@
    "start": 626.02,
    "end": 626.64,
    "asr_start": 626.02,
-   "asr_end": 626.62,
+   "asr_end": 626.6,
    "start_frame": 15024,
    "end_frame": 15039,
    "matched_ratio": 0.75,
@@ -10640,7 +10642,7 @@
     {
      "text": "থেইকা",
      "start": 626.28,
-     "end": 626.62,
+     "end": 626.6,
      "matched_ratio": 1.0
     }
    ],
@@ -10774,7 +10776,7 @@
    "start": 632.58,
    "end": 635.09,
    "asr_start": 632.58,
-   "asr_end": 634.967,
+   "asr_end": 635.026,
    "start_frame": 15182,
    "end_frame": 15242,
    "matched_ratio": 0.633,
@@ -10814,13 +10816,13 @@
     {
      "text": "ফিরাইয়া",
      "start": 634.49,
-     "end": 634.848,
+     "end": 634.878,
      "matched_ratio": 0.5
     },
     {
      "text": "নেয়",
-     "start": 634.848,
-     "end": 634.967,
+     "start": 634.878,
+     "end": 635.026,
      "matched_ratio": 0.0
     }
    ],
@@ -10843,7 +10845,7 @@
    "tokens": [
     {
      "text": "এইটুকু",
-     "start": 634.967,
+     "start": 635.026,
      "end": 635.09,
      "matched_ratio": 0.667
     },
@@ -11996,12 +11998,12 @@
     {
      "text": "দেনা",
      "start": 696.32,
-     "end": 696.64,
+     "end": 696.66,
      "matched_ratio": 1.0
     },
     {
      "text": "তুই",
-     "start": 696.64,
+     "start": 696.66,
      "end": 696.88,
      "matched_ratio": 1.0
     },
@@ -12862,7 +12864,7 @@
    "start": 740.36,
    "end": 742.68,
    "asr_start": 740.36,
-   "asr_end": 742.534,
+   "asr_end": 742.549,
    "start_frame": 17769,
    "end_frame": 17824,
    "matched_ratio": 0.438,
@@ -12878,31 +12880,31 @@
     {
      "text": "পর",
      "start": 740.68,
-     "end": 740.804,
+     "end": 740.84,
      "matched_ratio": 1.0
     },
     {
      "text": "শুনলাম",
-     "start": 740.804,
-     "end": 741.24,
+     "start": 740.84,
+     "end": 741.26,
      "matched_ratio": 1.0
     },
     {
      "text": "কুদ্দুস",
-     "start": 741.24,
-     "end": 741.773,
+     "start": 741.26,
+     "end": 741.791,
      "matched_ratio": 0.0
     },
     {
      "text": "চাচা",
-     "start": 741.773,
-     "end": 742.077,
+     "start": 741.791,
+     "end": 742.094,
      "matched_ratio": 0.0
     },
     {
      "text": "অসুস্থ",
-     "start": 742.077,
-     "end": 742.534,
+     "start": 742.094,
+     "end": 742.549,
      "matched_ratio": 0.0
     }
    ],
@@ -12916,7 +12918,7 @@
    "start": 743.38,
    "end": 745.47,
    "asr_start": 743.38,
-   "asr_end": 745.365,
+   "asr_end": 745.373,
    "start_frame": 17841,
    "end_frame": 17891,
    "matched_ratio": 0.0,
@@ -12925,38 +12927,38 @@
    "tokens": [
     {
      "text": "দেখতে",
-     "start": 742.534,
-     "end": 743.614,
+     "start": 742.549,
+     "end": 743.629,
      "matched_ratio": 0.0
     },
     {
      "text": "গিয়া",
-     "start": 743.614,
-     "end": 743.995,
+     "start": 743.629,
+     "end": 744.008,
      "matched_ratio": 0.0
     },
     {
      "text": "দেখি",
-     "start": 743.995,
-     "end": 744.299,
+     "start": 744.008,
+     "end": 744.311,
      "matched_ratio": 0.0
     },
     {
      "text": "খাটে",
-     "start": 744.299,
-     "end": 744.604,
+     "start": 744.311,
+     "end": 744.615,
      "matched_ratio": 0.0
     },
     {
      "text": "শুইয়া",
-     "start": 744.604,
-     "end": 745.06,
+     "start": 744.615,
+     "end": 745.07,
      "matched_ratio": 0.0
     },
     {
      "text": "আছেন",
-     "start": 745.06,
-     "end": 745.365,
+     "start": 745.07,
+     "end": 745.373,
      "matched_ratio": 0.0
     }
    ],
@@ -12981,43 +12983,43 @@
    "tokens": [
     {
      "text": "ঘরের",
-     "start": 745.365,
-     "end": 746.369,
+     "start": 745.373,
+     "end": 746.376,
      "matched_ratio": 0.0
     },
     {
      "text": "এক",
-     "start": 746.369,
-     "end": 746.521,
+     "start": 746.376,
+     "end": 746.528,
      "matched_ratio": 0.0
     },
     {
      "text": "পাশে",
-     "start": 746.521,
-     "end": 746.826,
+     "start": 746.528,
+     "end": 746.831,
      "matched_ratio": 0.0
     },
     {
      "text": "পুরান",
-     "start": 746.826,
-     "end": 747.206,
+     "start": 746.831,
+     "end": 747.211,
      "matched_ratio": 0.0
     },
     {
      "text": "নীল",
-     "start": 747.206,
-     "end": 747.435,
+     "start": 747.211,
+     "end": 747.438,
      "matched_ratio": 0.0
     },
     {
      "text": "শার্টটা",
-     "start": 747.435,
-     "end": 747.967,
+     "start": 747.438,
+     "end": 747.969,
      "matched_ratio": 0.0
     },
     {
      "text": "ভাঁজ",
-     "start": 747.967,
+     "start": 747.969,
      "end": 748.272,
      "matched_ratio": 0.0
     },
@@ -13175,11 +13177,11 @@
    "id": "S237",
    "paragraph": 190,
    "text": "একটু পরে জিগাইলেন, \"তোর স্কুলে গরিব পোলাপান আছে?\"",
-   "start": 757.28,
+   "start": 756.58,
    "end": 761.09,
-   "asr_start": 756.99,
+   "asr_start": 756.58,
    "asr_end": 760.94,
-   "start_frame": 18175,
+   "start_frame": 18158,
    "end_frame": 18266,
    "matched_ratio": 0.842,
    "timing_confidence": "high",
@@ -13187,7 +13189,7 @@
    "tokens": [
     {
      "text": "একটু",
-     "start": 756.99,
+     "start": 755.79,
      "end": 757.68,
      "matched_ratio": 0.5
     },
@@ -13234,7 +13236,7 @@
      "matched_ratio": 0.667
     }
    ],
-   "chars_per_second": 10.0,
+   "chars_per_second": 8.4,
    "flags": []
   },
   {
@@ -14148,11 +14150,11 @@
    "paragraph": 206,
    "text": "ছোটবেলায় মায়ের ওষুধ কিনতে দুইশো টাকা নিছিল।",
    "start": 809.91,
-   "end": 812.69,
+   "end": 813.65,
    "asr_start": 809.91,
-   "asr_end": 812.69,
+   "asr_end": 813.65,
    "start_frame": 19438,
-   "end_frame": 19505,
+   "end_frame": 19528,
    "matched_ratio": 0.789,
    "timing_confidence": "high",
    "chars": 38,
@@ -14196,22 +14198,22 @@
     {
      "text": "নিছিল",
      "start": 812.24,
-     "end": 812.69,
+     "end": 813.65,
      "matched_ratio": 0.4
     }
    ],
-   "chars_per_second": 13.7,
+   "chars_per_second": 10.2,
    "flags": []
   },
   {
    "id": "S256",
    "paragraph": 206,
    "text": "কুদ্দুস চাচা বিশ্বাস করেন নাই।",
-   "start": 813.57,
+   "start": 813.65,
    "end": 815.06,
    "asr_start": 813.65,
    "asr_end": 815.06,
-   "start_frame": 19526,
+   "start_frame": 19528,
    "end_frame": 19561,
    "matched_ratio": 0.96,
    "timing_confidence": "high",
@@ -14248,7 +14250,7 @@
      "matched_ratio": 1.0
     }
    ],
-   "chars_per_second": 16.8,
+   "chars_per_second": 17.7,
    "flags": []
   },
   {
@@ -14999,7 +15001,7 @@
    "tokens": [
     {
      "text": "কেউ",
-     "start": 859.05,
+     "start": 858.978,
      "end": 860.25,
      "matched_ratio": 0.0
     },
@@ -15264,11 +15266,11 @@
    "paragraph": 218,
    "text": "তবে আমার নিজের বুকের ভিতরে যে কথাটা পনেরো বছর ধইরা আটকা আছিল, সেইটা প্রথমবার বাইর হইল।",
    "start": 874.47,
-   "end": 879.38,
+   "end": 881.34,
    "asr_start": 874.47,
-   "asr_end": 879.38,
+   "asr_end": 881.34,
    "start_frame": 20987,
-   "end_frame": 21105,
+   "end_frame": 21152,
    "matched_ratio": 0.145,
    "timing_confidence": "low",
    "chars": 69,
@@ -15288,89 +15290,89 @@
     {
      "text": "নিজের",
      "start": 875.35,
-     "end": 875.671,
+     "end": 875.72,
      "matched_ratio": 0.6
     },
     {
      "text": "বুকের",
-     "start": 875.671,
-     "end": 875.996,
+     "start": 875.72,
+     "end": 876.171,
      "matched_ratio": 0.0
     },
     {
      "text": "ভিতরে",
-     "start": 875.996,
-     "end": 876.322,
+     "start": 876.171,
+     "end": 876.622,
      "matched_ratio": 0.0
     },
     {
      "text": "যে",
-     "start": 876.322,
-     "end": 876.452,
+     "start": 876.622,
+     "end": 876.802,
      "matched_ratio": 0.0
     },
     {
      "text": "কথাটা",
-     "start": 876.452,
-     "end": 876.777,
+     "start": 876.802,
+     "end": 877.253,
      "matched_ratio": 0.0
     },
     {
      "text": "পনেরো",
-     "start": 876.777,
-     "end": 877.103,
+     "start": 877.253,
+     "end": 877.704,
      "matched_ratio": 0.0
     },
     {
      "text": "বছর",
-     "start": 877.103,
-     "end": 877.298,
+     "start": 877.704,
+     "end": 877.975,
      "matched_ratio": 0.0
     },
     {
      "text": "ধইরা",
-     "start": 877.298,
-     "end": 877.558,
+     "start": 877.975,
+     "end": 878.335,
      "matched_ratio": 0.0
     },
     {
      "text": "আটকা",
-     "start": 877.558,
-     "end": 877.818,
+     "start": 878.335,
+     "end": 878.696,
      "matched_ratio": 0.0
     },
     {
      "text": "আছিল",
-     "start": 877.818,
-     "end": 878.079,
+     "start": 878.696,
+     "end": 879.057,
      "matched_ratio": 0.0
     },
     {
      "text": "সেইটা",
-     "start": 878.079,
-     "end": 878.404,
+     "start": 879.057,
+     "end": 879.987,
      "matched_ratio": 0.0
     },
     {
      "text": "প্রথমবার",
-     "start": 878.404,
-     "end": 878.925,
+     "start": 879.987,
+     "end": 880.709,
      "matched_ratio": 0.0
     },
     {
      "text": "বাইর",
-     "start": 878.925,
-     "end": 879.185,
+     "start": 880.709,
+     "end": 881.069,
      "matched_ratio": 0.0
     },
     {
      "text": "হইল",
-     "start": 879.185,
-     "end": 879.38,
+     "start": 881.069,
+     "end": 881.34,
      "matched_ratio": 0.0
     }
    ],
-   "chars_per_second": 14.1,
+   "chars_per_second": 10.0,
    "flags": [
     "interpolated"
    ]
@@ -15668,18 +15670,18 @@
     {
      "text": "ঘরের",
      "start": 896.85,
-     "end": 898.27,
+     "end": 898.29,
      "matched_ratio": 0.75
     },
     {
      "text": "ভিতরে",
-     "start": 898.27,
-     "end": 898.52,
+     "start": 898.29,
+     "end": 898.527,
      "matched_ratio": 0.6
     },
     {
      "text": "গিয়া",
-     "start": 898.52,
+     "start": 898.527,
      "end": 898.77,
      "matched_ratio": 0.2
     },

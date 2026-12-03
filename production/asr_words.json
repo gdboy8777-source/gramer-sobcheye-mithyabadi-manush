@@ -8,13 +8,13 @@
   "duration": 966.57,
   "pass1_words": 1885,
   "pass2_gaps": 15,
-  "pass2_words": 81,
+  "pass2_words": 80,
   "clamped_words": 237,
-  "words_moved_to_another_span": 281,
-  "words_given_a_duration": 49,
+  "words_moved_to_another_span": 282,
+  "words_given_a_duration": 48,
   "repeated_words_removed": 75,
-  "uncovered_spans_after_pass2": 3,
-  "sentence_starts_moved_to_next_onset": 73
+  "uncovered_spans_after_pass2": 2,
+  "sentence_starts_moved_to_next_onset": 75
  },
  "segments": [
   {
@@ -3735,7 +3735,7 @@
    "text": "সেই",
    "start": 218.63,
    "end": 218.91,
-   "prob": 0.976,
+   "prob": 0.977,
    "pass2": true,
    "moved": true
   },
@@ -3743,56 +3743,79 @@
    "text": "তহুবিল্লি",
    "start": 218.91,
    "end": 219.41,
-   "prob": 0.813,
+   "prob": 0.824,
    "pass2": true
   },
   {
-   "text": "এ",
+   "text": "এত",
    "start": 219.41,
    "end": 219.55,
-   "prob": 0.624,
+   "prob": 0.564,
    "pass2": true
   },
   {
-   "text": "দখন",
+   "text": "কখন",
    "start": 219.55,
-   "end": 219.77,
-   "prob": 0.741,
+   "end": 219.79,
+   "prob": 0.684,
    "pass2": true
   },
   {
    "text": "আঠ",
-   "start": 219.77,
+   "start": 219.79,
    "end": 220.13,
-   "prob": 0.936,
+   "prob": 0.927,
    "pass2": true
   },
   {
-   "text": "হাজা",
+   "text": "হাজার",
    "start": 220.13,
-   "end": 220.41,
-   "prob": 0.947,
+   "end": 220.45,
+   "prob": 0.909,
    "pass2": true
   },
   {
-   "text": "টার",
-   "start": 220.41,
-   "end": 220.61,
-   "prob": 0.728,
+   "text": "টা",
+   "start": 220.45,
+   "end": 220.53,
+   "prob": 0.966,
    "pass2": true
   },
   {
    "text": "জোমা",
-   "start": 220.61,
+   "start": 220.53,
    "end": 220.89,
-   "prob": 0.796,
+   "prob": 0.686,
    "pass2": true
   },
   {
-   "text": "�",
+   "text": "आসিরূ।",
    "start": 220.89,
-   "end": 221.01,
-   "prob": 0.0,
+   "end": 221.25,
+   "prob": 0.649,
+   "pass2": true,
+   "clamped": true
+  },
+  {
+   "text": "১া",
+   "start": 222.28,
+   "end": 222.36,
+   "prob": 0.583,
+   "pass2": true,
+   "moved": true
+  },
+  {
+   "text": "-কৎটৈ",
+   "start": 222.36,
+   "end": 222.59,
+   "prob": 0.452,
+   "pass2": true
+  },
+  {
+   "text": "রা�",
+   "start": 222.59,
+   "end": 222.79,
+   "prob": 0.807,
    "pass2": true
   },
   {
@@ -6072,15 +6095,15 @@
    "text": "হা,",
    "start": 409.76,
    "end": 410.0,
-   "prob": 0.914,
+   "prob": 0.909,
    "pass2": true,
    "moved": true
   },
   {
    "text": "কেন",
-   "start": 410.03000000000003,
+   "start": 410.0,
    "end": 410.11,
-   "prob": 0.936,
+   "prob": 0.934,
    "pass2": true,
    "clamped": true
   },
@@ -6088,14 +6111,14 @@
    "text": "নিস্যন?",
    "start": 411.6,
    "end": 412.02,
-   "prob": 0.834,
+   "prob": 0.838,
    "pass2": true
   },
   {
    "text": "টাকার",
    "start": 413.17,
    "end": 413.4,
-   "prob": 0.979,
+   "prob": 0.978,
    "pass2": true,
    "moved": true
   },
@@ -6103,107 +6126,80 @@
    "text": "দরক",
    "start": 413.4,
    "end": 413.68,
-   "prob": 0.894,
+   "prob": 0.904,
    "pass2": true
   },
   {
    "text": "আ",
    "start": 413.68,
-   "end": 413.78,
-   "prob": 0.651,
+   "end": 413.76,
+   "prob": 0.653,
    "pass2": true
   },
   {
-   "text": "সিরো?",
-   "start": 413.78,
+   "text": "সিরো.",
+   "start": 413.76,
    "end": 414.06,
    "prob": 0.754,
    "pass2": true
   },
   {
-   "text": "বৃপ",
+   "text": "গৃপ",
    "start": 415.13,
-   "end": 415.5,
-   "prob": 0.559,
+   "end": 415.52,
+   "prob": 0.751,
    "pass2": true,
    "moved": true
   },
   {
    "text": "পূলা",
-   "start": 415.5,
-   "end": 415.76,
-   "prob": 0.785,
+   "start": 415.52,
+   "end": 415.78,
+   "prob": 0.803,
    "pass2": true
   },
   {
-   "text": "ফুন৆র",
-   "start": 415.76,
+   "text": "ফন৆র",
+   "start": 415.78,
    "end": 416.02,
-   "prob": 0.686,
+   "prob": 0.665,
    "pass2": true
   },
   {
    "text": "তা",
    "start": 416.02,
    "end": 416.38,
-   "prob": 0.702,
-   "pass2": true
-  },
-  {
-   "text": "-ট",
-   "start": 416.38,
-   "end": 416.48,
-   "prob": 0.411,
-   "pass2": true
-  },
-  {
-   "text": "-া�",
-   "start": 416.48,
-   "end": 416.72,
-   "prob": 0.459,
-   "pass2": true
-  },
-  {
-   "text": "চুর",
-   "start": 416.72,
-   "end": 416.88,
-   "prob": 0.773,
-   "pass2": true
-  },
-  {
-   "text": "-ই",
-   "start": 416.88,
-   "end": 416.92,
-   "prob": 0.373,
-   "pass2": true
-  },
-  {
-   "text": "ছু",
-   "start": 416.92,
-   "end": 417.06,
-   "prob": 0.679,
-   "pass2": true
-  },
-  {
-   "text": "-ডী",
-   "start": 417.06,
-   "end": 417.18,
-   "prob": 0.371,
-   "pass2": true
-  },
-  {
-   "text": "মা?",
-   "start": 417.18,
-   "end": 417.22,
-   "prob": 0.535,
+   "prob": 0.732,
    "pass2": true
   },
   {
    "text": "-ক",
-   "start": 417.22,
-   "end": 417.31,
-   "prob": 0.463,
+   "start": 416.38,
+   "end": 416.64,
+   "prob": 0.487,
    "pass2": true
+  },
+  {
+   "text": "-চুডি",
+   "start": 416.64,
+   "end": 416.88,
+   "prob": 0.655,
+   "pass2": true
+  },
+  {
+   "text": "ছুর",
+   "start": 416.88,
+   "end": 417.06,
+   "prob": 0.625,
+   "pass2": true
+  },
+  {
+   "text": "-লীন।",
+   "start": 417.06,
+   "end": 417.31,
+   "prob": 0.583,
+   "pass2": true,
+   "clamped": true
   },
   {
    "text": "চাচা",
@@ -6513,7 +6509,7 @@
    "text": "গ্রামের",
    "start": 442.25,
    "end": 442.33,
-   "prob": 0.98,
+   "prob": 0.981,
    "pass2": true,
    "clamped": true,
    "moved": true
@@ -6522,28 +6518,28 @@
    "text": "মারোষতা",
    "start": 442.63,
    "end": 443.01,
-   "prob": 0.792,
+   "prob": 0.786,
    "pass2": true
   },
   {
    "text": "র",
    "start": 443.01,
    "end": 443.09,
-   "prob": 0.63,
+   "prob": 0.621,
    "pass2": true
   },
   {
    "text": "ছা�",
    "start": 443.11,
    "end": 443.49,
-   "prob": 0.818,
+   "prob": 0.819,
    "pass2": true
   },
   {
    "text": "'এ",
    "start": 443.69,
    "end": 443.81,
-   "prob": 0.307,
+   "prob": 0.354,
    "pass2": true
   },
   {
@@ -7348,7 +7344,7 @@
    "text": "আঠাজার",
    "start": 506.02,
    "end": 506.56,
-   "prob": 0.892,
+   "prob": 0.896,
    "pass2": true,
    "moved": true
   },
@@ -8733,29 +8729,22 @@
    "text": "দুর",
    "start": 626.02,
    "end": 626.28,
-   "prob": 0.962,
+   "prob": 0.963,
    "pass2": true,
    "moved": true
   },
   {
-   "text": "থেই",
+   "text": "থেইকা,",
    "start": 626.28,
-   "end": 626.48,
-   "prob": 0.903,
-   "pass2": true
-  },
-  {
-   "text": "কা,",
-   "start": 626.48,
-   "end": 626.62,
-   "prob": 0.852,
+   "end": 626.6,
+   "prob": 0.891,
    "pass2": true
   },
   {
    "text": "ডাক্তো",
    "start": 627.23,
    "end": 627.3100000000001,
-   "prob": 0.882,
+   "prob": 0.887,
    "pass2": true,
    "clamped": true,
    "moved": true
@@ -8764,21 +8753,21 @@
    "text": "গিয়া",
    "start": 627.64,
    "end": 627.88,
-   "prob": 0.897,
+   "prob": 0.894,
    "pass2": true
   },
   {
    "text": "ধারি",
    "start": 627.88,
    "end": 628.26,
-   "prob": 0.668,
+   "prob": 0.669,
    "pass2": true
   },
   {
    "text": "মা",
    "start": 628.26,
    "end": 628.69,
-   "prob": 0.849,
+   "prob": 0.835,
    "pass2": true,
    "clamped": true
   },
@@ -9772,36 +9761,36 @@
   {
    "text": "দেনা",
    "start": 696.32,
-   "end": 696.64,
+   "end": 696.66,
    "prob": 0.995,
    "pass2": true
   },
   {
    "text": "তুই",
-   "start": 696.64,
+   "start": 696.66,
    "end": 696.88,
-   "prob": 0.974,
+   "prob": 0.975,
    "pass2": true
   },
   {
    "text": "শোধ",
    "start": 696.88,
    "end": 697.14,
-   "prob": 0.842,
+   "prob": 0.845,
    "pass2": true
   },
   {
    "text": "করবি",
    "start": 697.14,
    "end": 697.38,
-   "prob": 0.942,
+   "prob": 0.944,
    "pass2": true
   },
   {
    "text": "খ্যাম",
    "start": 697.38,
    "end": 697.62,
-   "prob": 0.77,
+   "prob": 0.773,
    "pass2": true
   },
   {
@@ -10302,7 +10291,7 @@
    "text": "হা",
    "start": 731.53,
    "end": 731.79,
-   "prob": 0.868,
+   "prob": 0.87,
    "pass2": true,
    "moved": true
   },
@@ -10422,7 +10411,7 @@
    "text": "কিছু",
    "start": 740.36,
    "end": 740.58,
-   "prob": 0.978,
+   "prob": 0.979,
    "pass2": true,
    "moved": true
   },
@@ -10430,21 +10419,28 @@
    "text": "দির",
    "start": 740.58,
    "end": 740.68,
-   "prob": 0.83,
+   "prob": 0.831,
    "pass2": true
   },
   {
-   "text": "পরশুন্লাম",
+   "text": "পরশুন",
    "start": 740.68,
-   "end": 741.24,
-   "prob": 0.849,
+   "end": 741.08,
+   "prob": 0.808,
    "pass2": true
   },
   {
-   "text": "গুরোস",
-   "start": 741.24,
-   "end": 741.76,
-   "prob": 0.674,
+   "text": "লাম",
+   "start": 741.08,
+   "end": 741.26,
+   "prob": 0.908,
+   "pass2": true
+  },
+  {
+   "text": "গুরূদু�",
+   "start": 741.26,
+   "end": 741.78,
+   "prob": 0.639,
    "pass2": true
   },
   {
@@ -10504,15 +10500,15 @@
    "text": "দেখাই",
    "start": 753.76,
    "end": 754.1,
-   "prob": 0.927,
+   "prob": 0.926,
    "pass2": true,
    "moved": true
   },
   {
    "text": "সি",
    "start": 754.1,
-   "end": 754.26,
-   "prob": 0.82,
+   "end": 754.24,
+   "prob": 0.839,
    "pass2": true
   },
   {
@@ -10538,7 +10534,7 @@
    "text": "হা",
    "start": 756.58,
    "end": 756.9,
-   "prob": 0.894,
+   "prob": 0.889,
    "pass2": true,
    "moved": true
   },
@@ -10614,7 +10610,7 @@
    "text": "আসে",
    "start": 762.79,
    "end": 762.99,
-   "prob": 0.936,
+   "prob": 0.93,
    "pass2": true,
    "moved": true
   },
@@ -12122,7 +12118,7 @@
    "text": "তোবে",
    "start": 874.47,
    "end": 874.83,
-   "prob": 0.917,
+   "prob": 0.931,
    "pass2": true,
    "moved": true
   },
@@ -12130,14 +12126,14 @@
    "text": "আমার",
    "start": 874.83,
    "end": 875.35,
-   "prob": 0.973,
+   "prob": 0.976,
    "pass2": true
   },
   {
-   "text": "নিজ্রীরভুকৃ",
+   "text": "নিজ্রীরভুকৃর",
    "start": 875.35,
-   "end": 876.05,
-   "prob": 0.759,
+   "end": 876.11,
+   "prob": 0.769,
    "pass2": true
   },
   {
@@ -12247,14 +12243,14 @@
    "text": "জিগাইলাব,",
    "start": 889.45,
    "end": 889.91,
-   "prob": 0.87,
+   "prob": 0.872,
    "pass2": true
   },
   {
    "text": "চা",
    "start": 890.56,
    "end": 890.64,
-   "prob": 0.967,
+   "prob": 0.963,
    "pass2": true,
    "clamped": true,
    "moved": true
@@ -12263,42 +12259,42 @@
    "text": "-চ্যা",
    "start": 890.67,
    "end": 890.83,
-   "prob": 0.708,
+   "prob": 0.713,
    "pass2": true
   },
   {
    "text": "যেনির",
    "start": 890.83,
    "end": 891.33,
-   "prob": 0.626,
+   "prob": 0.625,
    "pass2": true
   },
   {
    "text": "পতৃ",
    "start": 891.33,
    "end": 891.55,
-   "prob": 0.79,
+   "prob": 0.8,
    "pass2": true
   },
   {
    "text": "গুছা",
    "start": 891.55,
    "end": 891.79,
-   "prob": 0.981,
+   "prob": 0.979,
    "pass2": true
   },
   {
    "text": "'ই",
    "start": 891.79,
-   "end": 891.85,
-   "prob": 0.496,
+   "end": 891.87,
+   "prob": 0.519,
    "pass2": true
   },
   {
    "text": "স৆ন।",
-   "start": 891.85,
+   "start": 891.87,
    "end": 892.1,
-   "prob": 0.7,
+   "prob": 0.691,
    "pass2": true,
    "clamped": true
   },
@@ -12364,44 +12360,44 @@
   {
    "text": "ঘারের",
    "start": 897.91,
-   "end": 898.27,
-   "prob": 0.9,
+   "end": 898.29,
+   "prob": 0.908,
    "pass2": true,
    "moved": true
   },
   {
    "text": "ভিতোরি",
-   "start": 898.27,
+   "start": 898.29,
    "end": 898.57,
-   "prob": 0.866,
+   "prob": 0.862,
    "pass2": true
   },
   {
    "text": "গিবা",
    "start": 898.57,
    "end": 898.77,
-   "prob": 0.724,
+   "prob": 0.722,
    "pass2": true
   },
   {
    "text": "কাঠ্যুর",
    "start": 898.77,
    "end": 899.27,
-   "prob": 0.791,
+   "prob": 0.792,
    "pass2": true
   },
   {
    "text": "বৎকৃসটা'",
    "start": 899.27,
    "end": 899.65,
-   "prob": 0.669,
+   "prob": 0.667,
    "pass2": true
   },
   {
-   "text": "খুললৈম।",
+   "text": "খুলল৉ম।",
    "start": 899.65,
    "end": 900.03,
-   "prob": 0.735,
+   "prob": 0.75,
    "pass2": true,
    "clamped": true
   },
@@ -12409,7 +12405,7 @@
    "text": "হূযা,",
    "start": 900.99,
    "end": 901.31,
-   "prob": 0.486,
+   "prob": 0.485,
    "pass2": true,
    "moved": true
   },
@@ -12417,35 +12413,35 @@
    "text": "এক",
    "start": 901.35,
    "end": 901.43,
-   "prob": 0.747,
+   "prob": 0.748,
    "pass2": true
   },
   {
    "text": "পুর",
    "start": 901.43,
    "end": 901.77,
-   "prob": 0.744,
+   "prob": 0.751,
    "pass2": true
   },
   {
    "text": "-ক",
    "start": 901.77,
    "end": 901.97,
-   "prob": 0.468,
+   "prob": 0.473,
    "pass2": true
   },
   {
    "text": "'হা",
    "start": 901.97,
    "end": 902.19,
-   "prob": 0.646,
+   "prob": 0.656,
    "pass2": true
   },
   {
    "text": "-তা।",
    "start": 902.19,
    "end": 902.41,
-   "prob": 0.711,
+   "prob": 0.722,
    "pass2": true,
    "clamped": true
   },
@@ -12890,7 +12886,7 @@
    "text": "কোইলেন",
    "start": 941.47,
    "end": 941.77,
-   "prob": 0.879,
+   "prob": 0.874,
    "pass2": true,
    "moved": true
   },
