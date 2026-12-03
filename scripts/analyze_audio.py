@@ -123,6 +123,12 @@ def tokens(text):
 
 # ----------------------------------------------------------------------------- asr
 def run_asr():
+    cache = OUT / "asr_words.json"
+    if "--reuse-asr" in sys.argv and cache.exists():
+        d = json.loads(cache.read_text(encoding="utf-8"))
+        lines = d.get("segments", [])
+        print("reusing cached ASR words:", len(d["words"]), flush=True)
+        return d["words"], lines, d["info"]
     from faster_whisper import WhisperModel
     model = WhisperModel("large-v3", device="cpu", compute_type="int8", cpu_threads=4)
     segs, info = model.transcribe(
@@ -140,6 +146,11 @@ def run_asr():
                                   prob=round(float(w.probability), 3)))
     return words, lines, dict(model="faster-whisper large-v3 int8 cpu", language=info.language,
                               duration=round(float(info.duration), 3))
+
+
+def save_asr(words, lines, ainfo):
+    (OUT / "asr_words.json").write_text(json.dumps(dict(info=ainfo, segments=lines, words=words),
+                                                     ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 # ----------------------------------------------------------------------------- align
@@ -228,7 +239,7 @@ def main():
 
     words, lines, ainfo = run_asr()
     print(f"asr words={len(words)} segments={len(lines)}", flush=True)
-    (OUT / "asr_words.json").write_text(json.dumps(dict(info=ainfo, words=words), ensure_ascii=False, indent=1), encoding="utf-8")
+    save_asr(words, lines, ainfo)
     (OUT / "silence.json").write_text(json.dumps(dict(speech=[[round(a, 3), round(b, 3)] for a, b in speech],
                                                        silence=sil, stats=vstat), indent=1), encoding="utf-8")
 
