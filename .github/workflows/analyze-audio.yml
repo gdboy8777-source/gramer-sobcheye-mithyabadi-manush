@@ -1,0 +1,59 @@
+name: analyze-audio
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/analyze_audio.py"
+      - ".github/workflows/analyze-audio.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install --upgrade pip
+          pip install "numpy==2.2.6" "faster-whisper==1.1.1"
+
+      - name: Download the original narration (Release asset, checksum verified)
+        run: |
+          mkdir -p inputs
+          curl -fsSL -o inputs/NARRATION.wav \
+            "https://github.com/gdboy8777-source/gramer-sobcheye-mithyabadi-manush/releases/download/inputs-v1/NARRATION.wav"
+          echo "b18392f4e1335ce019c6a7e3437b6a751e0a92b34ef8742820bdc76eb020c0ac  inputs/NARRATION.wav" | sha256sum -c -
+          ffprobe -v error -show_entries stream=codec_name,sample_rate,channels,bits_per_sample:format=duration -of default=nw=1 inputs/NARRATION.wav
+
+      - name: Run audio analysis
+        run: python scripts/analyze_audio.py
+
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio-analysis
+          path: production/
+          retention-days: 30
+
+      - name: Commit timing data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add production
+          if git diff --quiet --staged; then
+            echo "no changes"
+          else
+            git commit -m "Audio analysis: ASR word proposals + script sentence alignment"
+            git push
+          fi
