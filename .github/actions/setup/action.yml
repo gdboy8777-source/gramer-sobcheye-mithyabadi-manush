@@ -41,8 +41,18 @@ runs:
           exit 0
         fi
         export DEBIAN_FRONTEND=noninteractive
+        apt_opts=(-o Acquire::ForceIPv4=true -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o Acquire::Retries=2)
+        # The image's own package lists are tried first. `apt-get update` is the
+        # step that stalls on a slow mirror (seen on 3 of 24 runners in one run)
+        # and it is not needed while the lists are fresh.
+        if timeout 600 sudo apt-get "${apt_opts[@]}" install -y -qq ffmpeg; then
+          ffmpeg -version | head -1
+          exit 0
+        fi
+        echo "install with the image's package lists failed; refreshing them"
         for attempt in 1 2 3; do
-          if timeout 600 sudo apt-get update -qq && timeout 900 sudo apt-get install -y -qq ffmpeg; then
+          if timeout 300 sudo apt-get "${apt_opts[@]}" update -qq \
+             && timeout 600 sudo apt-get "${apt_opts[@]}" install -y -qq ffmpeg; then
             ffmpeg -version | head -1
             exit 0
           fi
