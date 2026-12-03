@@ -1,0 +1,844 @@
+{
+ "note": "Single-narrator film: there is no direct-dialogue audio track. The narrator quotes characters; every mouth stays closed and no speech bubble is drawn. This file lists where quoted speech falls so reaction acting can be planned.",
+ "direct_dialogue": [],
+ "quoted_speech": [
+  {
+   "sentence": "S005",
+   "start": 23.71,
+   "end": 26.85,
+   "attribution": "একজন কইল,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S006",
+   "start": 27.48,
+   "end": 30.32,
+   "attribution": "শেষ বয়সেও কইত, পোলায় দুবাই থেইকা আসতেছে।",
+   "quoted": [],
+   "timing_confidence": "medium"
+  },
+  {
+   "sentence": "S007",
+   "start": 31.4,
+   "end": 34.4,
+   "attribution": "আরেকজন কইল,",
+   "quoted": [
+    "পোলা থাকলে বাপের জানাজায় আইত না?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S020",
+   "start": 85.36,
+   "end": 87.25,
+   "attribution": "জলিল জিগাইল,",
+   "quoted": [
+    "কী খাতির চাচা?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S021",
+   "start": 87.87,
+   "end": 95.79,
+   "attribution": "কুদ্দুস চাচা কইলেন,",
+   "quoted": [
+    "এত খাতির যে একদিন মন্ত্রী নিজেই আমারে ফোন দিয়া কইল, কুদ্দুস ভাই, আপনারে ছাড়া আমার চলে না।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S022",
+   "start": 96.83,
+   "end": 99.71,
+   "attribution": "জলিল কইল,",
+   "quoted": [
+    "মন্ত্রী সাহেবরে একদিন চা খাওয়াইতে নিয়া আইয়েন।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S023",
+   "start": 100.46,
+   "end": 103.49,
+   "attribution": "চাচা কইলেন,",
+   "quoted": [
+    "তোর এই দোকান দেইখা উনি আবার মন্ত্রী থাকবেন?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S034",
+   "start": 134.54,
+   "end": 140.95,
+   "attribution": "একদিন জলিল মিয়া কইছিল,",
+   "quoted": [
+    "চাচা, পোলাডা তো আপনারে টাকা পাঠায়, নিজের জন্য একটা ভালো জামা কিনেন না ক্যান?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S035",
+   "start": 141.87,
+   "end": 144.96,
+   "attribution": "কুদ্দুস চাচা কইছিলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S036",
+   "start": 145.61,
+   "end": 147.28,
+   "attribution": "পোলায় আইলে ওরে দিতে হইব না?",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S042",
+   "start": 167.26,
+   "end": 170.51,
+   "attribution": "সন্ধ্যায় বাড়ি ফিরলে জিগাইত,",
+   "quoted": [
+    "স্কুলে খাইছস?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S043",
+   "start": 171.41,
+   "end": 172.09,
+   "attribution": "আমি কইতাম,",
+   "quoted": [
+    "হ।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S050",
+   "start": 191.01,
+   "end": 193.83,
+   "attribution": "কইত,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S051",
+   "start": 194.39,
+   "end": 195.38,
+   "attribution": "তুই পড়াশোনা কর।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S065",
+   "start": 235.91,
+   "end": 238.53,
+   "attribution": "আমারে বইসা থাকতে দেইখা কইল,",
+   "quoted": [
+    "ঘুমাস নাই ক্যান?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S066",
+   "start": 239.5,
+   "end": 241.64,
+   "attribution": "আমি কইলাম,",
+   "quoted": [
+    "ঘুম আসতেছে না।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S068",
+   "start": 244.83,
+   "end": 249.36,
+   "attribution": "তারপর কইল,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S069",
+   "start": 249.99,
+   "end": 251.21,
+   "attribution": "আমার লাইগা চিন্তা করিস না।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S108",
+   "start": 362.03,
+   "end": 366.08,
+   "attribution": "হেড স্যার আমারে ডাইকা জিগাইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S109",
+   "start": 366.82,
+   "end": 367.72,
+   "attribution": "টাকার খবর জানস?",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S111",
+   "start": 370.66,
+   "end": 373.53,
+   "attribution": "স্যার আবার জিগাইলেন,",
+   "quoted": [
+    "তুই নিছস?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S113",
+   "start": 376.89,
+   "end": 381.9,
+   "attribution": "একজন পিছন থেইকা কইল,",
+   "quoted": [
+    "গরিবের ছেলে, সুযোগ পাইয়া হাত পরিষ্কার করছে।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S114",
+   "start": 382.82,
+   "end": 386.66,
+   "attribution": "আরেকজন কইল,",
+   "quoted": [
+    "এই জন্যই কাউরে বেশি বিশ্বাস করতে নাই।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S118",
+   "start": 400.88,
+   "end": 403.69,
+   "attribution": "কইলেন,",
+   "quoted": [
+    "টাকাডা আমি নিছি।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S119",
+   "start": 404.81,
+   "end": 406.96,
+   "attribution": "হেড স্যার অবাক হইয়া জিগাইলেন,",
+   "quoted": [
+    "আপনি?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S120",
+   "start": 407.28,
+   "end": 410.11,
+   "attribution": "চাচা কইলেন,",
+   "quoted": [
+    "হ।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S121",
+   "start": 411.49,
+   "end": 412.03,
+   "attribution": "",
+   "quoted": [
+    "ক্যান নিছেন?"
+   ],
+   "timing_confidence": "medium"
+  },
+  {
+   "sentence": "S122",
+   "start": 413.17,
+   "end": 414.13,
+   "attribution": "",
+   "quoted": [
+    "টাকার দরকার আছিল।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S123",
+   "start": 415.13,
+   "end": 417.31,
+   "attribution": "",
+   "quoted": [
+    "গরিব পোলাপানের পরীক্ষার টাকা চুরি করলেন?"
+   ],
+   "timing_confidence": "low"
+  },
+  {
+   "sentence": "S125",
+   "start": 421.16,
+   "end": 423.59,
+   "attribution": "স্যার কইলেন,",
+   "quoted": [
+    "পুলিশে খবর দিতে হইব।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S126",
+   "start": 424.52,
+   "end": 426.73,
+   "attribution": "চাচা কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S127",
+   "start": 427.54,
+   "end": 428.42,
+   "attribution": "টাকাডা ফেরত দিমু।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S132",
+   "start": 444.97,
+   "end": 451.32,
+   "attribution": "জলিলের দোকানে একজন কইল,",
+   "quoted": [
+    "বুইড়া বয়সে আইসা গরিব পোলাপানের টাকা মারে, লজ্জাও করে না!"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S140",
+   "start": 470.16,
+   "end": 471.64,
+   "attribution": "আমারে দেইখা কইলেন,",
+   "quoted": [
+    "বস।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S141",
+   "start": 472.67,
+   "end": 475.28,
+   "attribution": "আমি বসার পর তিনি জিগাইলেন,",
+   "quoted": [
+    "তোর মা কেমন আছে?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S144",
+   "start": 480.98,
+   "end": 484.57,
+   "attribution": "কিছুক্ষণ পর কইলেন,",
+   "quoted": [
+    "টাকাডা তুই নিছস, না?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S146",
+   "start": 488.1,
+   "end": 492.27,
+   "attribution": "তিনি কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S148",
+   "start": 497.27,
+   "end": 498.85,
+   "attribution": "হাতে তোর মায়ের প্রেসক্রিপশন আছিল।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S150",
+   "start": 501.63,
+   "end": 503.8,
+   "attribution": "চাচা জিগাইলেন,",
+   "quoted": [
+    "কত টাকা নিছস?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S151",
+   "start": 504.72,
+   "end": 506.65,
+   "attribution": "আমি কইলাম,",
+   "quoted": [
+    "আট হাজার।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S152",
+   "start": 507.83,
+   "end": 508.69,
+   "attribution": "",
+   "quoted": [
+    "কী করলি টাকাডা?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S153",
+   "start": 509.92,
+   "end": 511.02,
+   "attribution": "",
+   "quoted": [
+    "মায়ের চিকিৎসা করাইছি।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S155",
+   "start": 514.99,
+   "end": 519.06,
+   "attribution": "তারপর উঠানের দিকে চাইয়া কইলেন,",
+   "quoted": [
+    "আমারও একটা পোলা আছিল।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S168",
+   "start": 562.52,
+   "end": 566.11,
+   "attribution": "তিনি কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S169",
+   "start": 567.16,
+   "end": 569.72,
+   "attribution": "কইছিলাম, চুরি করছস, আবার মিথ্যা কস!",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S181",
+   "start": 603.02,
+   "end": 607.07,
+   "attribution": "মারা যাওনের আগের রাতেও কুদ্দুস চাচারে জিগাইছিল,",
+   "quoted": [
+    "পোলাডা কি আইল?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S182",
+   "start": 607.8,
+   "end": 609.44,
+   "attribution": "চাচা কইছিলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S183",
+   "start": 609.94,
+   "end": 610.46,
+   "attribution": "খবর দিছে।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S186",
+   "start": 616.89,
+   "end": 619.24,
+   "attribution": "আমি জিগাইলাম,",
+   "quoted": [
+    "বাবুর কোনো খবর পান নাই?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S188",
+   "start": 621.43,
+   "end": 625.46,
+   "attribution": "তারপর কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S190",
+   "start": 627.23,
+   "end": 628.69,
+   "attribution": "ডাকতে গিয়া থাইমা গেছিলাম।",
+   "quoted": [],
+   "timing_confidence": "medium"
+  },
+  {
+   "sentence": "S191",
+   "start": 629.51,
+   "end": 630.14,
+   "attribution": "",
+   "quoted": [
+    "ক্যান ডাকেন নাই?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S193",
+   "start": 632.58,
+   "end": 635.09,
+   "attribution": "",
+   "quoted": [
+    "যদি চিনে ফেলে আবার মুখ ফিরাইয়া নেয়?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S195",
+   "start": 638.18,
+   "end": 641.83,
+   "attribution": "অনেকক্ষণ পর বললেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S198",
+   "start": 647.29,
+   "end": 653.45,
+   "attribution": "কিন্তু তোরে যদি সবাই চোর কইয়া দূরে সরাইয়া দেয়, তুই আর কোনোদিন এই ভুল থেইকা বাইর হইতে পারবি না।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S200",
+   "start": 656.84,
+   "end": 660.58,
+   "attribution": "তিনি কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S201",
+   "start": 661.24,
+   "end": 663.21,
+   "attribution": "তোর বেলায় ওই ভুলটা করতে চাই নাই।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S214",
+   "start": 695.29,
+   "end": 697.83,
+   "attribution": "কইলেন,",
+   "quoted": [
+    "আমার দেনা তুই শোধ করবি কেমনে?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S215",
+   "start": 698.74,
+   "end": 702.24,
+   "attribution": "আমি বললাম,",
+   "quoted": [
+    "চাচা, আপনার জমিটা তো আমার জন্য বিক্রি হইছে।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S216",
+   "start": 703.06,
+   "end": 704.92,
+   "attribution": "তিনি বললেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S218",
+   "start": 706.78,
+   "end": 708.13,
+   "attribution": "তোর জীবনটা আগে ঠিক কর।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S225",
+   "start": 727.22,
+   "end": 729.95,
+   "attribution": "আমি জিগাইলাম,",
+   "quoted": [
+    "চাচা, এইটা সেলাই করাইবেন?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S226",
+   "start": 730.61,
+   "end": 731.14,
+   "attribution": "তিনি কইলেন,",
+   "quoted": [
+    "হ।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S227",
+   "start": 731.53,
+   "end": 734.98,
+   "attribution": "আমি বললাম,",
+   "quoted": [
+    "নতুন একটা কিনলেই তো পারেন।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S228",
+   "start": 735.59,
+   "end": 737.79,
+   "attribution": "তিনি কইলেন,",
+   "quoted": [
+    "এইটা বাবুর শার্ট।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S233",
+   "start": 749.44,
+   "end": 751.97,
+   "attribution": "আমি কইলাম,",
+   "quoted": [
+    "চাচা, ডাক্তার দেখাইছেন?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S234",
+   "start": 752.71,
+   "end": 754.29,
+   "attribution": "তিনি কইলেন,",
+   "quoted": [
+    "দেখাইছি।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S235",
+   "start": 754.99,
+   "end": 755.74,
+   "attribution": "",
+   "quoted": [
+    "ওষুধ খাইতেছেন?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S236",
+   "start": 755.74,
+   "end": 755.84,
+   "attribution": "",
+   "quoted": [
+    "হ।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S237",
+   "start": 756.58,
+   "end": 761.09,
+   "attribution": "একটু পরে জিগাইলেন,",
+   "quoted": [
+    "তোর স্কুলে গরিব পোলাপান আছে?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S238",
+   "start": 761.81,
+   "end": 762.42,
+   "attribution": "আমি কইলাম,",
+   "quoted": [
+    "আছে।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S239",
+   "start": 762.79,
+   "end": 766.18,
+   "attribution": "",
+   "quoted": [
+    "পরীক্ষার ফরম ফিলাপ করতে পারে না, এমন কেউ?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S240",
+   "start": 767.21,
+   "end": 767.81,
+   "attribution": "",
+   "quoted": [
+    "আছে চাচা।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S242",
+   "start": 770.87,
+   "end": 773.4,
+   "attribution": "তারপর কইলেন,",
+   "quoted": [
+    "একদিন তোর স্কুলে যামু।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S243",
+   "start": 774.25,
+   "end": 776.38,
+   "attribution": "আমি কইলাম,",
+   "quoted": [
+    "শরীর ভালো হইলে যাইয়েন।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S249",
+   "start": 791.57,
+   "end": 796.21,
+   "attribution": "একজন কইল,",
+   "quoted": [
+    "পোলাটা যদি সত্যিই দুবাই থাকত, খবর পাইত না?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S251",
+   "start": 799.42,
+   "end": 802.33,
+   "attribution": "কইলাম,",
+   "quoted": [
+    "কুদ্দুস চাচার কোনো পোলা দুবাই থাকে না।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S253",
+   "start": 805.03,
+   "end": 807.47,
+   "attribution": "আমি কইলাম,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S259",
+   "start": 822.2,
+   "end": 823.27,
+   "attribution": "আর কোনোদিন ফেরে নাই।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S260",
+   "start": 824.91,
+   "end": 827.59,
+   "attribution": "জলিল মিয়া কইল,",
+   "quoted": [
+    "তুই এসব জানলি কেমনে?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S262",
+   "start": 831.06,
+   "end": 835.39,
+   "attribution": "তারপর কইলাম,",
+   "quoted": [
+    "কারণ, আট হাজার টাকা আমিও চুরি করছিলাম।"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S264",
+   "start": 839.56,
+   "end": 843.4,
+   "attribution": "আমি কইলাম,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S268",
+   "start": 850.09,
+   "end": 853.7,
+   "attribution": "নিজের শেষ জমিটুকু বিক্রি কইরা টাকা ফেরত দিছিলেন।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S279",
+   "start": 889.31,
+   "end": 892.1,
+   "attribution": "আমি জিগাইলাম,",
+   "quoted": [
+    "চাচার জিনিসপত্র গুছাইছেন?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S280",
+   "start": 893.07,
+   "end": 895.31,
+   "attribution": "খালা কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S281",
+   "start": 895.88,
+   "end": 896.85,
+   "attribution": "কয়েকটা কাপড়চোপড়।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S292",
+   "start": 922.44,
+   "end": 926.11,
+   "attribution": "হালিমা খালা দরজায় দাঁড়াইয়া কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S293",
+   "start": 926.84,
+   "end": 929.41,
+   "attribution": "কুদ্দুস কইত, বাবু আইলে শার্টডা দেখাইব।",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S295",
+   "start": 933.76,
+   "end": 938.58,
+   "attribution": "তারপর জিগাইলাম,",
+   "quoted": [
+    "খালা, চাচা কি কোনোদিন বাবুর ঠিকানা পাইছিল?"
+   ],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S297",
+   "start": 941.47,
+   "end": 942.88,
+   "attribution": "কইলেন,",
+   "quoted": [],
+   "timing_confidence": "high"
+  },
+  {
+   "sentence": "S298",
+   "start": 943.15,
+   "end": 944.97,
+   "attribution": "শুধু কইত, একদিন আইব।",
+   "quoted": [],
+   "timing_confidence": "high"
+  }
+ ]
+}

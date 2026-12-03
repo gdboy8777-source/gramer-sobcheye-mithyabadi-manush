@@ -1,0 +1,5632 @@
+{
+ "fps": 24,
+ "total_frames": 23198,
+ "duration": 966.583,
+ "audio_duration": 966.57,
+ "audio_sha256": "b18392f4e1335ce019c6a7e3437b6a751e0a92b34ef8742820bdc76eb020c0ac",
+ "authority": "The narration WAV is the timing authority. Sentence times are ASR-derived proposals, not a listening review.",
+ "decisions": [
+  "Spoken script text is the narration text of record; storyboard cues that differ are kept verbatim and flagged.",
+  "Shot 43 follows the audio: 41a -> 43 -> 41b -> 42 -> 44.",
+  "Shots 14, 35 and 60 are kept; 14 and 35 are timed on the spoken passages their pictures match (S034-S037, S131-S135); 60 is a silent insert inside S245."
+ ],
+ "cut_rule": "Cut at the middle of the measured silence between two units; if the narration runs on without a pause, cut at the sentence (or word) boundary and flag it. Every boundary is quantised to 24 fps.",
+ "title_speech": {
+  "start": 0.0,
+  "end": 2.12,
+  "text": "গ্রামের সবচেয়ে মিথ্যাবাদী মানুষ।",
+  "note": "Spoken before S001; not a script sentence."
+ },
+ "shot_count": 70,
+ "timeline_entries": 71,
+ "beat_count": 136,
+ "new_coverage_beats": 6,
+ "open_questions": 9,
+ "shots": [
+  {
+   "order": 1,
+   "shot": 1,
+   "part": "",
+   "label": "01",
+   "title": "কবরস্থান",
+   "start_frame": 0,
+   "end_frame": 153,
+   "frames": 153,
+   "start": 0.0,
+   "end": 6.375,
+   "duration": 6.375,
+   "cut_in": null,
+   "cut_inside_speech": false,
+   "storyboard_cue": "কুদ্দুস চাচার জানাজায় মানুষ হইছিল এগারো জন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S001"
+   ],
+   "sentences": [
+    "S001"
+   ],
+   "sentence_count": 1,
+   "speech_start": 3.37,
+   "speech_end": 5.9,
+   "speech_seconds": 2.53,
+   "chars": 37,
+   "chars_per_second": 14.6,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "title",
+     "start_frame": 0,
+     "end_frame": 66,
+     "frames": 66,
+     "start": 0.0,
+     "end": 2.75,
+     "duration": 2.75,
+     "cut_in": {
+      "time": 0.0,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the spoken title 'গ্রামের সবচেয়ে মিথ্যাবাদী মানুষ।' (0.00-2.12 s, not a script sentence) plays over the opening",
+     "needs_new_coverage": false,
+     "open_question": "the storyboard has no title card: title over the cemetery wide as the first picture, or a separate title card?"
+    },
+    {
+     "range": "S001-S001",
+     "start_frame": 66,
+     "end_frame": 153,
+     "frames": 87,
+     "start": 2.75,
+     "end": 6.375,
+     "duration": 3.625,
+     "cut_in": {
+      "time": 2.745,
+      "rule": "pause_mid",
+      "pause": 1.25
+     },
+     "cut_inside_speech": false,
+     "coverage": "cemetery establishing wide, exactly eleven attendees, camera fixed (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "open_question"
+   ],
+   "note": "The narration opens with the film title before S001."
+  },
+  {
+   "order": 2,
+   "shot": 2,
+   "part": "",
+   "label": "02",
+   "title": "মানুষ গোনা",
+   "start_frame": 153,
+   "end_frame": 424,
+   "frames": 271,
+   "start": 6.375,
+   "end": 17.667,
+   "duration": 11.292,
+   "cut_in": {
+    "time": 6.38,
+    "rule": "pause_mid",
+    "pause": 0.96
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমি নিজে গুনছিলাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S002"
+   ],
+   "sentences": [
+    "S002",
+    "S003"
+   ],
+   "sentence_count": 2,
+   "speech_start": 6.86,
+   "speech_end": 17.1,
+   "speech_seconds": 10.24,
+   "chars": 100,
+   "chars_per_second": 9.8,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S002-S003",
+     "start_frame": 153,
+     "end_frame": 365,
+     "frames": 212,
+     "start": 6.375,
+     "end": 15.208,
+     "duration": 8.833,
+     "cut_in": {
+      "time": 6.38,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed's POV of the attendees while the count begins (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S003@আর-S003",
+     "start_frame": 365,
+     "end_frame": 424,
+     "frames": 59,
+     "start": 15.208,
+     "end": 17.667,
+     "duration": 2.458,
+     "cut_in": {
+      "time": 15.22,
+      "rule": "word_boundary:আর",
+      "pause": 0.0
+     },
+     "cut_inside_speech": true,
+     "coverage": "cut to Rashed's profile close-up at 'আর বাকি চারজন আত্মীয়' (storyboard: POV, then profile close-up; the cut point is a proposal)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 3,
+   "shot": 3,
+   "part": "",
+   "label": "03",
+   "title": "জানাজার পর মানুষের আলোচনা",
+   "start_frame": 424,
+   "end_frame": 555,
+   "frames": 131,
+   "start": 17.667,
+   "end": 23.125,
+   "duration": 5.458,
+   "cut_in": {
+    "time": 17.68,
+    "rule": "pause_mid",
+    "pause": 1.16
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "জানাজা শেষে মানুষজন কবরস্থানের পাশেই দাঁড়াইয়া কথা কইতেছিল।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S004"
+   ],
+   "sentences": [
+    "S004"
+   ],
+   "sentence_count": 1,
+   "speech_start": 18.26,
+   "speech_end": 22.51,
+   "speech_seconds": 4.25,
+   "chars": 52,
+   "chars_per_second": 12.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S004-S004",
+     "start_frame": 424,
+     "end_frame": 555,
+     "frames": 131,
+     "start": 17.667,
+     "end": 23.125,
+     "duration": 5.458,
+     "cut_in": {
+      "time": 17.68,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "two villagers talking beside the cemetery after the janaza; the grave and the others behind (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 4,
+   "shot": 4,
+   "part": "",
+   "label": "04",
+   "title": "পোলার দুবাই যাওয়া",
+   "start_frame": 555,
+   "end_frame": 906,
+   "frames": 351,
+   "start": 23.125,
+   "end": 37.75,
+   "duration": 14.625,
+   "cut_in": {
+    "time": 23.11,
+    "rule": "pause_mid",
+    "pause": 1.2
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বুইড়া তো সারাজীবন মিথ্যা কইয়া গেল। শেষ বয়সেও কইত, পোলায় দুবাই থেইকা আসতেছে।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S005",
+    "S006"
+   ],
+   "sentences": [
+    "S005",
+    "S006",
+    "S007",
+    "S008"
+   ],
+   "sentence_count": 4,
+   "speech_start": 23.71,
+   "speech_end": 37.18,
+   "speech_seconds": 10.66,
+   "chars": 131,
+   "chars_per_second": 12.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S005-S006",
+     "start_frame": 555,
+     "end_frame": 741,
+     "frames": 186,
+     "start": 23.125,
+     "end": 30.875,
+     "duration": 7.75,
+     "cut_in": {
+      "time": 23.11,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "first speaker in the foreground, two men behind, Jalil beside them: palm turned up, a small laugh (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S007-S007",
+     "start_frame": 741,
+     "end_frame": 839,
+     "frames": 98,
+     "start": 30.875,
+     "end": 34.958,
+     "duration": 4.083,
+     "cut_in": {
+      "time": 30.86,
+      "rule": "pause_mid",
+      "pause": 1.08
+     },
+     "cut_inside_speech": false,
+     "coverage": "second speaker: 'পোলা থাকলে বাপের জানাজায় আইত না?'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S008-S008",
+     "start_frame": 839,
+     "end_frame": 906,
+     "frames": 67,
+     "start": 34.958,
+     "end": 37.75,
+     "duration": 2.792,
+     "cut_in": {
+      "time": 34.95,
+      "rule": "pause_mid",
+      "pause": 1.1
+     },
+     "cut_inside_speech": false,
+     "coverage": "Jalil's reaction (storyboard: medium group shot, then Jalil's reaction)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 5,
+   "shot": 5,
+   "part": "",
+   "label": "05",
+   "title": "রাশেদের নীরবতা",
+   "start_frame": 906,
+   "end_frame": 1652,
+   "frames": 746,
+   "start": 37.75,
+   "end": 68.833,
+   "duration": 31.083,
+   "cut_in": {
+    "time": 37.755,
+    "rule": "pause_mid",
+    "pause": 1.15
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমি তখন কবরের পাশে দাঁড়াইয়া ছিলাম। কিছু বললাম না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S009",
+    "S010"
+   ],
+   "sentences": [
+    "S009",
+    "S010",
+    "S011",
+    "S012",
+    "S013",
+    "S014"
+   ],
+   "sentence_count": 6,
+   "speech_start": 38.33,
+   "speech_end": 68.11,
+   "speech_seconds": 24.87,
+   "chars": 285,
+   "chars_per_second": 11.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S009-S010",
+     "start_frame": 906,
+     "end_frame": 1016,
+     "frames": 110,
+     "start": 37.75,
+     "end": 42.333,
+     "duration": 4.583,
+     "cut_in": {
+      "time": 37.755,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "over Rashed's shoulder: the grave in the middle ground; he lowers his head (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S011-S012",
+     "start_frame": 1016,
+     "end_frame": 1155,
+     "frames": 139,
+     "start": 42.333,
+     "end": 48.125,
+     "duration": 5.792,
+     "cut_in": {
+      "time": 42.33,
+      "rule": "pause_mid",
+      "pause": 1.06
+     },
+     "cut_inside_speech": false,
+     "coverage": "his right hand slowly closes into a fist and relaxes; no crying (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S013-S014@টাকাটা",
+     "start_frame": 1155,
+     "end_frame": 1596,
+     "frames": 441,
+     "start": 48.125,
+     "end": 66.5,
+     "duration": 18.375,
+     "cut_in": {
+      "time": 48.14,
+      "rule": "pause_mid",
+      "pause": 1.1
+     },
+     "cut_inside_speech": false,
+     "coverage": "he stands still: the long hold on one composition",
+     "needs_new_coverage": false,
+     "open_question": "about 18 s on one composition: approve a slow push-in toward the grave (camera move, not a cut)?"
+    },
+    {
+     "range": "S014@টাকাটা-S014",
+     "start_frame": 1596,
+     "end_frame": 1652,
+     "frames": 56,
+     "start": 66.5,
+     "end": 68.833,
+     "duration": 2.333,
+     "cut_in": {
+      "time": 66.5,
+      "rule": "word_boundary:টাকাটা",
+      "pause": 0.0
+     },
+     "cut_inside_speech": true,
+     "coverage": "close insert of a small round clump of grave soil, then match cut to the tea-cup rim (storyboard transition)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "long_hold",
+    "open_question"
+   ],
+   "note": "Inner narration over one composition; the longest hold of the film."
+  },
+  {
+   "order": 6,
+   "shot": 6,
+   "part": "",
+   "label": "06",
+   "title": "বাজার প্রতিষ্ঠা",
+   "start_frame": 1652,
+   "end_frame": 1744,
+   "frames": 92,
+   "start": 68.833,
+   "end": 72.667,
+   "duration": 3.833,
+   "cut_in": {
+    "time": 68.83,
+    "rule": "pause_mid",
+    "pause": 1.44
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "কুদ্দুস চাচারে চিনত না, এমন মানুষ আমাগো গ্রামে আছিল না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S015"
+   ],
+   "sentences": [
+    "S015"
+   ],
+   "sentence_count": 1,
+   "speech_start": 69.55,
+   "speech_end": 72.31,
+   "speech_seconds": 2.76,
+   "chars": 44,
+   "chars_per_second": 15.9,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S015-S015",
+     "start_frame": 1652,
+     "end_frame": 1744,
+     "frames": 92,
+     "start": 68.833,
+     "end": 72.667,
+     "duration": 3.833,
+     "cut_in": {
+      "time": 68.83,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "tea-cup rim (match cut from the soil clump), then the bazaar establishing wide: stall on the right, Kuddus on the bench, Jalil behind the counter, two customers; slow reframing toward Kuddus (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 7,
+   "shot": 7,
+   "part": "",
+   "label": "07",
+   "title": "এক কাপ চা, দশ কাপ গল্প",
+   "start_frame": 1744,
+   "end_frame": 1899,
+   "frames": 155,
+   "start": 72.667,
+   "end": 79.125,
+   "duration": 6.458,
+   "cut_in": {
+    "time": 72.67,
+    "rule": "pause_mid",
+    "pause": 0.72
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "সকাল হইলেই তিনি বাজারের জলিলের চায়ের দোকানে গিয়া বসতেন। এক কাপ চা খাইতেন। আর গল্প করতেন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S016",
+    "S017",
+    "S018"
+   ],
+   "sentences": [
+    "S016",
+    "S017",
+    "S018"
+   ],
+   "sentence_count": 3,
+   "speech_start": 73.03,
+   "speech_end": 78.8,
+   "speech_seconds": 4.56,
+   "chars": 72,
+   "chars_per_second": 15.8,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S016-S017",
+     "start_frame": 1744,
+     "end_frame": 1867,
+     "frames": 123,
+     "start": 72.667,
+     "end": 77.792,
+     "duration": 5.125,
+     "cut_in": {
+      "time": 72.67,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "medium two-shot: Jalil pours from the kettle, Kuddus holds the cup with one hand, sips and puts it down (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S018-S018",
+     "start_frame": 1867,
+     "end_frame": 1899,
+     "frames": 32,
+     "start": 77.792,
+     "end": 79.125,
+     "duration": 1.333,
+     "cut_in": {
+      "time": 77.78,
+      "rule": "pause_mid",
+      "pause": 0.42
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus's small story gesture with his hand (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 8,
+   "shot": 8,
+   "part": "",
+   "label": "08",
+   "title": "মন্ত্রীর সঙ্গে বন্ধুত্ব",
+   "start_frame": 1899,
+   "end_frame": 2040,
+   "frames": 141,
+   "start": 79.125,
+   "end": 85.0,
+   "duration": 5.875,
+   "cut_in": {
+    "time": 79.135,
+    "rule": "pause_mid",
+    "pause": 0.67
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "একদিন কইলেন, ঢাকায় থাকনের সময় এক মন্ত্রীর লগে তাঁর খুব খাতির আছিল।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S019"
+   ],
+   "sentences": [
+    "S019"
+   ],
+   "sentence_count": 1,
+   "speech_start": 79.47,
+   "speech_end": 84.61,
+   "speech_seconds": 5.14,
+   "chars": 55,
+   "chars_per_second": 10.7,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S019-S019",
+     "start_frame": 1899,
+     "end_frame": 2040,
+     "frames": 141,
+     "start": 79.125,
+     "end": 85.0,
+     "duration": 5.875,
+     "cut_in": {
+      "time": 79.135,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus medium close-up, leaning forward, two listeners behind; index-finger emphasis; three-quarter view (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 9,
+   "shot": 9,
+   "part": "",
+   "label": "09",
+   "title": "জলিলের প্রশ্ন",
+   "start_frame": 2040,
+   "end_frame": 2101,
+   "frames": 61,
+   "start": 85.0,
+   "end": 87.542,
+   "duration": 2.542,
+   "cut_in": {
+    "time": 84.985,
+    "rule": "pause_mid",
+    "pause": 0.75
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "জলিল জিগাইল, কী খাতির চাচা?",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S020"
+   ],
+   "sentences": [
+    "S020"
+   ],
+   "sentence_count": 1,
+   "speech_start": 85.36,
+   "speech_end": 87.25,
+   "speech_seconds": 1.89,
+   "chars": 21,
+   "chars_per_second": 11.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S020-S020",
+     "start_frame": 2040,
+     "end_frame": 2101,
+     "frames": 61,
+     "start": 85.0,
+     "end": 87.542,
+     "duration": 2.542,
+     "cut_in": {
+      "time": 84.985,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Jalil's medium close-up over Kuddus's shoulder: head tilt, a hand on the counter, a suppressed smile; reaction only, no lip-sync (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 10,
+   "shot": 10,
+   "part": "",
+   "label": "10",
+   "title": "মন্ত্রীর ফোন",
+   "start_frame": 2101,
+   "end_frame": 2311,
+   "frames": 210,
+   "start": 87.542,
+   "end": 96.292,
+   "duration": 8.75,
+   "cut_in": {
+    "time": 87.56,
+    "rule": "pause_mid",
+    "pause": 0.62
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "এত খাতির যে একদিন মন্ত্রী নিজেই আমারে ফোন দিয়া কইল...",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S021"
+   ],
+   "sentences": [
+    "S021"
+   ],
+   "sentence_count": 1,
+   "speech_start": 87.87,
+   "speech_end": 95.79,
+   "speech_seconds": 7.92,
+   "chars": 88,
+   "chars_per_second": 11.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S021-S021",
+     "start_frame": 2101,
+     "end_frame": 2311,
+     "frames": 210,
+     "start": 87.542,
+     "end": 96.292,
+     "duration": 8.75,
+     "cut_in": {
+      "time": 87.56,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus's upper body: points to his own chest, then extends his hand forward; shoulder leaning (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 11,
+   "shot": 11,
+   "part": "",
+   "label": "11",
+   "title": "জলিলের ঠাট্টা",
+   "start_frame": 2311,
+   "end_frame": 2402,
+   "frames": 91,
+   "start": 96.292,
+   "end": 100.083,
+   "duration": 3.792,
+   "cut_in": {
+    "time": 96.31,
+    "rule": "pause_mid",
+    "pause": 1.04
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "জলিল কইল, মন্ত্রী সাহেবরে একদিন চা খাওয়াইতে নিয়া আইয়েন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S022"
+   ],
+   "sentences": [
+    "S022"
+   ],
+   "sentence_count": 1,
+   "speech_start": 96.83,
+   "speech_end": 99.71,
+   "speech_seconds": 2.88,
+   "chars": 48,
+   "chars_per_second": 16.7,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S022-S022",
+     "start_frame": 2311,
+     "end_frame": 2402,
+     "frames": 91,
+     "start": 96.292,
+     "end": 100.083,
+     "duration": 3.792,
+     "cut_in": {
+      "time": 96.31,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Jalil leans over the counter and gestures at the shop; Kuddus in the foreground; a short pause before Kuddus reacts (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 12,
+   "shot": 12,
+   "part": "",
+   "label": "12",
+   "title": "দোকান নিয়ে কুদ্দুসের উত্তর",
+   "start_frame": 2402,
+   "end_frame": 2562,
+   "frames": 160,
+   "start": 100.083,
+   "end": 106.75,
+   "duration": 6.667,
+   "cut_in": {
+    "time": 100.085,
+    "rule": "pause_mid",
+    "pause": 0.75
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "তোর এই দোকান দেইখা উনি আবার মন্ত্রী থাকবেন?",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S023"
+   ],
+   "sentences": [
+    "S023",
+    "S024",
+    "S025"
+   ],
+   "sentence_count": 3,
+   "speech_start": 100.46,
+   "speech_end": 106.41,
+   "speech_seconds": 4.41,
+   "chars": 63,
+   "chars_per_second": 14.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S023-S023",
+     "start_frame": 2402,
+     "end_frame": 2494,
+     "frames": 92,
+     "start": 100.083,
+     "end": 103.917,
+     "duration": 3.833,
+     "cut_in": {
+      "time": 100.085,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus's three-quarter face, Jalil behind: a smile at one corner of his mouth, one eyebrow raised; he puts the cup down (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S024-S025",
+     "start_frame": 2494,
+     "end_frame": 2562,
+     "frames": 68,
+     "start": 103.917,
+     "end": 106.75,
+     "duration": 2.833,
+     "cut_in": {
+      "time": 103.9,
+      "rule": "pause_mid",
+      "pause": 0.82
+     },
+     "cut_inside_speech": false,
+     "coverage": "someone behind laughs lightly; Kuddus laughs too",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 13,
+   "shot": 13,
+   "part": "",
+   "label": "13",
+   "title": "পোলার জন্য পাঞ্জাবি",
+   "start_frame": 2562,
+   "end_frame": 3214,
+   "frames": 652,
+   "start": 106.75,
+   "end": 133.917,
+   "duration": 27.167,
+   "cut_in": {
+    "time": 106.755,
+    "rule": "pause_mid",
+    "pause": 0.69
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "ঈদের আগে বাজারে গেলে একটা নতুন পাঞ্জাবি কিনতেন। মানুষ জিগাইলে কইতেন, পোলায় আইলে দিবেন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S032",
+    "S033"
+   ],
+   "sentences": [
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033"
+   ],
+   "sentence_count": 8,
+   "speech_start": 107.1,
+   "speech_end": 133.33,
+   "speech_seconds": 20.87,
+   "chars": 279,
+   "chars_per_second": 13.4,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S026-S031",
+     "start_frame": 2562,
+     "end_frame": 3042,
+     "frames": 480,
+     "start": 106.75,
+     "end": 126.75,
+     "duration": 20.0,
+     "cut_in": {
+      "time": 106.755,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "quiet bazaar picture named in shot 12's transition: Kuddus's claims about the son and the village's disbelief",
+     "needs_new_coverage": true,
+     "open_question": "the storyboard names the picture but no action: Kuddus on the bench telling the story to listeners who do not believe him?"
+    },
+    {
+     "range": "S032-S033",
+     "start_frame": 3042,
+     "end_frame": 3214,
+     "frames": 172,
+     "start": 126.75,
+     "end": 133.917,
+     "duration": 7.167,
+     "cut_in": {
+      "time": 126.745,
+      "rule": "pause_mid",
+      "pause": 1.19
+     },
+     "cut_inside_speech": false,
+     "coverage": "cloth shop: the new panjabi on a wooden hanger; Kuddus straightens it, takes it down and holds it to his chest (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "long_hold",
+    "new_coverage",
+    "open_question"
+   ],
+   "note": "The cue quotes S032-S033; the shot also carries S026-S031."
+  },
+  {
+   "order": 14,
+   "shot": 14,
+   "part": "",
+   "label": "14",
+   "title": "হাসির মাঝখানে একা",
+   "start_frame": 3214,
+   "end_frame": 3624,
+   "frames": 410,
+   "start": 133.917,
+   "end": 151.0,
+   "duration": 17.083,
+   "cut_in": {
+    "time": 133.935,
+    "rule": "pause_mid",
+    "pause": 1.21
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "তবু কেউ তাঁর কাছে এই কথা জিগাইত না।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "cue-line-not-spoken",
+   "cue_sentences": [
+    "S034",
+    "S035",
+    "S036",
+    "S037"
+   ],
+   "sentences": [
+    "S034",
+    "S035",
+    "S036",
+    "S037"
+   ],
+   "sentence_count": 4,
+   "speech_start": 134.54,
+   "speech_end": 150.45,
+   "speech_seconds": 13.09,
+   "chars": 159,
+   "chars_per_second": 12.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S034-S036",
+     "start_frame": 3214,
+     "end_frame": 3550,
+     "frames": 336,
+     "start": 133.917,
+     "end": 147.917,
+     "duration": 14.0,
+     "cut_in": {
+      "time": 133.935,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus alone at one end of the shop bench, the others busy at the other end; he looks at his cup, looks up once, looks back at the tea; static medium-wide with empty space (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S037-S037",
+     "start_frame": 3550,
+     "end_frame": 3624,
+     "frames": 74,
+     "start": 147.917,
+     "end": 151.0,
+     "duration": 3.083,
+     "cut_in": {
+      "time": 147.905,
+      "rule": "pause_mid",
+      "pause": 1.25
+     },
+     "cut_inside_speech": false,
+     "coverage": "the others laugh; no one looks at Kuddus",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:cue-line-not-spoken"
+   ],
+   "note": "The cue line is not spoken; the picture matches S034-S037 (owner decision)."
+  },
+  {
+   "order": 15,
+   "shot": 15,
+   "part": "",
+   "label": "15",
+   "title": "রহিমার সংসার",
+   "start_frame": 3624,
+   "end_frame": 3872,
+   "frames": 248,
+   "start": 151.0,
+   "end": 161.333,
+   "duration": 10.333,
+   "cut_in": {
+    "time": 150.98,
+    "rule": "pause_mid",
+    "pause": 1.06
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "তখন আমার বয়স সতেরো। বাপ ছোটবেলায় মারা গেছিল। মা মানুষের বাড়িতে কাজ কইরা আমারে বড় করছিল।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S038",
+    "S039",
+    "S040"
+   ],
+   "sentences": [
+    "S038",
+    "S039",
+    "S040"
+   ],
+   "sentence_count": 3,
+   "speech_start": 151.51,
+   "speech_end": 160.71,
+   "speech_seconds": 7.08,
+   "chars": 73,
+   "chars_per_second": 10.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S038-S040",
+     "start_frame": 3624,
+     "end_frame": 3872,
+     "frames": 248,
+     "start": 151.0,
+     "end": 161.333,
+     "duration": 10.333,
+     "cut_in": {
+      "time": 150.98,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "courtyard: bamboo fence, door, tubewell; Rahima tidies clothes with a small cloth bag; Rashed sits beside her with a school notebook; she looks at him once (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 16,
+   "shot": 16,
+   "part": "",
+   "label": "16",
+   "title": "মা ও ছেলের খাবার",
+   "start_frame": 3872,
+   "end_frame": 4289,
+   "frames": 417,
+   "start": 161.333,
+   "end": 178.708,
+   "duration": 17.375,
+   "cut_in": {
+    "time": 161.32,
+    "rule": "pause_mid",
+    "pause": 1.22
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "অভাব আছিল, কিন্তু মা কোনোদিন আমারে বুঝতে দিত না। সন্ধ্যায় বাড়ি ফিরলে জিগাইত, স্কুলে খাইছস?",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S041",
+    "S042"
+   ],
+   "sentences": [
+    "S041",
+    "S042",
+    "S043",
+    "S044",
+    "S045"
+   ],
+   "sentence_count": 5,
+   "speech_start": 161.93,
+   "speech_end": 177.93,
+   "speech_seconds": 11.77,
+   "chars": 135,
+   "chars_per_second": 11.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S041-S043",
+     "start_frame": 3872,
+     "end_frame": 4145,
+     "frames": 273,
+     "start": 161.333,
+     "end": 172.708,
+     "duration": 11.375,
+     "cut_in": {
+      "time": 161.32,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "inside: mother and son on a small mat with one bowl; medium two-shot (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S044-S045",
+     "start_frame": 4145,
+     "end_frame": 4289,
+     "frames": 144,
+     "start": 172.708,
+     "end": 178.708,
+     "duration": 6.0,
+     "cut_in": {
+      "time": 172.715,
+      "rule": "pause_mid",
+      "pause": 1.25
+     },
+     "cut_inside_speech": false,
+     "coverage": "close insert of the bowl and their hands: she pushes the bowl toward him; he looks at the food, then at her (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 17,
+   "shot": 17,
+   "part": "",
+   "label": "17",
+   "title": "কাশি",
+   "start_frame": 4289,
+   "end_frame": 4702,
+   "frames": 413,
+   "start": 178.708,
+   "end": 195.917,
+   "duration": 17.208,
+   "cut_in": {
+    "time": 178.715,
+    "rule": "pause_mid",
+    "pause": 1.57
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "মায়ের একটা কাশি আছিল। প্রথমে শুকনা কাশি। পরে কাশির লগে মাঝে মাঝে রক্তও বাইর হইত।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S046",
+    "S047",
+    "S048"
+   ],
+   "sentences": [
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050",
+    "S051"
+   ],
+   "sentence_count": 6,
+   "speech_start": 179.5,
+   "speech_end": 195.38,
+   "speech_seconds": 11.95,
+   "chars": 136,
+   "chars_per_second": 11.4,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S046-S047",
+     "start_frame": 4289,
+     "end_frame": 4394,
+     "frames": 105,
+     "start": 178.708,
+     "end": 183.083,
+     "duration": 4.375,
+     "cut_in": {
+      "time": 178.715,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "profile medium: the dry cough - shoulders rise, she leans forward, hand to her mouth (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S048-S048",
+     "start_frame": 4394,
+     "end_frame": 4480,
+     "frames": 86,
+     "start": 183.083,
+     "end": 186.667,
+     "duration": 3.583,
+     "cut_in": {
+      "time": 183.08,
+      "rule": "pause_mid",
+      "pause": 0.64
+     },
+     "cut_inside_speech": false,
+     "coverage": "hand insert: a small red stain on the cloth (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S049-S051",
+     "start_frame": 4480,
+     "end_frame": 4702,
+     "frames": 222,
+     "start": 186.667,
+     "end": 195.917,
+     "duration": 9.25,
+     "cut_in": {
+      "time": 186.65,
+      "rule": "pause_mid",
+      "pause": 1.04
+     },
+     "cut_inside_speech": false,
+     "coverage": "she refuses the doctor: 'আমারে নিয়া এত চিন্তা করিস না। তুই পড়াশোনা কর।' - reaction only, no lip-sync",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 18,
+   "shot": 18,
+   "part": "",
+   "label": "18",
+   "title": "ডাক্তারের কাগজ",
+   "start_frame": 4702,
+   "end_frame": 4868,
+   "frames": 166,
+   "start": 195.917,
+   "end": 202.833,
+   "duration": 6.917,
+   "cut_in": {
+    "time": 195.905,
+    "rule": "pause_mid",
+    "pause": 1.05
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "গ্রামের ডাক্তার কইলেন, মারে সদর হাসপাতালে নিতে হইব।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S052"
+   ],
+   "sentences": [
+    "S052",
+    "S053"
+   ],
+   "sentence_count": 2,
+   "speech_start": 196.43,
+   "speech_end": 202.34,
+   "speech_seconds": 5.26,
+   "chars": 70,
+   "chars_per_second": 13.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S052-S053",
+     "start_frame": 4702,
+     "end_frame": 4868,
+     "frames": 166,
+     "start": 195.917,
+     "end": 202.833,
+     "duration": 6.917,
+     "cut_in": {
+      "time": 195.905,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "top-down insert: the doctor's hand gives the prescription, Rashed's hand takes it; then Rashed's face close-up, eyes down (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 19,
+   "shot": 19,
+   "part": "",
+   "label": "19",
+   "title": "টাকা নেই",
+   "start_frame": 4868,
+   "end_frame": 4920,
+   "frames": 52,
+   "start": 202.833,
+   "end": 205.0,
+   "duration": 2.167,
+   "cut_in": {
+    "time": 202.825,
+    "rule": "pause_mid",
+    "pause": 0.97
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমার কাছে টাকা আছিল না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S054"
+   ],
+   "sentences": [
+    "S054"
+   ],
+   "sentence_count": 1,
+   "speech_start": 203.31,
+   "speech_end": 204.62,
+   "speech_seconds": 1.31,
+   "chars": 18,
+   "chars_per_second": 13.7,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S054-S054",
+     "start_frame": 4868,
+     "end_frame": 4920,
+     "frames": 52,
+     "start": 202.833,
+     "end": 205.0,
+     "duration": 2.167,
+     "cut_in": {
+      "time": 202.825,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "hand close-up: a few notes and coins between his hands; he counts them twice and closes his fist; then his eyes (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 20,
+   "shot": 20,
+   "part": "",
+   "label": "20",
+   "title": "স্কুলের তহবিল",
+   "start_frame": 4920,
+   "end_frame": 5485,
+   "frames": 565,
+   "start": 205.0,
+   "end": 228.542,
+   "duration": 23.542,
+   "cut_in": {
+    "time": 205.01,
+    "rule": "pause_mid",
+    "pause": 0.78
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "স্কুলে গরিব ছাত্রদের পরীক্ষার ফরম ফিলাপের জন্য একটা তহবিল করা হইছিল।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S055"
+   ],
+   "sentences": [
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S060",
+    "S061"
+   ],
+   "sentence_count": 7,
+   "speech_start": 205.4,
+   "speech_end": 228.01,
+   "speech_seconds": 19.07,
+   "chars": 257,
+   "chars_per_second": 13.5,
+   "low_confidence_sentences": [
+    "S060"
+   ],
+   "beats": [
+    {
+     "range": "S055-S058",
+     "start_frame": 4920,
+     "end_frame": 5235,
+     "frames": 315,
+     "start": 205.0,
+     "end": 218.125,
+     "duration": 13.125,
+     "cut_in": {
+      "time": 205.01,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "school office: Rashed writes the accounts, pen on paper; the Head Sir busy in the background (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S059-S061",
+     "start_frame": 5235,
+     "end_frame": 5485,
+     "frames": 250,
+     "start": 218.125,
+     "end": 228.542,
+     "duration": 10.417,
+     "cut_in": {
+      "time": 218.115,
+      "rule": "pause_mid",
+      "pause": 1.03
+     },
+     "cut_inside_speech": false,
+     "coverage": "the iron drawer with the eight thousand taka; 'ড্রয়ারের চাবি কোথায় থাকে, আমি জানতাম'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "low_confidence_sentence"
+   ],
+   "note": "S060 is low-confidence timing (interpolated)."
+  },
+  {
+   "order": 21,
+   "shot": 21,
+   "part": "",
+   "label": "21",
+   "title": "রাতের মা",
+   "start_frame": 5485,
+   "end_frame": 5868,
+   "frames": 383,
+   "start": 228.542,
+   "end": 244.5,
+   "duration": 15.958,
+   "cut_in": {
+    "time": 228.535,
+    "rule": "pause_mid",
+    "pause": 1.05
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "সেই রাতে মা অনেকক্ষণ কাশছিল।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S062"
+   ],
+   "sentences": [
+    "S062",
+    "S063",
+    "S064",
+    "S065",
+    "S066",
+    "S067"
+   ],
+   "sentence_count": 6,
+   "speech_start": 229.06,
+   "speech_end": 244.16,
+   "speech_seconds": 10.72,
+   "chars": 133,
+   "chars_per_second": 12.4,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S062-S062",
+     "start_frame": 5485,
+     "end_frame": 5553,
+     "frames": 68,
+     "start": 228.542,
+     "end": 231.375,
+     "duration": 2.833,
+     "cut_in": {
+      "time": 228.535,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "night inside: the mother's cough; hurricane lantern (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S063-S064",
+     "start_frame": 5553,
+     "end_frame": 5653,
+     "frames": 100,
+     "start": 231.375,
+     "end": 235.542,
+     "duration": 4.167,
+     "cut_in": {
+      "time": 231.385,
+      "rule": "pause_mid",
+      "pause": 0.99
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed gets up and gives her the glass of water; she drinks and lies down (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S065-S067",
+     "start_frame": 5653,
+     "end_frame": 5868,
+     "frames": 215,
+     "start": 235.542,
+     "end": 244.5,
+     "duration": 8.958,
+     "cut_in": {
+      "time": 235.555,
+      "rule": "pause_mid",
+      "pause": 0.71
+     },
+     "cut_inside_speech": false,
+     "coverage": "'ঘুমাস নাই ক্যান?' 'ঘুম আসতেছে না।'; she sits beside him for a while",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": "S063 says Rashed sat in the courtyard; the storyboard puts him on the floor by the door inside."
+  },
+  {
+   "order": 22,
+   "shot": 22,
+   "part": "",
+   "label": "22",
+   "title": "শেষবার মায়ের কথা",
+   "start_frame": 5868,
+   "end_frame": 6103,
+   "frames": 235,
+   "start": 244.5,
+   "end": 254.292,
+   "duration": 9.792,
+   "cut_in": {
+    "time": 244.495,
+    "rule": "pause_mid",
+    "pause": 0.67
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বাবা, তোর পড়াশোনাডা যেন বন্ধ না হয়। আমার লাইগা চিন্তা করিস না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S068",
+    "S069"
+   ],
+   "sentences": [
+    "S068",
+    "S069",
+    "S070"
+   ],
+   "sentence_count": 3,
+   "speech_start": 244.83,
+   "speech_end": 253.86,
+   "speech_seconds": 6.91,
+   "chars": 77,
+   "chars_per_second": 11.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S068-S070",
+     "start_frame": 5868,
+     "end_frame": 6103,
+     "frames": 235,
+     "start": 244.5,
+     "end": 254.292,
+     "duration": 9.792,
+     "cut_in": {
+      "time": 244.495,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "she holds his hand; he wants to say something and does not; her fingers rest on his hand; hands to profile two-shot; no crying, no heavy music (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 23,
+   "shot": 23,
+   "part": "",
+   "label": "23",
+   "title": "স্কুলের দিকে যাত্রা",
+   "start_frame": 6103,
+   "end_frame": 6265,
+   "frames": 162,
+   "start": 254.292,
+   "end": 261.042,
+   "duration": 6.75,
+   "cut_in": {
+    "time": 254.275,
+    "rule": "pause_mid",
+    "pause": 0.83
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "রাত একটু গভীর হইলে স্কুলের দিকে গেলাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S071"
+   ],
+   "sentences": [
+    "S071",
+    "S072"
+   ],
+   "sentence_count": 2,
+   "speech_start": 254.69,
+   "speech_end": 260.64,
+   "speech_seconds": 4.79,
+   "chars": 65,
+   "chars_per_second": 13.6,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S071-S072",
+     "start_frame": 6103,
+     "end_frame": 6265,
+     "frames": 162,
+     "start": 254.292,
+     "end": 261.042,
+     "duration": 6.75,
+     "cut_in": {
+      "time": 254.275,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "night lane: Rashed from behind with a small key, looks back at his house once, walks on (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": "The broken back window named in S072 is established at the head of shot 24 (window in the foreground)."
+  },
+  {
+   "order": 24,
+   "shot": 24,
+   "part": "",
+   "label": "24",
+   "title": "কুদ্দুসের চোখে পড়া",
+   "start_frame": 6265,
+   "end_frame": 6738,
+   "frames": 473,
+   "start": 261.042,
+   "end": 280.75,
+   "duration": 19.708,
+   "cut_in": {
+    "time": 261.05,
+    "rule": "pause_mid",
+    "pause": 0.82
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বাইরে আসার সময় স্কুলের পেছনের গলিতে কুদ্দুস চাচারে দেখছিলাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S076"
+   ],
+   "sentences": [
+    "S073",
+    "S074",
+    "S075",
+    "S076",
+    "S077",
+    "S078",
+    "S079"
+   ],
+   "sentence_count": 7,
+   "speech_start": 261.46,
+   "speech_end": 280.25,
+   "speech_seconds": 14.34,
+   "chars": 194,
+   "chars_per_second": 13.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S073-S075",
+     "start_frame": 6265,
+     "end_frame": 6438,
+     "frames": 173,
+     "start": 261.042,
+     "end": 268.25,
+     "duration": 7.208,
+     "cut_in": {
+      "time": 261.05,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "through the broken window in the foreground: Rashed inside takes the drawer key and the eight thousand taka",
+     "needs_new_coverage": true,
+     "open_question": "the storyboard's composition has the school window in the foreground with Rashed already coming out; the interior action needs approval"
+    },
+    {
+     "range": "S076-S079",
+     "start_frame": 6438,
+     "end_frame": 6738,
+     "frames": 300,
+     "start": 268.25,
+     "end": 280.75,
+     "duration": 12.5,
+     "cut_in": {
+      "time": 268.26,
+      "rule": "pause_mid",
+      "pause": 1.14
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed comes out; in the distance, in dim light, Kuddus sits by the road; Rashed's perspective, then Kuddus's profile; Kuddus looks up and says nothing; Rashed walks on quickly (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "new_coverage",
+    "open_question"
+   ],
+   "note": ""
+  },
+  {
+   "order": 25,
+   "shot": 25,
+   "part": "",
+   "label": "25",
+   "title": "হাসপাতালে মাকে নিয়ে যাওয়া",
+   "start_frame": 6738,
+   "end_frame": 7484,
+   "frames": 746,
+   "start": 280.75,
+   "end": 311.833,
+   "duration": 31.083,
+   "cut_in": {
+    "time": 280.765,
+    "rule": "pause_mid",
+    "pause": 1.03
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "পরদিন সকালে মারে নিয়া সদর হাসপাতালে গেলাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S080"
+   ],
+   "sentences": [
+    "S080",
+    "S081",
+    "S082",
+    "S083",
+    "S084",
+    "S085",
+    "S086",
+    "S087",
+    "S088",
+    "S089",
+    "S090"
+   ],
+   "sentence_count": 11,
+   "speech_start": 281.28,
+   "speech_end": 311.17,
+   "speech_seconds": 22.48,
+   "chars": 310,
+   "chars_per_second": 13.8,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S080-S082",
+     "start_frame": 6738,
+     "end_frame": 6895,
+     "frames": 157,
+     "start": 280.75,
+     "end": 287.292,
+     "duration": 6.542,
+     "cut_in": {
+      "time": 280.765,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "hospital: Rahima on the bed, Rashed beside her with the papers; the doctor's hands give the medicine (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S083-S085",
+     "start_frame": 6895,
+     "end_frame": 7116,
+     "frames": 221,
+     "start": 287.292,
+     "end": 296.5,
+     "duration": 9.208,
+     "cut_in": {
+      "time": 287.29,
+      "rule": "pause_mid",
+      "pause": 0.8
+     },
+     "cut_inside_speech": false,
+     "coverage": "the doctor's hands; 'রোগটা অনেক দিন ধইরা চলতেছে'; Rashed still believes she will come home",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S086-S090",
+     "start_frame": 7116,
+     "end_frame": 7484,
+     "frames": 368,
+     "start": 296.5,
+     "end": 311.833,
+     "duration": 15.333,
+     "cut_in": {
+      "time": 296.485,
+      "rule": "pause_mid",
+      "pause": 0.93
+     },
+     "cut_inside_speech": false,
+     "coverage": "the hospital pharmacy: Kuddus buying his own medicine; he sees the mother's prescription in Rashed's hand; Rashed gives salam and walks away",
+     "needs_new_coverage": true,
+     "open_question": "the pharmacy meeting is recalled later in S147-S148 but has no storyboard picture"
+    }
+   ],
+   "flags": [
+    "long",
+    "long_hold",
+    "new_coverage",
+    "open_question"
+   ],
+   "note": ""
+  },
+  {
+   "order": 26,
+   "shot": 26,
+   "part": "",
+   "label": "26",
+   "title": "মায়ের মৃত্যু",
+   "start_frame": 7484,
+   "end_frame": 8534,
+   "frames": 1050,
+   "start": 311.833,
+   "end": 355.583,
+   "duration": 43.75,
+   "cut_in": {
+    "time": 311.82,
+    "rule": "pause_mid",
+    "pause": 1.3
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "কয়দিন পরে মা মারা গেল।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S091"
+   ],
+   "sentences": [
+    "S091",
+    "S092",
+    "S093",
+    "S094",
+    "S095",
+    "S096",
+    "S097",
+    "S098",
+    "S099",
+    "S100",
+    "S101",
+    "S102",
+    "S103",
+    "S104",
+    "S105"
+   ],
+   "sentence_count": 15,
+   "speech_start": 312.47,
+   "speech_end": 355.01,
+   "speech_seconds": 27.38,
+   "chars": 385,
+   "chars_per_second": 14.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S091-S093",
+     "start_frame": 7484,
+     "end_frame": 7690,
+     "frames": 206,
+     "start": 311.833,
+     "end": 320.417,
+     "duration": 8.583,
+     "cut_in": {
+      "time": 311.82,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "a few days later: Rashed comes back with the medicine; she is lying still",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S094-S099",
+     "start_frame": 7690,
+     "end_frame": 8098,
+     "frames": 408,
+     "start": 320.417,
+     "end": 337.417,
+     "duration": 17.0,
+     "cut_in": {
+      "time": 320.42,
+      "rule": "pause_mid",
+      "pause": 1.22
+     },
+     "cut_inside_speech": false,
+     "coverage": "the glass of water by her face; the nurse straightens the sheet; he calls, no answer; the nurse looks at him; he still does not understand",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S100-S105",
+     "start_frame": 8098,
+     "end_frame": 8534,
+     "frames": 436,
+     "start": 337.417,
+     "end": 355.583,
+     "duration": 18.167,
+     "cut_in": {
+      "time": 337.425,
+      "rule": "pause_mid",
+      "pause": 1.15
+     },
+     "cut_inside_speech": false,
+     "coverage": "the cloth bag by the pillow; inside, his washed school shirt; hand detail, shirt, Rashed's still face (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs",
+    "long",
+    "long_hold"
+   ],
+   "note": ""
+  },
+  {
+   "order": 27,
+   "shot": 27,
+   "part": "",
+   "label": "27",
+   "title": "হারানো টাকা",
+   "start_frame": 8534,
+   "end_frame": 8890,
+   "frames": 356,
+   "start": 355.583,
+   "end": 370.417,
+   "duration": 14.833,
+   "cut_in": {
+    "time": 355.57,
+    "rule": "pause_mid",
+    "pause": 1.12
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "দাফনের পরদিন স্কুল থেইকা লোক আইল। গরিব ছাত্রদের তহবিলের আট হাজার টাকা নাই।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S106",
+    "S107"
+   ],
+   "sentences": [
+    "S106",
+    "S107",
+    "S108",
+    "S109",
+    "S110"
+   ],
+   "sentence_count": 5,
+   "speech_start": 356.13,
+   "speech_end": 370.21,
+   "speech_seconds": 10.55,
+   "chars": 152,
+   "chars_per_second": 14.4,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S106-S107",
+     "start_frame": 8534,
+     "end_frame": 8677,
+     "frames": 143,
+     "start": 355.583,
+     "end": 361.542,
+     "duration": 5.958,
+     "cut_in": {
+      "time": 355.57,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the day after the burial: the Head Sir opens the drawer and searches, then stops (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S108-S110",
+     "start_frame": 8677,
+     "end_frame": 8890,
+     "frames": 213,
+     "start": 361.542,
+     "end": 370.417,
+     "duration": 8.875,
+     "cut_in": {
+      "time": 361.53,
+      "rule": "pause_mid",
+      "pause": 1.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "'রাশেদ, তুই তো হিসাবের কাজ করতি। টাকার খবর জানস?'; his eyes go to the account book; Rashed lowers his head (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 28,
+   "shot": 28,
+   "part": "",
+   "label": "28",
+   "title": "সন্দেহ",
+   "start_frame": 8890,
+   "end_frame": 9030,
+   "frames": 140,
+   "start": 370.417,
+   "end": 376.25,
+   "duration": 5.833,
+   "cut_in": {
+    "time": 370.435,
+    "rule": "pause_mid",
+    "pause": 0.45
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "তুই নিছস?",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S111"
+   ],
+   "sentences": [
+    "S111",
+    "S112"
+   ],
+   "sentence_count": 2,
+   "speech_start": 370.66,
+   "speech_end": 375.65,
+   "speech_seconds": 3.88,
+   "chars": 38,
+   "chars_per_second": 9.8,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S111-S112",
+     "start_frame": 8890,
+     "end_frame": 9030,
+     "frames": 140,
+     "start": 370.417,
+     "end": 376.25,
+     "duration": 5.833,
+     "cut_in": {
+      "time": 370.435,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the Head Sir in front, Rashed on the other side, the table between them; he asks with papers in his hand; Rashed looks at him, then lowers his eyes; hands at his sides (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 29,
+   "shot": 29,
+   "part": "",
+   "label": "29",
+   "title": "মানুষের বিচার",
+   "start_frame": 9030,
+   "end_frame": 9496,
+   "frames": 466,
+   "start": 376.25,
+   "end": 395.667,
+   "duration": 19.417,
+   "cut_in": {
+    "time": 376.27,
+    "rule": "pause_mid",
+    "pause": 1.24
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "গরিবের ছেলে, সুযোগ পাইয়া হাত পরিষ্কার করছে।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S113"
+   ],
+   "sentences": [
+    "S113",
+    "S114",
+    "S115",
+    "S116"
+   ],
+   "sentence_count": 4,
+   "speech_start": 376.89,
+   "speech_end": 395.15,
+   "speech_seconds": 15.21,
+   "chars": 175,
+   "chars_per_second": 11.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S113-S116",
+     "start_frame": 9030,
+     "end_frame": 9496,
+     "frames": 466,
+     "start": 376.25,
+     "end": 395.667,
+     "duration": 19.417,
+     "cut_in": {
+      "time": 376.27,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "two or three teachers and villagers behind: one whispers, another looks at Rashed with suspicion; Rashed in the foreground, seen through the gap between shoulders; he does not react (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long_hold"
+   ],
+   "note": ""
+  },
+  {
+   "order": 30,
+   "shot": 30,
+   "part": "",
+   "label": "30",
+   "title": "কুদ্দুসের প্রবেশ",
+   "start_frame": 9496,
+   "end_frame": 9608,
+   "frames": 112,
+   "start": 395.667,
+   "end": 400.333,
+   "duration": 4.667,
+   "cut_in": {
+    "time": 395.685,
+    "rule": "pause_mid",
+    "pause": 1.07
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "ঠিক তখন কুদ্দুস চাচা স্কুলের বারান্দায় আইসা দাঁড়াইলেন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S117"
+   ],
+   "sentences": [
+    "S117"
+   ],
+   "sentence_count": 1,
+   "speech_start": 396.22,
+   "speech_end": 399.77,
+   "speech_seconds": 3.55,
+   "chars": 48,
+   "chars_per_second": 13.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S117-S117",
+     "start_frame": 9496,
+     "end_frame": 9608,
+     "frames": 112,
+     "start": 395.667,
+     "end": 400.333,
+     "duration": 4.667,
+     "cut_in": {
+      "time": 395.685,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the school door in the middle of the frame: Kuddus stands in the doorway, looks inside, his eyes go to Rashed, then to the Head Sir; interior wide to doorway medium (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 31,
+   "shot": 31,
+   "part": "",
+   "label": "31",
+   "title": "টাকাটা আমি নিয়েছি",
+   "start_frame": 9608,
+   "end_frame": 9859,
+   "frames": 251,
+   "start": 400.333,
+   "end": 410.792,
+   "duration": 10.458,
+   "cut_in": {
+    "time": 400.325,
+    "rule": "pause_mid",
+    "pause": 1.11
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "টাকাডা আমি নিছি।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S118"
+   ],
+   "sentences": [
+    "S118",
+    "S119",
+    "S120"
+   ],
+   "sentence_count": 3,
+   "speech_start": 400.88,
+   "speech_end": 410.11,
+   "speech_seconds": 7.79,
+   "chars": 57,
+   "chars_per_second": 7.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S118-S118",
+     "start_frame": 9608,
+     "end_frame": 9702,
+     "frames": 94,
+     "start": 400.333,
+     "end": 404.25,
+     "duration": 3.917,
+     "cut_in": {
+      "time": 400.325,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus medium close-up, static three-quarter: 'টাকাডা আমি নিছি'; then he closes his lips and looks down (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S119-S120",
+     "start_frame": 9702,
+     "end_frame": 9859,
+     "frames": 157,
+     "start": 404.25,
+     "end": 410.792,
+     "duration": 6.542,
+     "cut_in": {
+      "time": 404.25,
+      "rule": "pause_mid",
+      "pause": 1.12
+     },
+     "cut_inside_speech": false,
+     "coverage": "the Head Sir's astonished 'আপনি?' and Kuddus's 'হ।' over the same frame",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 32,
+   "shot": 32,
+   "part": "",
+   "label": "32",
+   "title": "হেডস্যারের প্রশ্ন",
+   "start_frame": 9859,
+   "end_frame": 10177,
+   "frames": 318,
+   "start": 410.792,
+   "end": 424.042,
+   "duration": 13.25,
+   "cut_in": {
+    "time": 410.8,
+    "rule": "pause_mid",
+    "pause": 1.38
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "গরিব পোলাপানের পরীক্ষার টাকা চুরি করলেন?",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S123"
+   ],
+   "sentences": [
+    "S121",
+    "S122",
+    "S123",
+    "S124",
+    "S125"
+   ],
+   "sentence_count": 5,
+   "speech_start": 411.49,
+   "speech_end": 423.59,
+   "speech_seconds": 8.23,
+   "chars": 112,
+   "chars_per_second": 13.6,
+   "low_confidence_sentences": [
+    "S123"
+   ],
+   "beats": [
+    {
+     "range": "S121-S123",
+     "start_frame": 9859,
+     "end_frame": 10027,
+     "frames": 168,
+     "start": 410.792,
+     "end": 417.792,
+     "duration": 7.0,
+     "cut_in": {
+      "time": 410.8,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "two-shot, the Head Sir on the left third, Kuddus opposite: 'ক্যান নিছেন?' 'টাকার দরকার আছিল।' 'গরিব পোলাপানের পরীক্ষার টাকা চুরি করলেন?' (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S124-S125",
+     "start_frame": 10027,
+     "end_frame": 10177,
+     "frames": 150,
+     "start": 417.792,
+     "end": 424.042,
+     "duration": 6.25,
+     "cut_in": {
+      "time": 417.81,
+      "rule": "pause_mid",
+      "pause": 1.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus lowers his head; 'পুলিশে খবর দিতে হইব'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "low_confidence_sentence"
+   ],
+   "note": "S123 is low-confidence timing (interpolated)."
+  },
+  {
+   "order": 33,
+   "shot": 33,
+   "part": "",
+   "label": "33",
+   "title": "সাত দিন",
+   "start_frame": 10177,
+   "end_frame": 10294,
+   "frames": 117,
+   "start": 424.042,
+   "end": 428.917,
+   "duration": 4.875,
+   "cut_in": {
+    "time": 424.055,
+    "rule": "pause_mid",
+    "pause": 0.93
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "সাত দিন সময় দেন। টাকাডা ফেরত দিমু।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S126",
+    "S127"
+   ],
+   "sentences": [
+    "S126",
+    "S127"
+   ],
+   "sentence_count": 2,
+   "speech_start": 424.52,
+   "speech_end": 428.42,
+   "speech_seconds": 3.09,
+   "chars": 36,
+   "chars_per_second": 11.7,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S126-S127",
+     "start_frame": 10177,
+     "end_frame": 10294,
+     "frames": 117,
+     "start": 424.042,
+     "end": 428.917,
+     "duration": 4.875,
+     "cut_in": {
+      "time": 424.055,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "close-up of Kuddus's hand rising slightly; no pleading, no crying; then the hand lowers; cut to his face (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 34,
+   "shot": 34,
+   "part": "",
+   "label": "34",
+   "title": "শেষ জমি বিক্রি",
+   "start_frame": 10294,
+   "end_frame": 10563,
+   "frames": 269,
+   "start": 428.917,
+   "end": 440.125,
+   "duration": 11.208,
+   "cut_in": {
+    "time": 428.915,
+    "rule": "pause_mid",
+    "pause": 0.99
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "সাত দিন পর তিনি সত্যিই আট হাজার টাকা নিয়া আইলেন। পরে শুনছিলাম, বাড়ির পেছনের ছোট জমিটুকু বিক্রি কইরা দিছিলেন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S128",
+    "S129"
+   ],
+   "sentences": [
+    "S128",
+    "S129",
+    "S130"
+   ],
+   "sentence_count": 3,
+   "speech_start": 429.41,
+   "speech_end": 439.73,
+   "speech_seconds": 9.28,
+   "chars": 110,
+   "chars_per_second": 11.9,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S128-S129",
+     "start_frame": 10294,
+     "end_frame": 10502,
+     "frames": 208,
+     "start": 428.917,
+     "end": 437.583,
+     "duration": 8.667,
+     "cut_in": {
+      "time": 428.915,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the land: Kuddus at the boundary; his signature on the paper, the deed in the buyer's hand (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S130-S130",
+     "start_frame": 10502,
+     "end_frame": 10563,
+     "frames": 61,
+     "start": 437.583,
+     "end": 440.125,
+     "duration": 2.542,
+     "cut_in": {
+      "time": 437.6,
+      "rule": "pause_mid",
+      "pause": 1.04
+     },
+     "cut_inside_speech": false,
+     "coverage": "the school office: the money returned, his hand does not hesitate; 'জমিটাই ছিল তাঁর শেষ সম্বল' (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 35,
+   "shot": 35,
+   "part": "",
+   "label": "35",
+   "title": "গ্রামের অপমান",
+   "start_frame": 10563,
+   "end_frame": 11025,
+   "frames": 462,
+   "start": 440.125,
+   "end": 459.375,
+   "duration": 19.25,
+   "cut_in": {
+    "time": 440.11,
+    "rule": "pause_mid",
+    "pause": 0.76
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "কুদ্দুস মিয়া শুধু মিথ্যাবাদী না, চোরও।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "cue-line-not-spoken",
+   "cue_sentences": [
+    "S131",
+    "S132",
+    "S133",
+    "S134",
+    "S135"
+   ],
+   "sentences": [
+    "S131",
+    "S132",
+    "S133",
+    "S134",
+    "S135"
+   ],
+   "sentence_count": 5,
+   "speech_start": 440.49,
+   "speech_end": 458.74,
+   "speech_seconds": 14.24,
+   "chars": 188,
+   "chars_per_second": 13.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S131-S132",
+     "start_frame": 10563,
+     "end_frame": 10845,
+     "frames": 282,
+     "start": 440.125,
+     "end": 451.875,
+     "duration": 11.75,
+     "cut_in": {
+      "time": 440.11,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "tea shop wide: two customers talking; one puts his cup down and gestures; the insult (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S133-S135",
+     "start_frame": 10845,
+     "end_frame": 11025,
+     "frames": 180,
+     "start": 451.875,
+     "end": 459.375,
+     "duration": 7.5,
+     "cut_in": {
+      "time": 451.875,
+      "rule": "pause_mid",
+      "pause": 1.11
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus, sitting a little apart: he looks, then looks at his cup; says nothing; puts the cup down; isolated profile (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:cue-line-not-spoken"
+   ],
+   "note": "The cue line is not spoken; the picture matches S131-S135 (owner decision)."
+  },
+  {
+   "order": 36,
+   "shot": 36,
+   "part": "",
+   "label": "36",
+   "title": "কুদ্দুসের বাড়িতে",
+   "start_frame": 11025,
+   "end_frame": 11531,
+   "frames": 506,
+   "start": 459.375,
+   "end": 480.458,
+   "duration": 21.083,
+   "cut_in": {
+    "time": 459.385,
+    "rule": "pause_mid",
+    "pause": 1.29
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "একদিন বিকালে আমি তাঁর বাড়িতে গেলাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S136"
+   ],
+   "sentences": [
+    "S136",
+    "S137",
+    "S138",
+    "S139",
+    "S140",
+    "S141",
+    "S142",
+    "S143"
+   ],
+   "sentence_count": 8,
+   "speech_start": 460.03,
+   "speech_end": 479.94,
+   "speech_seconds": 12.73,
+   "chars": 181,
+   "chars_per_second": 14.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S136-S138",
+     "start_frame": 11025,
+     "end_frame": 11221,
+     "frames": 196,
+     "start": 459.375,
+     "end": 467.542,
+     "duration": 8.167,
+     "cut_in": {
+      "time": 459.385,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed enters; the narration names a wooden bed in the room and an old almirah by the wall",
+     "needs_new_coverage": true,
+     "open_question": "the storyboard's environment list for this shot has neither a bed nor an almirah: an interior glimpse, or the lines over the yard?"
+    },
+    {
+     "range": "S139-S143",
+     "start_frame": 11221,
+     "end_frame": 11531,
+     "frames": 310,
+     "start": 467.542,
+     "end": 480.458,
+     "duration": 12.917,
+     "cut_in": {
+      "time": 467.56,
+      "rule": "pause_mid",
+      "pause": 1.08
+     },
+     "cut_inside_speech": false,
+     "coverage": "the yard: Kuddus looks up; Rashed gives salam; 'বস'; 'তোর মা কেমন আছে?'; Rashed lowers his head; Kuddus asks nothing more (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "new_coverage",
+    "open_question"
+   ],
+   "note": ""
+  },
+  {
+   "order": 37,
+   "shot": 37,
+   "part": "",
+   "label": "37",
+   "title": "প্রশ্ন",
+   "start_frame": 11531,
+   "end_frame": 12102,
+   "frames": 571,
+   "start": 480.458,
+   "end": 504.25,
+   "duration": 23.792,
+   "cut_in": {
+    "time": 480.46,
+    "rule": "pause_mid",
+    "pause": 1.04
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "চাচা জিগাইলেন, টাকাডা তুই নিছস, না?",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S144"
+   ],
+   "sentences": [
+    "S144",
+    "S145",
+    "S146",
+    "S147",
+    "S148",
+    "S149",
+    "S150"
+   ],
+   "sentence_count": 7,
+   "speech_start": 480.98,
+   "speech_end": 503.8,
+   "speech_seconds": 16.73,
+   "chars": 206,
+   "chars_per_second": 12.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S144-S145",
+     "start_frame": 11531,
+     "end_frame": 11700,
+     "frames": 169,
+     "start": 480.458,
+     "end": 487.5,
+     "duration": 7.042,
+     "cut_in": {
+      "time": 480.46,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the question; Rashed stiffens and shifts his weight from one foot to the other (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S146-S150",
+     "start_frame": 11700,
+     "end_frame": 12102,
+     "frames": 402,
+     "start": 487.5,
+     "end": 504.25,
+     "duration": 16.75,
+     "cut_in": {
+      "time": 487.52,
+      "rule": "pause_mid",
+      "pause": 1.16
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus's account: the alley, the hospital, the prescription; Rashed silent; 'কত টাকা নিছস?' - same two-shot, no flashback",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs",
+    "long",
+    "long_hold"
+   ],
+   "note": "The cue quotes S144; the shot also carries S145-S150."
+  },
+  {
+   "order": 38,
+   "shot": 38,
+   "part": "",
+   "label": "38",
+   "title": "আট হাজার টাকার স্বীকারোক্তি",
+   "start_frame": 12102,
+   "end_frame": 12280,
+   "frames": 178,
+   "start": 504.25,
+   "end": 511.667,
+   "duration": 7.417,
+   "cut_in": {
+    "time": 504.26,
+    "rule": "pause_mid",
+    "pause": 0.92
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমি কইলাম, আট হাজার।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S151"
+   ],
+   "sentences": [
+    "S151",
+    "S152",
+    "S153"
+   ],
+   "sentence_count": 3,
+   "speech_start": 504.72,
+   "speech_end": 511.02,
+   "speech_seconds": 3.89,
+   "chars": 46,
+   "chars_per_second": 11.8,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S151-S151",
+     "start_frame": 12102,
+     "end_frame": 12174,
+     "frames": 72,
+     "start": 504.25,
+     "end": 507.25,
+     "duration": 3.0,
+     "cut_in": {
+      "time": 504.26,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed's half-body close-up, Kuddus's shoulder behind: he raises his face to answer 'আট হাজার', then lowers his eyes (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S152-S153",
+     "start_frame": 12174,
+     "end_frame": 12280,
+     "frames": 106,
+     "start": 507.25,
+     "end": 511.667,
+     "duration": 4.417,
+     "cut_in": {
+      "time": 507.24,
+      "rule": "pause_mid",
+      "pause": 1.18
+     },
+     "cut_inside_speech": false,
+     "coverage": "'কী করলি টাকাডা?' 'মায়ের চিকিৎসা করাইছি।'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 39,
+   "shot": 39,
+   "part": "",
+   "label": "39",
+   "title": "কুদ্দুসের নিজের পোলা",
+   "start_frame": 12280,
+   "end_frame": 12634,
+   "frames": 354,
+   "start": 511.667,
+   "end": 526.417,
+   "duration": 14.75,
+   "cut_in": {
+    "time": 511.685,
+    "rule": "pause_mid",
+    "pause": 1.33
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমারও একটা পোলা আছিল। নাম বাবু।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S155",
+    "S156",
+    "S157"
+   ],
+   "sentences": [
+    "S154",
+    "S155",
+    "S156",
+    "S157",
+    "S158"
+   ],
+   "sentence_count": 5,
+   "speech_start": 512.35,
+   "speech_end": 525.69,
+   "speech_seconds": 8.05,
+   "chars": 102,
+   "chars_per_second": 12.7,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S154-S155",
+     "start_frame": 12280,
+     "end_frame": 12473,
+     "frames": 193,
+     "start": 511.667,
+     "end": 519.708,
+     "duration": 8.042,
+     "cut_in": {
+      "time": 511.685,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus says nothing more; then looks toward the yard: 'আমারও একটা পোলা আছিল'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S156-S158",
+     "start_frame": 12473,
+     "end_frame": 12634,
+     "frames": 161,
+     "start": 519.708,
+     "end": 526.417,
+     "duration": 6.708,
+     "cut_in": {
+      "time": 519.7,
+      "rule": "pause_mid",
+      "pause": 1.28
+     },
+     "cut_inside_speech": false,
+     "coverage": "flashback from Kuddus's eyes: the old yard; Kuddus beside the small tin box; Babu a few steps away with a notebook; 'নাম বাবু। তখন ক্লাস সেভেনে পড়ে' (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 40,
+   "shot": 40,
+   "part": "",
+   "label": "40",
+   "title": "দুইশো টাকা",
+   "start_frame": 12634,
+   "end_frame": 12961,
+   "frames": 327,
+   "start": 526.417,
+   "end": 540.042,
+   "duration": 13.625,
+   "cut_in": {
+    "time": 526.43,
+    "rule": "pause_mid",
+    "pause": 1.48
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "ঘরের টিনের বাক্স থেইকা দুইশো টাকা হারাইয়া যায়।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S160"
+   ],
+   "sentences": [
+    "S159",
+    "S160",
+    "S161"
+   ],
+   "sentence_count": 3,
+   "speech_start": 527.17,
+   "speech_end": 539.44,
+   "speech_seconds": 9.52,
+   "chars": 117,
+   "chars_per_second": 12.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S159-S160",
+     "start_frame": 12634,
+     "end_frame": 12841,
+     "frames": 207,
+     "start": 526.417,
+     "end": 535.042,
+     "duration": 8.625,
+     "cut_in": {
+      "time": 526.43,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "top-down insert of the tin box: Kuddus searches with his hand; Babu behind (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S161-S161",
+     "start_frame": 12841,
+     "end_frame": 12961,
+     "frames": 120,
+     "start": 535.042,
+     "end": 540.042,
+     "duration": 5.0,
+     "cut_in": {
+      "time": 535.04,
+      "rule": "pause_mid",
+      "pause": 1.32
+     },
+     "cut_inside_speech": false,
+     "coverage": "medium of the two: Kuddus first thinks he misplaced the money",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 41,
+   "shot": 41,
+   "part": "a",
+   "label": "41a",
+   "title": "বাবুর সত্যি কথা",
+   "start_frame": 12961,
+   "end_frame": 13079,
+   "frames": 118,
+   "start": 540.042,
+   "end": 544.958,
+   "duration": 4.917,
+   "cut_in": {
+    "time": 540.03,
+    "rule": "pause_mid",
+    "pause": 1.18
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বাবু প্রথমে অস্বীকার করছিল। পরে বাবু কান্দতে কান্দতে কইছিল, মায়ের ওষুধ কিনতে টাকা নিছে।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S163",
+    "S164",
+    "S165"
+   ],
+   "sentences": [
+    "S162",
+    "S163"
+   ],
+   "sentence_count": 2,
+   "speech_start": 540.62,
+   "speech_end": 544.37,
+   "speech_seconds": 2.51,
+   "chars": 40,
+   "chars_per_second": 15.9,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S162-S163",
+     "start_frame": 12961,
+     "end_frame": 13079,
+     "frames": 118,
+     "start": 540.042,
+     "end": 544.958,
+     "duration": 4.917,
+     "cut_in": {
+      "time": 540.03,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Babu denies it: a hand to his chest, the other slightly forward; profile close-up (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 42,
+   "shot": 43,
+   "part": "",
+   "label": "43",
+   "title": "দুইটা থাপ্পড়",
+   "start_frame": 13079,
+   "end_frame": 13169,
+   "frames": 90,
+   "start": 544.958,
+   "end": 548.708,
+   "duration": 3.75,
+   "cut_in": {
+    "time": 544.955,
+    "rule": "pause_mid",
+    "pause": 1.17
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমি ওরে দুইটা থাপ্পড় মারছিলাম।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "order-differs",
+   "cue_sentences": [
+    "S164"
+   ],
+   "sentences": [
+    "S164"
+   ],
+   "sentence_count": 1,
+   "speech_start": 545.54,
+   "speech_end": 548.03,
+   "speech_seconds": 2.49,
+   "chars": 31,
+   "chars_per_second": 12.4,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S164-S164",
+     "start_frame": 13079,
+     "end_frame": 13169,
+     "frames": 90,
+     "start": 544.958,
+     "end": 548.708,
+     "duration": 3.75,
+     "cut_in": {
+      "time": 544.955,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "side view, both bodies fully visible: the hand rises, clear contact on Babu's cheek; the second blow from a new angle; Babu's head turns slightly, he keeps his weight on his feet; the hand returns to rest; one low-impact contact sound (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:order-differs"
+   ],
+   "note": "Moved before the confession to follow the narration; the cue's first-person wording is not spoken."
+  },
+  {
+   "order": 43,
+   "shot": 41,
+   "part": "b",
+   "label": "41b",
+   "title": "বাবুর সত্যি কথা",
+   "start_frame": 13169,
+   "end_frame": 13294,
+   "frames": 125,
+   "start": 548.708,
+   "end": 553.917,
+   "duration": 5.208,
+   "cut_in": {
+    "time": 548.69,
+    "rule": "pause_mid",
+    "pause": 1.32
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বাবু প্রথমে অস্বীকার করছিল। পরে বাবু কান্দতে কান্দতে কইছিল, মায়ের ওষুধ কিনতে টাকা নিছে।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S163",
+    "S164",
+    "S165"
+   ],
+   "sentences": [
+    "S165"
+   ],
+   "sentence_count": 1,
+   "speech_start": 549.35,
+   "speech_end": 553.35,
+   "speech_seconds": 4.0,
+   "chars": 49,
+   "chars_per_second": 12.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S165-S165",
+     "start_frame": 13169,
+     "end_frame": 13294,
+     "frames": 125,
+     "start": 548.708,
+     "end": 553.917,
+     "duration": 5.208,
+     "cut_in": {
+      "time": 548.69,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Babu cries and tells the truth: 'মায়ের ওষুধ কিনতে টাকা নিছে'; eyes glistening, no caricature (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 44,
+   "shot": 42,
+   "part": "",
+   "label": "42",
+   "title": "বাবাকে অবিশ্বাস",
+   "start_frame": 13294,
+   "end_frame": 13688,
+   "frames": 394,
+   "start": 553.917,
+   "end": 570.333,
+   "duration": 16.417,
+   "cut_in": {
+    "time": 553.915,
+    "rule": "pause_mid",
+    "pause": 1.13
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমি বিশ্বাস করি নাই। আমার মনে হইছিল, ধরা পড়ার পর মায়ের নাম দিয়া নিজেরে বাঁচাইতেছে।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "person-differs",
+   "cue_sentences": [
+    "S166",
+    "S167"
+   ],
+   "sentences": [
+    "S166",
+    "S167",
+    "S168",
+    "S169"
+   ],
+   "sentence_count": 4,
+   "speech_start": 554.48,
+   "speech_end": 569.72,
+   "speech_seconds": 11.9,
+   "chars": 134,
+   "chars_per_second": 11.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S166-S167",
+     "start_frame": 13294,
+     "end_frame": 13487,
+     "frames": 193,
+     "start": 553.917,
+     "end": 561.958,
+     "duration": 8.042,
+     "cut_in": {
+      "time": 553.915,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus does not believe him: brow tightens, eyes narrow, fingers clench; Babu slowly lowers his hand (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S168-S169",
+     "start_frame": 13487,
+     "end_frame": 13688,
+     "frames": 201,
+     "start": 561.958,
+     "end": 570.333,
+     "duration": 8.375,
+     "cut_in": {
+      "time": 561.94,
+      "rule": "pause_mid",
+      "pause": 1.16
+     },
+     "cut_inside_speech": false,
+     "coverage": "'আমি ওরে সবার সামনে চোর কইছিলাম' over Kuddus's face (owner decision)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:person-differs"
+   ],
+   "note": "The cue is first person; the narration is third person."
+  },
+  {
+   "order": 45,
+   "shot": 44,
+   "part": "",
+   "label": "44",
+   "title": "বাড়ি ছেড়ে যাওয়া",
+   "start_frame": 13688,
+   "end_frame": 13972,
+   "frames": 284,
+   "start": 570.333,
+   "end": 582.167,
+   "duration": 11.833,
+   "cut_in": {
+    "time": 570.32,
+    "rule": "pause_mid",
+    "pause": 1.2
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "সেই রাইতে বাবু বাড়ি থেইকা চইলা গেল।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S170"
+   ],
+   "sentences": [
+    "S170",
+    "S171",
+    "S172"
+   ],
+   "sentence_count": 3,
+   "speech_start": 570.92,
+   "speech_end": 581.92,
+   "speech_seconds": 8.54,
+   "chars": 104,
+   "chars_per_second": 12.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S170-S170",
+     "start_frame": 13688,
+     "end_frame": 13775,
+     "frames": 87,
+     "start": 570.333,
+     "end": 573.958,
+     "duration": 3.625,
+     "cut_in": {
+      "time": 570.32,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the doorway from inside: Babu pauses, Kuddus's hand rises slightly and does not stop him, Babu leaves (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S171-S172",
+     "start_frame": 13775,
+     "end_frame": 13972,
+     "frames": 197,
+     "start": 573.958,
+     "end": 582.167,
+     "duration": 8.208,
+     "cut_in": {
+      "time": 573.95,
+      "rule": "pause_mid",
+      "pause": 1.24
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus alone; the night passes; Babu does not return",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 46,
+   "shot": 45,
+   "part": "",
+   "label": "45",
+   "title": "বাবুকে খোঁজা",
+   "start_frame": 13972,
+   "end_frame": 14144,
+   "frames": 172,
+   "start": 582.167,
+   "end": 589.333,
+   "duration": 7.167,
+   "cut_in": {
+    "time": 582.155,
+    "rule": "pause_mid",
+    "pause": 0.47
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "পরদিন খুঁজলেন। বাজারে, আত্মীয়ের বাড়িতে, বাসস্ট্যান্ডে।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S173",
+    "S174"
+   ],
+   "sentences": [
+    "S173",
+    "S174",
+    "S175"
+   ],
+   "sentence_count": 3,
+   "speech_start": 582.39,
+   "speech_end": 588.89,
+   "speech_seconds": 4.61,
+   "chars": 60,
+   "chars_per_second": 13.0,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S173-S174",
+     "start_frame": 13972,
+     "end_frame": 14099,
+     "frames": 127,
+     "start": 582.167,
+     "end": 587.458,
+     "duration": 5.292,
+     "cut_in": {
+      "time": 582.155,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the search: the bazaar shopkeeper; the relative's door, someone inside shakes his head (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S175-S175",
+     "start_frame": 14099,
+     "end_frame": 14144,
+     "frames": 45,
+     "start": 587.458,
+     "end": 589.333,
+     "duration": 1.875,
+     "cut_in": {
+      "time": 587.45,
+      "rule": "pause_mid",
+      "pause": 1.08
+     },
+     "cut_inside_speech": false,
+     "coverage": "the bus stand: a small adolescent silhouette far away in the crowd; Kuddus starts forward and stops (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 47,
+   "shot": 46,
+   "part": "",
+   "label": "46",
+   "title": "বাবুর মা",
+   "start_frame": 14144,
+   "end_frame": 14376,
+   "frames": 232,
+   "start": 589.333,
+   "end": 599.0,
+   "duration": 9.667,
+   "cut_in": {
+    "time": 589.335,
+    "rule": "pause_mid",
+    "pause": 0.89
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বাবুর মা প্রতিদিন দরজার দিকে চাইয়া থাকত।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S177"
+   ],
+   "sentences": [
+    "S176",
+    "S177",
+    "S178"
+   ],
+   "sentence_count": 3,
+   "speech_start": 589.78,
+   "speech_end": 598.52,
+   "speech_seconds": 7.28,
+   "chars": 88,
+   "chars_per_second": 12.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S176-S177",
+     "start_frame": 14144,
+     "end_frame": 14276,
+     "frames": 132,
+     "start": 589.333,
+     "end": 594.833,
+     "duration": 5.5,
+     "cut_in": {
+      "time": 589.335,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the bed, the pillow, the medicine bottle; the camera moves toward the open door; a hand comes to rest on the sheet (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S178-S178",
+     "start_frame": 14276,
+     "end_frame": 14376,
+     "frames": 100,
+     "start": 594.833,
+     "end": 599.0,
+     "duration": 4.167,
+     "cut_in": {
+      "time": 594.83,
+      "rule": "pause_mid",
+      "pause": 0.72
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus stands near the door; 'বাবু ফিরছে নাকি'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 48,
+   "shot": 47,
+   "part": "",
+   "label": "47",
+   "title": "স্ত্রীর শেষ প্রশ্ন",
+   "start_frame": 14376,
+   "end_frame": 14793,
+   "frames": 417,
+   "start": 599.0,
+   "end": 616.375,
+   "duration": 17.375,
+   "cut_in": {
+    "time": 599.015,
+    "rule": "pause_mid",
+    "pause": 0.99
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বউ মারা যাওনের আগের রাতেও জিগাইছিল, পোলাডা কি আইল?",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S181"
+   ],
+   "sentences": [
+    "S179",
+    "S180",
+    "S181",
+    "S182",
+    "S183",
+    "S184",
+    "S185"
+   ],
+   "sentence_count": 7,
+   "speech_start": 599.51,
+   "speech_end": 615.9,
+   "speech_seconds": 12.1,
+   "chars": 160,
+   "chars_per_second": 13.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S179-S180",
+     "start_frame": 14376,
+     "end_frame": 14462,
+     "frames": 86,
+     "start": 599.0,
+     "end": 602.583,
+     "duration": 3.583,
+     "cut_in": {
+      "time": 599.015,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "her illness worsens; she lies in bed",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S181-S183",
+     "start_frame": 14462,
+     "end_frame": 14661,
+     "frames": 199,
+     "start": 602.583,
+     "end": 610.875,
+     "duration": 8.292,
+     "cut_in": {
+      "time": 602.575,
+      "rule": "pause_mid",
+      "pause": 0.89
+     },
+     "cut_inside_speech": false,
+     "coverage": "her last question: 'পোলাডা কি আইল?'; her hand on his; a pause; 'আইতেছে। খবর দিছে' (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S184-S185",
+     "start_frame": 14661,
+     "end_frame": 14793,
+     "frames": 132,
+     "start": 610.875,
+     "end": 616.375,
+     "duration": 5.5,
+     "cut_in": {
+      "time": 610.855,
+      "rule": "pause_mid",
+      "pause": 0.79
+     },
+     "cut_inside_speech": false,
+     "coverage": "that too was a lie; Kuddus lowers his head; after her death he lives alone",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 49,
+   "shot": 48,
+   "part": "",
+   "label": "48",
+   "title": "বাসস্ট্যান্ডে দেখা",
+   "start_frame": 14793,
+   "end_frame": 15098,
+   "frames": 305,
+   "start": 616.375,
+   "end": 629.083,
+   "duration": 12.708,
+   "cut_in": {
+    "time": 616.395,
+    "rule": "pause_mid",
+    "pause": 0.99
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "একবার মনে হইছিল শহরের বাসস্ট্যান্ডে ওরে দেখছি মনে হয়। ডাকতে গিয়া ডাকলাম না।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S188",
+    "S189",
+    "S190"
+   ],
+   "sentences": [
+    "S186",
+    "S187",
+    "S188",
+    "S189",
+    "S190"
+   ],
+   "sentence_count": 5,
+   "speech_start": 616.89,
+   "speech_end": 628.69,
+   "speech_seconds": 9.28,
+   "chars": 120,
+   "chars_per_second": 12.9,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S186-S187",
+     "start_frame": 14793,
+     "end_frame": 14907,
+     "frames": 114,
+     "start": 616.375,
+     "end": 621.125,
+     "duration": 4.75,
+     "cut_in": {
+      "time": 616.395,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "present: Rashed asks, Kuddus shakes his head",
+     "needs_new_coverage": true,
+     "open_question": "present-time dialogue with no storyboard picture: carry it on the verandah two-shot of shot 49?"
+    },
+    {
+     "range": "S188-S190",
+     "start_frame": 14907,
+     "end_frame": 15098,
+     "frames": 191,
+     "start": 621.125,
+     "end": 629.083,
+     "duration": 7.958,
+     "cut_in": {
+      "time": 621.135,
+      "rule": "pause_mid",
+      "pause": 0.59
+     },
+     "cut_inside_speech": false,
+     "coverage": "the bus stand: Kuddus in the foreground, a young man's back-view silhouette far away; his hand rises and falls; the figure is lost among the passengers (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs",
+    "new_coverage",
+    "open_question"
+   ],
+   "note": ""
+  },
+  {
+   "order": 50,
+   "shot": 49,
+   "part": "",
+   "label": "49",
+   "title": "রাশেদকে বোঝানো",
+   "start_frame": 15098,
+   "end_frame": 15694,
+   "frames": 596,
+   "start": 629.083,
+   "end": 653.917,
+   "duration": 24.833,
+   "cut_in": {
+    "time": 629.1,
+    "rule": "pause_mid",
+    "pause": 0.82
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "তোরে আমি নির্দোষ কইতেছি না রাশেদ। তুই অন্যায় করছস।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S195",
+    "S196"
+   ],
+   "sentences": [
+    "S191",
+    "S192",
+    "S193",
+    "S194",
+    "S195",
+    "S196",
+    "S197",
+    "S198"
+   ],
+   "sentence_count": 8,
+   "speech_start": 629.51,
+   "speech_end": 653.45,
+   "speech_seconds": 19.31,
+   "chars": 250,
+   "chars_per_second": 12.9,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S191-S194",
+     "start_frame": 15098,
+     "end_frame": 15307,
+     "frames": 209,
+     "start": 629.083,
+     "end": 637.792,
+     "duration": 8.708,
+     "cut_in": {
+      "time": 629.1,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "verandah two-shot: 'ক্যান ডাকেন নাই?'; he looks at Rashed; 'যদি চিনে ফেলে আবার মুখ ফিরাইয়া নেয়?'; silence (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S195-S198",
+     "start_frame": 15307,
+     "end_frame": 15694,
+     "frames": 387,
+     "start": 637.792,
+     "end": 653.917,
+     "duration": 16.125,
+     "cut_in": {
+      "time": 637.8,
+      "rule": "pause_mid",
+      "pause": 0.76
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus's face close-up: 'তোরে আমি নির্দোষ কইতেছি না রাশেদ'; 'তোরে যদি সবাই চোর কইয়া দূরে সরাইয়া দেয়...'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "long_hold"
+   ],
+   "note": ""
+  },
+  {
+   "order": 51,
+   "shot": 50,
+   "part": "",
+   "label": "50",
+   "title": "বাবুকে হারানোর অনুশোচনা",
+   "start_frame": 15694,
+   "end_frame": 16248,
+   "frames": 554,
+   "start": 653.917,
+   "end": 677.0,
+   "duration": 23.083,
+   "cut_in": {
+    "time": 653.91,
+    "rule": "pause_mid",
+    "pause": 0.92
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমার পোলারে আমি দ্বিতীয়বার সুযোগ দিতে পারি নাই। তোর বেলায় ওই ভুলটা করতে চাই নাই।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S200",
+    "S201"
+   ],
+   "sentences": [
+    "S199",
+    "S200",
+    "S201",
+    "S202",
+    "S203",
+    "S204",
+    "S205"
+   ],
+   "sentence_count": 7,
+   "speech_start": 654.37,
+   "speech_end": 676.68,
+   "speech_seconds": 17.89,
+   "chars": 247,
+   "chars_per_second": 13.8,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S199-S201",
+     "start_frame": 15694,
+     "end_frame": 15928,
+     "frames": 234,
+     "start": 653.917,
+     "end": 663.667,
+     "duration": 9.75,
+     "cut_in": {
+      "time": 653.91,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed lowers his head; Kuddus's face in the foreground, the old wooden box behind: 'আমার পোলারে আমি দ্বিতীয়বার সুযোগ দিতে পারি নাই' (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S202-S205",
+     "start_frame": 15928,
+     "end_frame": 16248,
+     "frames": 320,
+     "start": 663.667,
+     "end": 677.0,
+     "duration": 13.333,
+     "cut_in": {
+      "time": 663.675,
+      "rule": "pause_mid",
+      "pause": 0.93
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed sits in the yard a long time; Kuddus never asked for forgiveness; 'পড়াশোনা ছাড়িস না'; 'স্কুলের গরিব পোলাপানের পাশে দাঁড়াস'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long"
+   ],
+   "note": ""
+  },
+  {
+   "order": 52,
+   "shot": 51,
+   "part": "",
+   "label": "51",
+   "title": "শহরে যাওয়া",
+   "start_frame": 16248,
+   "end_frame": 16402,
+   "frames": 154,
+   "start": 677.0,
+   "end": 683.417,
+   "duration": 6.417,
+   "cut_in": {
+    "time": 677.02,
+    "rule": "pause_mid",
+    "pause": 0.68
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমি গ্রাম ছাইড়া শহরে চইলা গেলাম। একটা ওয়ার্কশপে কাজ নিলাম। রাতে পড়াশোনা করতাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S206",
+    "S207",
+    "S208"
+   ],
+   "sentences": [
+    "S206",
+    "S207",
+    "S208"
+   ],
+   "sentence_count": 3,
+   "speech_start": 677.36,
+   "speech_end": 682.99,
+   "speech_seconds": 4.43,
+   "chars": 66,
+   "chars_per_second": 14.9,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S206-S206",
+     "start_frame": 16248,
+     "end_frame": 16308,
+     "frames": 60,
+     "start": 677.0,
+     "end": 679.5,
+     "duration": 2.5,
+     "cut_in": {
+      "time": 677.02,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the village lane: Rashed walks with a small bag on his shoulder (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S207-S207",
+     "start_frame": 16308,
+     "end_frame": 16356,
+     "frames": 48,
+     "start": 679.5,
+     "end": 681.5,
+     "duration": 2.0,
+     "cut_in": {
+      "time": 679.505,
+      "rule": "pause_mid",
+      "pause": 0.57
+     },
+     "cut_inside_speech": false,
+     "coverage": "the workshop corner: one hand on the part, the other on the tool (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S208-S208",
+     "start_frame": 16356,
+     "end_frame": 16402,
+     "frames": 46,
+     "start": 681.5,
+     "end": 683.417,
+     "duration": 1.917,
+     "cut_in": {
+      "time": 681.505,
+      "rule": "pause_mid",
+      "pause": 0.63
+     },
+     "cut_inside_speech": false,
+     "coverage": "night: a small lamp, a book open (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 53,
+   "shot": 52,
+   "part": "",
+   "label": "52",
+   "title": "চাকরি পাওয়া",
+   "start_frame": 16402,
+   "end_frame": 16481,
+   "frames": 79,
+   "start": 683.417,
+   "end": 686.708,
+   "duration": 3.292,
+   "cut_in": {
+    "time": 683.425,
+    "rule": "pause_mid",
+    "pause": 0.87
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বছর কয়েক পরে স্কুলে চাকরি পাইলাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S209"
+   ],
+   "sentences": [
+    "S209"
+   ],
+   "sentence_count": 1,
+   "speech_start": 683.86,
+   "speech_end": 686.1,
+   "speech_seconds": 2.24,
+   "chars": 28,
+   "chars_per_second": 12.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S209-S209",
+     "start_frame": 16402,
+     "end_frame": 16481,
+     "frames": 79,
+     "start": 683.417,
+     "end": 686.708,
+     "duration": 3.292,
+     "cut_in": {
+      "time": 683.425,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "a school office corner: Rashed with the appointment paper, a slight natural smile; transition from the white of the paper to the village yard's door (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 54,
+   "shot": 53,
+   "part": "",
+   "label": "53",
+   "title": "কুদ্দুসকে টাকা দেওয়া",
+   "start_frame": 16481,
+   "end_frame": 17066,
+   "frames": 585,
+   "start": 686.708,
+   "end": 711.083,
+   "duration": 24.375,
+   "cut_in": {
+    "time": 686.705,
+    "rule": "pause_mid",
+    "pause": 1.21
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "একদিন তাঁরে কিছু টাকা দিতে গেছিলাম। তিনি নিলেন না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S212",
+    "S213"
+   ],
+   "sentences": [
+    "S210",
+    "S211",
+    "S212",
+    "S213",
+    "S214",
+    "S215",
+    "S216",
+    "S217",
+    "S218",
+    "S219"
+   ],
+   "sentence_count": 10,
+   "speech_start": 687.31,
+   "speech_end": 710.64,
+   "speech_seconds": 16.94,
+   "chars": 223,
+   "chars_per_second": 13.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S210-S211",
+     "start_frame": 16481,
+     "end_frame": 16583,
+     "frames": 102,
+     "start": 686.708,
+     "end": 690.958,
+     "duration": 4.25,
+     "cut_in": {
+      "time": 686.705,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "back in the village; meeting Kuddus",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S212-S215",
+     "start_frame": 16583,
+     "end_frame": 16864,
+     "frames": 281,
+     "start": 690.958,
+     "end": 702.667,
+     "duration": 11.708,
+     "cut_in": {
+      "time": 690.955,
+      "rule": "pause_mid",
+      "pause": 0.83
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed offers folded money; Kuddus brings his hand close, then withdraws it; Rashed takes it back and lowers his hand (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S216-S219",
+     "start_frame": 16864,
+     "end_frame": 17066,
+     "frames": 202,
+     "start": 702.667,
+     "end": 711.083,
+     "duration": 8.417,
+     "cut_in": {
+      "time": 702.65,
+      "rule": "pause_mid",
+      "pause": 0.82
+     },
+     "cut_inside_speech": false,
+     "coverage": "'জমি গেছে। আবার জমি হইব। তোর জীবনটা আগে ঠিক কর'; he never raises the subject again",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long"
+   ],
+   "note": ""
+  },
+  {
+   "order": 55,
+   "shot": 54,
+   "part": "",
+   "label": "54",
+   "title": "গল্প বলা বন্ধ",
+   "start_frame": 17066,
+   "end_frame": 17279,
+   "frames": 213,
+   "start": 711.083,
+   "end": 719.958,
+   "duration": 8.875,
+   "cut_in": {
+    "time": 711.095,
+    "rule": "pause_mid",
+    "pause": 0.91
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বয়স বাড়ার লগে লগে কুদ্দুস চাচার গল্প করাও কমে গেল। চায়ের দোকানে আগের মতো বসতেন না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S220",
+    "S221"
+   ],
+   "sentences": [
+    "S220",
+    "S221",
+    "S222"
+   ],
+   "sentence_count": 3,
+   "speech_start": 711.55,
+   "speech_end": 719.6,
+   "speech_seconds": 6.69,
+   "chars": 95,
+   "chars_per_second": 14.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S220-S221",
+     "start_frame": 17066,
+     "end_frame": 17214,
+     "frames": 148,
+     "start": 711.083,
+     "end": 717.25,
+     "duration": 6.167,
+     "cut_in": {
+      "time": 711.095,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the tea stall wide with more empty space: Kuddus sits small, the empty bench beside him; Jalil looks at him once and returns to work (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S222-S222",
+     "start_frame": 17214,
+     "end_frame": 17279,
+     "frames": 65,
+     "start": 717.25,
+     "end": 719.958,
+     "duration": 2.708,
+     "cut_in": {
+      "time": 717.23,
+      "rule": "pause_mid",
+      "pause": 0.68
+     },
+     "cut_inside_speech": false,
+     "coverage": "he still goes to the bazaar once before Eid",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 56,
+   "shot": 55,
+   "part": "",
+   "label": "55",
+   "title": "নীল শার্ট",
+   "start_frame": 17279,
+   "end_frame": 17647,
+   "frames": 368,
+   "start": 719.958,
+   "end": 735.292,
+   "duration": 15.333,
+   "cut_in": {
+    "time": 719.95,
+    "rule": "pause_mid",
+    "pause": 0.7
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "একদিন দেখি, একটা পুরান নীল শার্ট হাতে নিয়া দর্জির দোকানে দাঁড়াইয়া আছেন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S223"
+   ],
+   "sentences": [
+    "S223",
+    "S224",
+    "S225",
+    "S226",
+    "S227"
+   ],
+   "sentence_count": 5,
+   "speech_start": 720.3,
+   "speech_end": 734.98,
+   "speech_seconds": 12.3,
+   "chars": 154,
+   "chars_per_second": 12.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S223-S224",
+     "start_frame": 17279,
+     "end_frame": 17445,
+     "frames": 166,
+     "start": 719.958,
+     "end": 726.875,
+     "duration": 6.917,
+     "cut_in": {
+      "time": 719.95,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the tailor's shop: the blue shirt in Kuddus's hand, the missing button; shirt close-up (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S225-S227",
+     "start_frame": 17445,
+     "end_frame": 17647,
+     "frames": 202,
+     "start": 726.875,
+     "end": 735.292,
+     "duration": 8.417,
+     "cut_in": {
+      "time": 726.87,
+      "rule": "pause_mid",
+      "pause": 0.7
+     },
+     "cut_inside_speech": false,
+     "coverage": "'চাচা, এইটা সেলাই করাইবেন?' 'হ।' 'নতুন একটা কিনলেই তো পারেন'; the tailor takes the cloth; Kuddus's face",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 57,
+   "shot": 56,
+   "part": "",
+   "label": "56",
+   "title": "এইটা বাবুর শার্ট",
+   "start_frame": 17647,
+   "end_frame": 17760,
+   "frames": 113,
+   "start": 735.292,
+   "end": 740.0,
+   "duration": 4.708,
+   "cut_in": {
+    "time": 735.285,
+    "rule": "pause_mid",
+    "pause": 0.61
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "চাচা কইলেন, এইটা বাবুর শার্ট।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S228"
+   ],
+   "sentences": [
+    "S228",
+    "S229"
+   ],
+   "sentence_count": 2,
+   "speech_start": 735.59,
+   "speech_end": 739.63,
+   "speech_seconds": 3.33,
+   "chars": 42,
+   "chars_per_second": 12.6,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S228-S229",
+     "start_frame": 17647,
+     "end_frame": 17760,
+     "frames": 113,
+     "start": 735.292,
+     "end": 740.0,
+     "duration": 4.708,
+     "cut_in": {
+      "time": 735.285,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Kuddus holds the shirt to his chest, the sewing machine behind; he looks down at it, then smiles very slightly; no flashback dissolve (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 58,
+   "shot": 57,
+   "part": "",
+   "label": "57",
+   "title": "শেষ অসুস্থতা",
+   "start_frame": 17760,
+   "end_frame": 18149,
+   "frames": 389,
+   "start": 740.0,
+   "end": 756.208,
+   "duration": 16.208,
+   "cut_in": {
+    "time": 739.995,
+    "rule": "pause_mid",
+    "pause": 0.73
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "কুদ্দুস চাচা অসুস্থ। দেখতে গিয়া দেখি, খাটে শুইয়া আছেন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S230",
+    "S231"
+   ],
+   "sentences": [
+    "S230",
+    "S231",
+    "S232",
+    "S233",
+    "S234",
+    "S235",
+    "S236"
+   ],
+   "sentence_count": 7,
+   "speech_start": 740.36,
+   "speech_end": 755.84,
+   "speech_seconds": 11.94,
+   "chars": 148,
+   "chars_per_second": 12.4,
+   "low_confidence_sentences": [
+    "S231",
+    "S232"
+   ],
+   "beats": [
+    {
+     "range": "S230-S232",
+     "start_frame": 17760,
+     "end_frame": 17978,
+     "frames": 218,
+     "start": 740.0,
+     "end": 749.083,
+     "duration": 9.083,
+     "cut_in": {
+      "time": 739.995,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "he is ill; Rashed finds him lying on the bed; the folded blue shirt at one side of the room (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S233-S236",
+     "start_frame": 17978,
+     "end_frame": 18149,
+     "frames": 171,
+     "start": 749.083,
+     "end": 756.208,
+     "duration": 7.125,
+     "cut_in": {
+      "time": 749.09,
+      "rule": "pause_mid",
+      "pause": 0.7
+     },
+     "cut_inside_speech": false,
+     "coverage": "'চাচা, ডাক্তার দেখাইছেন?' 'দেখাইছি।' 'ওষুধ খাইতেছেন?' 'হ।' - Rashed leans forward; Kuddus nods slightly (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "low_confidence_sentence"
+   ],
+   "note": "S231-S232 are low-confidence timing (interpolated)."
+  },
+  {
+   "order": 59,
+   "shot": 58,
+   "part": "",
+   "label": "58",
+   "title": "স্কুলের গরিব ছাত্র",
+   "start_frame": 18149,
+   "end_frame": 18644,
+   "frames": 495,
+   "start": 756.208,
+   "end": 776.833,
+   "duration": 20.625,
+   "cut_in": {
+    "time": 756.21,
+    "rule": "pause_mid",
+    "pause": 0.74
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "তোর স্কুলে গরিব পোলাপান আছে?",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S237"
+   ],
+   "sentences": [
+    "S237",
+    "S238",
+    "S239",
+    "S240",
+    "S241",
+    "S242",
+    "S243"
+   ],
+   "sentence_count": 7,
+   "speech_start": 756.58,
+   "speech_end": 776.38,
+   "speech_seconds": 14.91,
+   "chars": 164,
+   "chars_per_second": 11.0,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S237-S240",
+     "start_frame": 18149,
+     "end_frame": 18436,
+     "frames": 287,
+     "start": 756.208,
+     "end": 768.167,
+     "duration": 11.958,
+     "cut_in": {
+      "time": 756.21,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "'তোর স্কুলে গরিব পোলাপান আছে?' 'আছে।' 'পরীক্ষার ফরম ফিলাপ করতে পারে না, এমন কেউ?' 'আছে চাচা।' (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S241-S243",
+     "start_frame": 18436,
+     "end_frame": 18644,
+     "frames": 208,
+     "start": 768.167,
+     "end": 776.833,
+     "duration": 8.667,
+     "cut_in": {
+      "time": 768.16,
+      "rule": "pause_mid",
+      "pause": 0.7
+     },
+     "cut_inside_speech": false,
+     "coverage": "silence; 'একদিন তোর স্কুলে যামু'; 'শরীর ভালো হইলে যাইয়েন'; Kuddus looks toward the door; small reframing along his eyeline (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long"
+   ],
+   "note": ""
+  },
+  {
+   "order": 60,
+   "shot": 59,
+   "part": "",
+   "label": "59",
+   "title": "খবর",
+   "start_frame": 18644,
+   "end_frame": 18727,
+   "frames": 83,
+   "start": 776.833,
+   "end": 780.292,
+   "duration": 3.458,
+   "cut_in": {
+    "time": 776.83,
+    "rule": "pause_mid",
+    "pause": 0.9
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "এর কয়েক দিন পরই কুদ্দুস চাচা মারা গেলেন।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S245"
+   ],
+   "sentences": [
+    "S244",
+    "S245"
+   ],
+   "sentence_count": 2,
+   "speech_start": 777.28,
+   "speech_end": 781.76,
+   "speech_seconds": 3.69,
+   "chars": 53,
+   "chars_per_second": 14.4,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S244-S244",
+     "start_frame": 18644,
+     "end_frame": 18693,
+     "frames": 49,
+     "start": 776.833,
+     "end": 778.875,
+     "duration": 2.042,
+     "cut_in": {
+      "time": 776.83,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the neighbour at the open door: he pushes it a little with his hand, then looks toward the next house (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": "S244 'তিনি আর কোনো কথা কইলেন না' is bridged over this shot so it is not under 2 s; the alternative is to keep S244 in shot 58 (Kuddus in bed) and let shot 59 run about 1.5 s"
+    },
+    {
+     "range": "S245a-S245a",
+     "start_frame": 18693,
+     "end_frame": 18727,
+     "frames": 34,
+     "start": 778.875,
+     "end": 780.292,
+     "duration": 1.417,
+     "cut_in": {
+      "time": 778.855,
+      "rule": "pause_mid",
+      "pause": 0.79
+     },
+     "cut_inside_speech": false,
+     "coverage": "'এর কয়েক দিন পরই' - the same yard, the neighbour at the door",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "open_question"
+   ],
+   "note": "The cue quotes S245 only; the entry ends at the word boundary before 'কুদ্দুস চাচা মারা গেলেন'."
+  },
+  {
+   "order": 61,
+   "shot": 60,
+   "part": "",
+   "label": "60",
+   "title": "খালি ঘর",
+   "start_frame": 18727,
+   "end_frame": 18771,
+   "frames": 44,
+   "start": 780.292,
+   "end": 782.125,
+   "duration": 1.833,
+   "cut_in": {
+    "time": 780.31,
+    "rule": "word_boundary:কুদ্দুস",
+    "pause": 0.0
+   },
+   "cut_inside_speech": true,
+   "storyboard_cue": "রাতে নাকি বুকে ব্যথা উঠছিল। পাশে পানির গ্লাস।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "cue-line-not-spoken",
+   "cue_sentences": [],
+   "sentences": [
+    "S245"
+   ],
+   "sentence_count": 1,
+   "speech_start": 779.25,
+   "speech_end": 781.76,
+   "speech_seconds": 2.51,
+   "chars": 33,
+   "chars_per_second": 13.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S245b-S245b",
+     "start_frame": 18727,
+     "end_frame": 18771,
+     "frames": 44,
+     "start": 780.292,
+     "end": 782.125,
+     "duration": 1.833,
+     "cut_in": {
+      "time": 780.31,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": true,
+     "coverage": "the empty room: a wooden chair by the bed, a glass of water on the table, cloth on the alna, the blue shirt rolled up; no character animation (as storyboard) - silent insert under 'কুদ্দুস চাচা মারা গেলেন' and the pause",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:cue-line-not-spoken"
+   ],
+   "note": "Silent insert inside S245; the cue line is not spoken."
+  },
+  {
+   "order": 62,
+   "shot": 61,
+   "part": "",
+   "label": "61",
+   "title": "জানাজায় ফিরে আসা",
+   "start_frame": 18771,
+   "end_frame": 18887,
+   "frames": 116,
+   "start": 782.125,
+   "end": 786.958,
+   "duration": 4.833,
+   "cut_in": {
+    "time": 782.125,
+    "rule": "pause_mid",
+    "pause": 0.73
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "কুদ্দুস চাচার জানাজায় এগারো জন মানুষ হইছিল।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S246"
+   ],
+   "sentences": [
+    "S246",
+    "S247"
+   ],
+   "sentence_count": 2,
+   "speech_start": 782.49,
+   "speech_end": 786.62,
+   "speech_seconds": 3.64,
+   "chars": 50,
+   "chars_per_second": 13.7,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S246-S246",
+     "start_frame": 18771,
+     "end_frame": 18834,
+     "frames": 63,
+     "start": 782.125,
+     "end": 784.75,
+     "duration": 2.625,
+     "cut_in": {
+      "time": 782.125,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "cemetery master from chapter 1: the same angle and geography, eleven attendees in the same positions, more empty area (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S247-S247",
+     "start_frame": 18834,
+     "end_frame": 18887,
+     "frames": 53,
+     "start": 784.75,
+     "end": 786.958,
+     "duration": 2.208,
+     "cut_in": {
+      "time": 784.755,
+      "rule": "pause_mid",
+      "pause": 0.49
+     },
+     "cut_inside_speech": false,
+     "coverage": "they start to leave",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 63,
+   "shot": 62,
+   "part": "",
+   "label": "62",
+   "title": "শেষবারের মতো মিথ্যাবাদী",
+   "start_frame": 18887,
+   "end_frame": 19118,
+   "frames": 231,
+   "start": 786.958,
+   "end": 796.583,
+   "duration": 9.625,
+   "cut_in": {
+    "time": 786.955,
+    "rule": "pause_mid",
+    "pause": 0.67
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "পোলাটা যদি সত্যিই দুবাই থাকত, খবর পাইত না?",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S249"
+   ],
+   "sentences": [
+    "S248",
+    "S249"
+   ],
+   "sentence_count": 2,
+   "speech_start": 787.29,
+   "speech_end": 796.21,
+   "speech_seconds": 8.19,
+   "chars": 91,
+   "chars_per_second": 11.1,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S248-S248",
+     "start_frame": 18887,
+     "end_frame": 18989,
+     "frames": 102,
+     "start": 786.958,
+     "end": 791.208,
+     "duration": 4.25,
+     "cut_in": {
+      "time": 786.955,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Jalil's tea stall again: three men talking, one with a cup in his hand (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S249-S249",
+     "start_frame": 18989,
+     "end_frame": 19118,
+     "frames": 129,
+     "start": 791.208,
+     "end": 796.583,
+     "duration": 5.375,
+     "cut_in": {
+      "time": 791.205,
+      "rule": "pause_mid",
+      "pause": 0.73
+     },
+     "cut_inside_speech": false,
+     "coverage": "the question; the other shakes his head; Jalil's smile is not fully there (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 64,
+   "shot": 63,
+   "part": "",
+   "label": "63",
+   "title": "রাশেদের দাঁড়িয়ে যাওয়া",
+   "start_frame": 19118,
+   "end_frame": 19936,
+   "frames": 818,
+   "start": 796.583,
+   "end": 830.667,
+   "duration": 34.083,
+   "cut_in": {
+    "time": 796.58,
+    "rule": "pause_mid",
+    "pause": 0.74
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আমি সেদিন আর চুপ থাকতে পারলাম না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S250"
+   ],
+   "sentences": [
+    "S250",
+    "S251",
+    "S252",
+    "S253",
+    "S254",
+    "S255",
+    "S256",
+    "S257",
+    "S258",
+    "S259",
+    "S260",
+    "S261"
+   ],
+   "sentence_count": 12,
+   "speech_start": 796.95,
+   "speech_end": 830.26,
+   "speech_seconds": 24.06,
+   "chars": 294,
+   "chars_per_second": 12.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S250-S252",
+     "start_frame": 19118,
+     "end_frame": 19314,
+     "frames": 196,
+     "start": 796.583,
+     "end": 804.75,
+     "duration": 8.167,
+     "cut_in": {
+      "time": 796.58,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed stands up from the bench, one hand on it for support: 'কুদ্দুস চাচার কোনো পোলা দুবাই থাকে না'; everyone looks at him (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S253-S259",
+     "start_frame": 19314,
+     "end_frame": 19778,
+     "frames": 464,
+     "start": 804.75,
+     "end": 824.083,
+     "duration": 19.333,
+     "cut_in": {
+      "time": 804.745,
+      "rule": "pause_mid",
+      "pause": 0.57
+     },
+     "cut_inside_speech": false,
+     "coverage": "closer composition: the account of Babu - the two hundred taka, the thief, the boy who left and never returned",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S260-S261",
+     "start_frame": 19778,
+     "end_frame": 19936,
+     "frames": 158,
+     "start": 824.083,
+     "end": 830.667,
+     "duration": 6.583,
+     "cut_in": {
+      "time": 824.09,
+      "rule": "pause_mid",
+      "pause": 1.64
+     },
+     "cut_inside_speech": false,
+     "coverage": "Jalil's question 'তুই এসব জানলি কেমনে?'; Rashed stays silent",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "long_hold"
+   ],
+   "note": ""
+  },
+  {
+   "order": 65,
+   "shot": 64,
+   "part": "",
+   "label": "64",
+   "title": "আট হাজার টাকা আমিই নিয়েছিলাম",
+   "start_frame": 19936,
+   "end_frame": 20630,
+   "frames": 694,
+   "start": 830.667,
+   "end": 859.583,
+   "duration": 28.917,
+   "cut_in": {
+    "time": 830.66,
+    "rule": "pause_mid",
+    "pause": 0.8
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "আট হাজার টাকা আমিও চুরি করছিলাম।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S262"
+   ],
+   "sentences": [
+    "S262",
+    "S263",
+    "S264",
+    "S265",
+    "S266",
+    "S267",
+    "S268",
+    "S269",
+    "S270"
+   ],
+   "sentence_count": 9,
+   "speech_start": 831.06,
+   "speech_end": 859.05,
+   "speech_seconds": 21.41,
+   "chars": 247,
+   "chars_per_second": 11.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S262-S263",
+     "start_frame": 19936,
+     "end_frame": 20139,
+     "frames": 203,
+     "start": 830.667,
+     "end": 839.125,
+     "duration": 8.458,
+     "cut_in": {
+      "time": 830.66,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed close-up: 'আট হাজার টাকা আমিও চুরি করছিলাম'; no one speaks (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S264-S268",
+     "start_frame": 20139,
+     "end_frame": 20501,
+     "frames": 362,
+     "start": 839.125,
+     "end": 854.208,
+     "duration": 15.083,
+     "cut_in": {
+      "time": 839.145,
+      "rule": "pause_mid",
+      "pause": 0.83
+     },
+     "cut_inside_speech": false,
+     "coverage": "the fund, the treatment, Kuddus knew and took the blame, sold his last land",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S269-S270",
+     "start_frame": 20501,
+     "end_frame": 20630,
+     "frames": 129,
+     "start": 854.208,
+     "end": 859.583,
+     "duration": 5.375,
+     "cut_in": {
+      "time": 854.225,
+      "rule": "pause_mid",
+      "pause": 1.05
+     },
+     "cut_inside_speech": false,
+     "coverage": "cup contact insert: Jalil puts the cup down (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "long_hold"
+   ],
+   "note": ""
+  },
+  {
+   "order": 66,
+   "shot": 65,
+   "part": "",
+   "label": "65",
+   "title": "সবাই চুপ",
+   "start_frame": 20630,
+   "end_frame": 21168,
+   "frames": 538,
+   "start": 859.583,
+   "end": 882.0,
+   "duration": 22.417,
+   "cut_in": {
+    "time": 859.6,
+    "rule": "pause_mid",
+    "pause": 1.1
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "কেউ আমারে গালি দিল না। কেউ কিছু বললও না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S271",
+    "S272"
+   ],
+   "sentences": [
+    "S271",
+    "S272",
+    "S273",
+    "S274",
+    "S275"
+   ],
+   "sentence_count": 5,
+   "speech_start": 860.15,
+   "speech_end": 881.34,
+   "speech_seconds": 18.04,
+   "chars": 206,
+   "chars_per_second": 11.4,
+   "low_confidence_sentences": [
+    "S275"
+   ],
+   "beats": [
+    {
+     "range": "S271-S272",
+     "start_frame": 20630,
+     "end_frame": 20727,
+     "frames": 97,
+     "start": 859.583,
+     "end": 863.625,
+     "duration": 4.042,
+     "cut_in": {
+      "time": 859.6,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "no one abuses him; no one says anything: Jalil looks down; a customer turns his face away (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S273-S273",
+     "start_frame": 20727,
+     "end_frame": 20880,
+     "frames": 153,
+     "start": 863.625,
+     "end": 870.0,
+     "duration": 6.375,
+     "cut_in": {
+      "time": 863.61,
+      "rule": "pause_mid",
+      "pause": 0.8
+     },
+     "cut_inside_speech": false,
+     "coverage": "the Head Sir on the bench in front of the shop, head bowed (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S274-S275",
+     "start_frame": 20880,
+     "end_frame": 21168,
+     "frames": 288,
+     "start": 870.0,
+     "end": 882.0,
+     "duration": 12.0,
+     "cut_in": {
+      "time": 870.015,
+      "rule": "pause_mid",
+      "pause": 1.09
+     },
+     "cut_inside_speech": false,
+     "coverage": "did they believe him? the thing held in his chest for fifteen years came out",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long",
+    "low_confidence_sentence"
+   ],
+   "note": "S275 is low-confidence timing (interpolated)."
+  },
+  {
+   "order": 67,
+   "shot": 66,
+   "part": "",
+   "label": "66",
+   "title": "পুরোনো বাড়িতে ফিরে যাওয়া",
+   "start_frame": 21168,
+   "end_frame": 21612,
+   "frames": 444,
+   "start": 882.0,
+   "end": 900.5,
+   "duration": 18.5,
+   "cut_in": {
+    "time": 882.005,
+    "rule": "pause_mid",
+    "pause": 1.33
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "বাজার থেইকা কুদ্দুস চাচার বাড়িতে গেলাম। ঘরের ভিতরে গিয়া কাঠের বাক্সটা খুললাম।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S276",
+    "S277",
+    "S278",
+    "S279",
+    "S280",
+    "S281",
+    "S282"
+   ],
+   "sentences": [
+    "S276",
+    "S277",
+    "S278",
+    "S279",
+    "S280",
+    "S281",
+    "S282"
+   ],
+   "sentence_count": 7,
+   "speech_start": 882.67,
+   "speech_end": 900.03,
+   "speech_seconds": 12.5,
+   "chars": 174,
+   "chars_per_second": 13.9,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S276-S277",
+     "start_frame": 21168,
+     "end_frame": 21278,
+     "frames": 110,
+     "start": 882.0,
+     "end": 886.583,
+     "duration": 4.583,
+     "cut_in": {
+      "time": 882.005,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the house: the door is open (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S278-S281",
+     "start_frame": 21278,
+     "end_frame": 21537,
+     "frames": 259,
+     "start": 886.583,
+     "end": 897.375,
+     "duration": 10.792,
+     "cut_in": {
+      "time": 886.595,
+      "rule": "pause_mid",
+      "pause": 0.69
+     },
+     "cut_inside_speech": false,
+     "coverage": "the yard: Halima Khala; 'চাচার জিনিসপত্র গুছাইছেন?' 'আর কী আছে বাবা? কয়েকটা কাপড়চোপড়'",
+     "needs_new_coverage": true,
+     "open_question": "the storyboard goes from the exterior wide straight into the room; the yard conversation has no picture"
+    },
+    {
+     "range": "S282-S282",
+     "start_frame": 21537,
+     "end_frame": 21612,
+     "frames": 75,
+     "start": 897.375,
+     "end": 900.5,
+     "duration": 3.125,
+     "cut_in": {
+      "time": 897.38,
+      "rule": "pause_mid",
+      "pause": 1.06
+     },
+     "cut_inside_speech": false,
+     "coverage": "inside: Rashed crouches at the wooden box and opens the lid with both hands (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs",
+    "new_coverage",
+    "open_question"
+   ],
+   "note": "The cue joins S276 and S282; S277-S281 are spoken between them."
+  },
+  {
+   "order": 68,
+   "shot": 67,
+   "part": "",
+   "label": "67",
+   "title": "বাবুর হিসাব",
+   "start_frame": 21612,
+   "end_frame": 21926,
+   "frames": 314,
+   "start": 900.5,
+   "end": 913.583,
+   "duration": 13.083,
+   "cut_in": {
+    "time": 900.51,
+    "rule": "pause_mid",
+    "pause": 0.96
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "ভিতরে একটা পুরান খাতা। বাবুর স্কুলের বেতন। বাবুর পরীক্ষার ফি। বাবুর জামার টাকা।",
+   "cue_is_exact_script_quote": false,
+   "cue_kind": "wording-differs",
+   "cue_sentences": [
+    "S283",
+    "S284",
+    "S285",
+    "S286",
+    "S287"
+   ],
+   "sentences": [
+    "S283",
+    "S284",
+    "S285",
+    "S286",
+    "S287",
+    "S288"
+   ],
+   "sentence_count": 6,
+   "speech_start": 900.99,
+   "speech_end": 913.06,
+   "speech_seconds": 8.9,
+   "chars": 102,
+   "chars_per_second": 11.5,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S283-S284",
+     "start_frame": 21612,
+     "end_frame": 21717,
+     "frames": 105,
+     "start": 900.5,
+     "end": 904.875,
+     "duration": 4.375,
+     "cut_in": {
+      "time": 900.51,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "the notebook: a few handwritten accounts (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S285-S287",
+     "start_frame": 21717,
+     "end_frame": 21846,
+     "frames": 129,
+     "start": 904.875,
+     "end": 910.25,
+     "duration": 5.375,
+     "cut_in": {
+      "time": 904.885,
+      "rule": "pause_mid",
+      "pause": 0.93
+     },
+     "cut_inside_speech": false,
+     "coverage": "the finger moves from entry to entry: Babu's school fee, exam fee, shirt money (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S288-S288",
+     "start_frame": 21846,
+     "end_frame": 21926,
+     "frames": 80,
+     "start": 910.25,
+     "end": 913.583,
+     "duration": 3.333,
+     "cut_in": {
+      "time": 910.23,
+      "rule": "no_pause",
+      "pause": 0.0
+     },
+     "cut_inside_speech": true,
+     "coverage": "the last page: no more accounts",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "cue:wording-differs"
+   ],
+   "note": ""
+  },
+  {
+   "order": 69,
+   "shot": 68,
+   "part": "",
+   "label": "68",
+   "title": "নীল শার্ট",
+   "start_frame": 21926,
+   "end_frame": 22128,
+   "frames": 202,
+   "start": 913.583,
+   "end": 922.0,
+   "duration": 8.417,
+   "cut_in": {
+    "time": 913.585,
+    "rule": "pause_mid",
+    "pause": 1.05
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "খাতার নিচে ভাঁজ করা নীল শার্টটা ছিল।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S289"
+   ],
+   "sentences": [
+    "S289",
+    "S290",
+    "S291"
+   ],
+   "sentence_count": 3,
+   "speech_start": 914.11,
+   "speech_end": 921.57,
+   "speech_seconds": 5.2,
+   "chars": 69,
+   "chars_per_second": 13.3,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S289-S290",
+     "start_frame": 21926,
+     "end_frame": 22073,
+     "frames": 147,
+     "start": 913.583,
+     "end": 919.708,
+     "duration": 6.125,
+     "cut_in": {
+      "time": 913.585,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "insert close-up: the blue shirt under the notebook; the missing button (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S291-S291",
+     "start_frame": 22073,
+     "end_frame": 22128,
+     "frames": 55,
+     "start": 919.708,
+     "end": 922.0,
+     "duration": 2.292,
+     "cut_in": {
+      "time": 919.715,
+      "rule": "pause_mid",
+      "pause": 1.27
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed takes the shirt in his hand; his profile (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [],
+   "note": ""
+  },
+  {
+   "order": 70,
+   "shot": 69,
+   "part": "",
+   "label": "69",
+   "title": "হালিমা খালার কথা",
+   "start_frame": 22128,
+   "end_frame": 22692,
+   "frames": 564,
+   "start": 922.0,
+   "end": 945.5,
+   "duration": 23.5,
+   "cut_in": {
+    "time": 922.005,
+    "rule": "pause_mid",
+    "pause": 0.87
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "কুদ্দুস কইত, বাবু আইলে শার্টডা দেখাইব।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S293"
+   ],
+   "sentences": [
+    "S292",
+    "S293",
+    "S294",
+    "S295",
+    "S296",
+    "S297",
+    "S298"
+   ],
+   "sentence_count": 7,
+   "speech_start": 922.44,
+   "speech_end": 944.97,
+   "speech_seconds": 17.59,
+   "chars": 194,
+   "chars_per_second": 11.0,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S292-S294",
+     "start_frame": 22128,
+     "end_frame": 22396,
+     "frames": 268,
+     "start": 922.0,
+     "end": 933.167,
+     "duration": 11.167,
+     "cut_in": {
+      "time": 922.005,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Halima Khala at the door: 'ওইটা নামাইও না বাবা'; he folds the shirt back (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S295-S298",
+     "start_frame": 22396,
+     "end_frame": 22692,
+     "frames": 296,
+     "start": 933.167,
+     "end": 945.5,
+     "duration": 12.333,
+     "cut_in": {
+      "time": 933.185,
+      "rule": "pause_mid",
+      "pause": 1.15
+     },
+     "cut_inside_speech": false,
+     "coverage": "'খালা, চাচা কি কোনোদিন বাবুর ঠিকানা পাইছিল?'; she shakes her head; 'না বাবা। শুধু কইত, একদিন আইব'",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long"
+   ],
+   "note": ""
+  },
+  {
+   "order": 71,
+   "shot": 70,
+   "part": "",
+   "label": "70",
+   "title": "দরজাটা খোলা থাকুক",
+   "start_frame": 22692,
+   "end_frame": 23198,
+   "frames": 506,
+   "start": 945.5,
+   "end": 966.583,
+   "duration": 21.083,
+   "cut_in": {
+    "time": 945.485,
+    "rule": "pause_mid",
+    "pause": 1.03
+   },
+   "cut_inside_speech": false,
+   "storyboard_cue": "ঘর থেকে বাইর হওয়ার সময় দরজাটা টান দিয়া বন্ধ করতে গিয়া থাইমা গেলাম। খোলা থাকুক। মানুষটা সারাজীবন দরজাটা বন্ধ করেন নাই। আমি আর বন্ধ করলাম না।",
+   "cue_is_exact_script_quote": true,
+   "cue_kind": "exact",
+   "cue_sentences": [
+    "S302",
+    "S303",
+    "S304",
+    "S305"
+   ],
+   "sentences": [
+    "S299",
+    "S300",
+    "S301",
+    "S302",
+    "S303",
+    "S304",
+    "S305"
+   ],
+   "sentence_count": 7,
+   "speech_start": 946.0,
+   "speech_end": 966.36,
+   "speech_seconds": 15.35,
+   "chars": 218,
+   "chars_per_second": 14.2,
+   "low_confidence_sentences": [],
+   "beats": [
+    {
+     "range": "S299-S301",
+     "start_frame": 22692,
+     "end_frame": 22925,
+     "frames": 233,
+     "start": 945.5,
+     "end": 955.208,
+     "duration": 9.708,
+     "cut_in": {
+      "time": 945.485,
+      "rule": "shot_start",
+      "pause": 0.0
+     },
+     "cut_inside_speech": false,
+     "coverage": "Rashed at the door; the rusty hook beside it (named in the narration, present in the storyboard's final wide)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    },
+    {
+     "range": "S302-S305",
+     "start_frame": 22925,
+     "end_frame": 23198,
+     "frames": 273,
+     "start": 955.208,
+     "end": 966.583,
+     "duration": 11.375,
+     "cut_in": {
+      "time": 955.19,
+      "rule": "pause_mid",
+      "pause": 0.92
+     },
+     "cut_inside_speech": false,
+     "coverage": "he starts to close the door, stops, lets go; looks inside once; crosses the yard and leaves; the static wide holds on the open door to the end (as storyboard)",
+     "needs_new_coverage": false,
+     "open_question": ""
+    }
+   ],
+   "flags": [
+    "long"
+   ],
+   "note": "The narration ends 0.21 s before the audio does; the film ends with the audio."
+  }
+ ]
+}
