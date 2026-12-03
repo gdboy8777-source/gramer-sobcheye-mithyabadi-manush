@@ -1,0 +1,753 @@
+{
+ "kuddus": {
+  "dn": "কুদ্দুস চাচা",
+  "en": "Kuddus Chacha — present",
+  "template": "karim",
+  "cm": 153,
+  "scene_scale": 0.9563,
+  "group": "principal",
+  "note": "Karim baseline, unchanged (storyboard casting).",
+  "palette": [
+   [
+    "skin",
+    "#c99068"
+   ],
+   [
+    "hair",
+    "#6b6b70"
+   ],
+   [
+    "panjabi",
+    "#e9dfc8"
+   ],
+   [
+    "placket",
+    "#d9a441"
+   ],
+   [
+    "pajama",
+    "#e5dcc5"
+   ]
+  ]
+ },
+ "kuddus_past": {
+  "dn": "কুদ্দুস চাচা (আগে)",
+  "en": "Kuddus — flashback, about 45",
+  "template": "anwar",
+  "cm": 153,
+  "scene_scale": 0.9563,
+  "group": "principal",
+  "note": "Karim's face on the shirt-and-lungi template: darker hair, no panjabi, so the flashback reads as a different time.",
+  "palette": [
+   [
+    "skin",
+    "#c99068"
+   ],
+   [
+    "hair",
+    "#55545a"
+   ],
+   [
+    "shirt",
+    "#8a9a6a"
+   ],
+   [
+    "lungi",
+    "#5b5148"
+   ],
+   [
+    "lungi border",
+    "#c2b795"
+   ]
+  ]
+ },
+ "rashed_teen": {
+  "dn": "রাশেদ (১৭)",
+  "en": "Rashed at 17 — school",
+  "template": "rakib",
+  "cm": 160,
+  "scene_scale": 1.0,
+  "group": "principal",
+  "note": "Rakib's face in a school uniform: white shirt, navy trousers.",
+  "palette": [
+   [
+    "skin",
+    "#be855e"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "shirt",
+    "#f1ede2"
+   ],
+   [
+    "trousers",
+    "#2f3b55"
+   ]
+  ]
+ },
+ "rashed": {
+  "dn": "রাশেদ (৩২)",
+  "en": "Rashed at 32 — present",
+  "template": "rakib",
+  "cm": 162,
+  "scene_scale": 1.0125,
+  "group": "principal",
+  "note": "Rakib baseline, unchanged (storyboard casting).",
+  "palette": [
+   [
+    "skin",
+    "#be855e"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "shirt",
+    "#62858a"
+   ],
+   [
+    "trousers",
+    "#454f60"
+   ]
+  ]
+ },
+ "rahima": {
+  "dn": "রহিমা",
+  "en": "Rahima — Rashed's mother",
+  "template": "amena",
+  "cm": 149,
+  "scene_scale": 0.9313,
+  "group": "principal",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b97a52"
+   ],
+   [
+    "hair",
+    "#332d30"
+   ],
+   [
+    "sari",
+    "#657653"
+   ],
+   [
+    "border",
+    "#eee2c7"
+   ],
+   [
+    "blouse",
+    "#48563e"
+   ]
+  ]
+ },
+ "babu": {
+  "dn": "বাবু (ক্লাস সেভেন)",
+  "en": "Babu — class 7, about 13",
+  "template": "rakib",
+  "cm": 142,
+  "scene_scale": 1.0085,
+  "group": "principal",
+  "note": "New adolescent variant: the rakib_child baseline reads as a small child, so Babu is built on a 0.88 body with a square head. He wears the blue shirt that Kuddus later keeps.",
+  "palette": [
+   [
+    "skin",
+    "#c48a62"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "shirt",
+    "#3f78a8"
+   ],
+   [
+    "trousers",
+    "#3b4250"
+   ]
+  ]
+ },
+ "halima": {
+  "dn": "হালিমা খালা",
+  "en": "Halima Khala — elderly neighbour",
+  "template": "amena",
+  "cm": 148,
+  "scene_scale": 0.925,
+  "group": "principal",
+  "note": "New elderly female variant on the Amena costume: grey hair under the veil, off-white sari, maroon border. Shiuli is not used (the storyboard needs costume and role approval first).",
+  "palette": [
+   [
+    "skin",
+    "#b07a58"
+   ],
+   [
+    "hair",
+    "#8d8a86"
+   ],
+   [
+    "sari",
+    "#cfc7b6"
+   ],
+   [
+    "border",
+    "#7d4038"
+   ],
+   [
+    "blouse",
+    "#7a5a52"
+   ]
+  ]
+ },
+ "jalil": {
+  "dn": "জলিল",
+  "en": "Jalil — tea-shop keeper",
+  "template": "anwar",
+  "cm": 166,
+  "scene_scale": 1.0375,
+  "group": "principal",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b5773f"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "shirt",
+    "#52778b"
+   ],
+   [
+    "lungi",
+    "#4f5d49"
+   ],
+   [
+    "lungi border",
+    "#c2b795"
+   ]
+  ]
+ },
+ "head_sir": {
+  "dn": "হেড স্যার",
+  "en": "Head Sir — school years",
+  "template": "mahbub",
+  "cm": 163,
+  "scene_scale": 1.0188,
+  "group": "supporting",
+  "note": "Mahbub costume: white rolled-sleeve shirt, dark trousers, glasses.",
+  "palette": [
+   [
+    "skin",
+    "#b67d58"
+   ],
+   [
+    "hair",
+    "#2f2b2c"
+   ],
+   [
+    "shirt",
+    "#e6e8e3"
+   ],
+   [
+    "trousers",
+    "#3c4650"
+   ]
+  ]
+ },
+ "head_sir_old": {
+  "dn": "হেড স্যার (এখন)",
+  "en": "Head Sir — present",
+  "template": "mahbub",
+  "cm": 163,
+  "scene_scale": 1.0188,
+  "group": "supporting",
+  "note": "The same man fifteen years later: grey hair, age lines.",
+  "palette": [
+   [
+    "skin",
+    "#b67d58"
+   ],
+   [
+    "hair",
+    "#77767a"
+   ],
+   [
+    "shirt",
+    "#e6e8e3"
+   ],
+   [
+    "trousers",
+    "#3c4650"
+   ]
+  ]
+ },
+ "imam": {
+  "dn": "ইমাম",
+  "en": "Imam",
+  "template": "karim",
+  "cm": 160,
+  "scene_scale": 1.0,
+  "group": "supporting",
+  "note": "Karim costume: white tupi, white beard, plain panjabi.",
+  "palette": [
+   [
+    "skin",
+    "#b9805a"
+   ],
+   [
+    "hair",
+    "#8a8884"
+   ],
+   [
+    "panjabi",
+    "#e9e4d6"
+   ],
+   [
+    "placket",
+    "#b9b29f"
+   ],
+   [
+    "pajama",
+    "#e5dcc5"
+   ],
+   [
+    "beard",
+    "#d8d5cd"
+   ],
+   [
+    "tupi",
+    "#f3f0e8"
+   ]
+  ]
+ },
+ "elder_a": {
+  "dn": "মুরুব্বি ১",
+  "en": "Mosque elder A",
+  "template": "karim",
+  "cm": 158,
+  "scene_scale": 0.9875,
+  "group": "supporting",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b9805a"
+   ],
+   [
+    "hair",
+    "#6f6d6c"
+   ],
+   [
+    "panjabi",
+    "#cfd6d2"
+   ],
+   [
+    "placket",
+    "#9aa7a0"
+   ],
+   [
+    "pajama",
+    "#e5dcc5"
+   ],
+   [
+    "beard",
+    "#bdb9b0"
+   ],
+   [
+    "tupi",
+    "#e9e4d6"
+   ]
+  ]
+ },
+ "elder_b": {
+  "dn": "মুরুব্বি ২",
+  "en": "Mosque elder B",
+  "template": "karim",
+  "cm": 162,
+  "scene_scale": 1.0125,
+  "group": "supporting",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#a8704c"
+   ],
+   [
+    "hair",
+    "#3a3536"
+   ],
+   [
+    "panjabi",
+    "#d9cfb9"
+   ],
+   [
+    "placket",
+    "#a8997a"
+   ],
+   [
+    "pajama",
+    "#e5dcc5"
+   ],
+   [
+    "beard",
+    "#4a4445"
+   ]
+  ]
+ },
+ "nurse": {
+  "dn": "নার্স",
+  "en": "Nurse",
+  "template": "amena",
+  "cm": 150,
+  "scene_scale": 0.9375,
+  "group": "supporting",
+  "note": "Amena costume in white with a pale blue border.",
+  "palette": [
+   [
+    "skin",
+    "#b97a52"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "sari",
+    "#f1efe8"
+   ],
+   [
+    "border",
+    "#a9c0cc"
+   ],
+   [
+    "blouse",
+    "#e9e6dd"
+   ]
+  ]
+ },
+ "tailor": {
+  "dn": "দর্জি",
+  "en": "Tailor",
+  "template": "mahbub",
+  "cm": 163,
+  "scene_scale": 1.0188,
+  "group": "supporting",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b67d58"
+   ],
+   [
+    "hair",
+    "#2b2728"
+   ],
+   [
+    "shirt",
+    "#6f7f6a"
+   ],
+   [
+    "trousers",
+    "#4a4f55"
+   ]
+  ]
+ },
+ "buyer": {
+  "dn": "জমি ক্রেতা",
+  "en": "Land buyer",
+  "template": "rakib",
+  "cm": 162,
+  "scene_scale": 1.0125,
+  "group": "supporting",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#be855e"
+   ],
+   [
+    "hair",
+    "#2b2728"
+   ],
+   [
+    "shirt",
+    "#b9b0a0"
+   ],
+   [
+    "trousers",
+    "#3f4a44"
+   ]
+  ]
+ },
+ "neighbour": {
+  "dn": "প্রতিবেশী",
+  "en": "Neighbour at the door",
+  "template": "anwar",
+  "cm": 165,
+  "scene_scale": 1.0312,
+  "group": "supporting",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b5773f"
+   ],
+   [
+    "hair",
+    "#2b2728"
+   ],
+   [
+    "shirt",
+    "#8c6f5a"
+   ],
+   [
+    "lungi",
+    "#3f5560"
+   ],
+   [
+    "lungi border",
+    "#c2b795"
+   ]
+  ]
+ },
+ "teacher_f": {
+  "dn": "শিক্ষিকা",
+  "en": "Female teacher",
+  "template": "mitu",
+  "cm": 152,
+  "scene_scale": 0.95,
+  "group": "supporting",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#c98d66"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "kameez",
+    "#4f6f8f"
+   ],
+   [
+    "orna",
+    "#d9d2c0"
+   ],
+   [
+    "salwar",
+    "#d9cfb9"
+   ]
+  ]
+ },
+ "villager_f": {
+  "dn": "গ্রামের মেয়ে",
+  "en": "Village woman",
+  "template": "shiuli",
+  "cm": 154,
+  "scene_scale": 0.9625,
+  "group": "supporting",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b77c5a"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "sari",
+    "#6f7f9a"
+   ],
+   [
+    "border",
+    "#e6dcc6"
+   ],
+   [
+    "blouse",
+    "#4a5568"
+   ]
+  ]
+ },
+ "babu_adult": {
+  "dn": "বাবু (বড়)",
+  "en": "Babu as an adult — back view only",
+  "template": "rakib",
+  "cm": 165,
+  "scene_scale": 1.0312,
+  "group": "supporting",
+  "note": "Seen only from behind at the bus stand; the face is never shown.",
+  "palette": [
+   [
+    "skin",
+    "#c48a62"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "shirt",
+    "#8a9a7a"
+   ],
+   [
+    "trousers",
+    "#3f4650"
+   ]
+  ]
+ },
+ "neighbour_b": {
+  "dn": "প্রতিবেশী ২",
+  "en": "Neighbour B",
+  "template": "anwar",
+  "cm": 164,
+  "scene_scale": 1.025,
+  "group": "crowd",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#a8704c"
+   ],
+   [
+    "hair",
+    "#3a3536"
+   ],
+   [
+    "shirt",
+    "#9a8f6a"
+   ],
+   [
+    "lungi",
+    "#5a4a52"
+   ],
+   [
+    "lungi border",
+    "#c2b795"
+   ]
+  ]
+ },
+ "neighbour_c": {
+  "dn": "প্রতিবেশী ৩",
+  "en": "Neighbour C",
+  "template": "mahbub",
+  "cm": 160,
+  "scene_scale": 1.0,
+  "group": "crowd",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#c08a62"
+   ],
+   [
+    "hair",
+    "#4a4546"
+   ],
+   [
+    "shirt",
+    "#8f7f6f"
+   ],
+   [
+    "trousers",
+    "#3f4a44"
+   ]
+  ]
+ },
+ "relative_a": {
+  "dn": "আত্মীয় ১",
+  "en": "Relative A",
+  "template": "rakib",
+  "cm": 158,
+  "scene_scale": 0.9875,
+  "group": "crowd",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b5773f"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "shirt",
+    "#7f8f6f"
+   ],
+   [
+    "trousers",
+    "#454f60"
+   ]
+  ]
+ },
+ "relative_b": {
+  "dn": "আত্মীয় ২",
+  "en": "Relative B",
+  "template": "anwar",
+  "cm": 168,
+  "scene_scale": 1.05,
+  "group": "crowd",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#c48a62"
+   ],
+   [
+    "hair",
+    "#3a3536"
+   ],
+   [
+    "shirt",
+    "#a37f6a"
+   ],
+   [
+    "lungi",
+    "#4f5d49"
+   ],
+   [
+    "lungi border",
+    "#c2b795"
+   ]
+  ]
+ },
+ "relative_c": {
+  "dn": "আত্মীয় ৩",
+  "en": "Relative C",
+  "template": "mahbub",
+  "cm": 161,
+  "scene_scale": 1.0063,
+  "group": "crowd",
+  "note": "",
+  "palette": [
+   [
+    "skin",
+    "#b9805a"
+   ],
+   [
+    "hair",
+    "#26211e"
+   ],
+   [
+    "shirt",
+    "#7a7f8c"
+   ],
+   [
+    "trousers",
+    "#4d5c54"
+   ]
+  ]
+ }
+}

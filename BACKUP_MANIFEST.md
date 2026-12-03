@@ -34,9 +34,10 @@ the remote upload has been verified.
 | `production/cue_audit.md`, `production/cue_audit.json` | Git history (commit `342f9f20a79c676f215ced6e1659cb65306918ac`, re-run against the `7feb2b02…` sentence times; first run `01ae4f63…`) | yes |
 | `production/shot_timing.json`, `production/shot_timing.md`, `production/dialogue_map.json` | Git history (commit `480805be7cf4e5474c6c49f9aa35052df2139d39`, built from the `7feb2b02…` sentence times) | yes |
 | `production/camera_plan.md` | Git history | pending |
+| `film/cast.py`, `scripts/make_character_pack.py` | Git history | yes |
 | `research/visual_research.md`, `research/reference_sources.md` | Git history | yes |
-| `approvals/**` | Git history | pending |
-| `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | pending |
+| `approvals/character_designs/` (11 PNG sheets, `README.md`, `cast.json`) | Git history | yes — rendered by `scripts/make_character_pack.py`; **awaiting owner approval at the Stage 4 gate** |
+| other `approvals/**`, other `film/**`, other `scripts/**`, other `.github/workflows/**` | Git history | pending |
 
 ## Deliverables
 
@@ -51,5 +52,10 @@ the remote upload has been verified.
   Visual research gaps: proceed with labelled design assumptions.
 - Narration text of record: the spoken script text. Storyboard cues that differ are kept verbatim and flagged (16 shots).
 - Shot order follows the audio: 41a -> 43 -> 41b -> 42 -> 44. All 70 shots are kept; shot 60 is a silent insert inside S245.
+
+## Open gate
+
+- Stage 4 (character design): the pack in `approvals/character_designs/` is a proposal. No character is approved until the
+  owner says so; `film/cast.py` can still change after review.
 
 No credential, token, `.env` or `.git/config` is stored in this repository.
