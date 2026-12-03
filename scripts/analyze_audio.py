@@ -502,33 +502,33 @@ def align_chars(sents, words, dur, speech):
         prev_sent = s_sent[pi] if pi >= 0 else -1
         next_sent = s_sent[ni] if ni < len(s_chars) else 10 ** 9
         idxs = [pi + 1 + k for k in range(span)]
+        tail = [i for i in idxs if s_sent[i] == prev_sent]
+        head = [i for i in idxs if s_sent[i] == next_sent]
         if not segs or any(s_sent[i] not in (prev_sent, next_sent) for i in idxs):
             # nothing measured between the anchors, or a whole unmatched sentence: spread over the
             # interval; such a sentence is flagged low confidence
-            for k, idx in enumerate(idxs):
-                f0, f1 = k / span, (k + 1) / span
-                if total > 0:
-                    t0[idx] = speech_to_real(cum, segs, total * f0)
-                    t1[idx] = speech_to_real(cum, segs, total * f1)
-                else:
-                    t0[idx] = pe + (ns - pe) * f0
-                    t1[idx] = pe + (ns - pe) * f1
-            continue
-        if len(segs) == 1:
-            for k, idx in enumerate(idxs):
-                t0[idx] = speech_to_real(cum, segs, total * k / span)
-                t1[idx] = speech_to_real(cum, segs, total * (k + 1) / span)
-            continue
-        # a pause separates the two sentences: the unmatched tail of the earlier sentence takes
-        # the speech before the last pause, the unmatched head of the later sentence the speech
-        # after it
-        cut = len(segs) - 1
-        for group, (c0, c1) in (([i for i in idxs if s_sent[i] == prev_sent], (cum[0], cum[cut])),
-                                ([i for i in idxs if s_sent[i] == next_sent], (cum[cut], cum[-1]))):
+            groups = [(idxs, (0.0, total))]
+        elif len(segs) == 1 or not tail or not head:
+            # one segment, or only one side of the boundary is unmatched: that side takes all the
+            # measured speech between the anchors (before the first sentence, only the segment
+            # that ends at the anchor: the speech before it is the spoken title)
+            span_all = (cum[-2], cum[-1]) if (pi < 0 and len(segs) > 1) else (0.0, total)
+            groups = [(g, span_all) for g in (tail, head) if g]
+        else:
+            # both sides are unmatched and a pause separates them: the tail of the earlier
+            # sentence takes the speech before the last pause, the head of the later sentence
+            # the speech after it
+            cut = len(segs) - 1
+            groups = [(tail, (cum[0], cum[cut])), (head, (cum[cut], cum[-1]))]
+        for group, (c0, c1) in groups:
             g = len(group)
             for k, idx in enumerate(group):
-                t0[idx] = speech_to_real(cum, segs, c0 + (c1 - c0) * k / g)
-                t1[idx] = speech_to_real(cum, segs, c0 + (c1 - c0) * (k + 1) / g)
+                if total > 0:
+                    t0[idx] = speech_to_real(cum, segs, c0 + (c1 - c0) * k / g)
+                    t1[idx] = speech_to_real(cum, segs, c0 + (c1 - c0) * (k + 1) / g)
+                else:
+                    t0[idx] = pe + (ns - pe) * k / g
+                    t1[idx] = pe + (ns - pe) * (k + 1) / g
     last = 0.0
     for i in range(len(s_chars)):  # keep times monotonic
         t0[i] = max(t0[i], last)
